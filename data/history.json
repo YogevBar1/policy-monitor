@@ -1,5 +1,509 @@
 [
   {
+    "url_hash": "b9a3bdfbcf3f83c6f1863d70c4e6d101a57f0e87502fa429834220c987c32a9a",
+    "title": "Eisenkot says he has a government, but is it a done deal? What happens now",
+    "link": "https://forward.com/fast-forward/867079/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now/",
+    "source": "The Forward",
+    "published_iso": "2026-12-07T23:40:49+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.962094+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Eisenkot says he has a government, but is it a done deal? What happens now",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "61b18171cd19bbed7cf574ab8d23de7d303b3b6c6904494d52f6de50832d8009",
+    "title": "Qatar’s Jewish community holds its first public Hanukkah lighting",
+    "link": "https://www.jta.org/2026/12/07/global/qatars-jewish-community-holds-its-first-public-hanukkah-lighting",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T23:27:53+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.411275+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Qatar’s Jewish community holds its first public Hanukkah lighting",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "491dcea65e1ba17e51b8874e0a0dda1bae6572344c80b06c301020d6ba44c682",
+    "title": "Streisand, Crystal, Merz and more send messages to Holocaust survivors",
+    "link": "https://www.jta.org/2026/12/07/global/streisand-crystal-merz-and-more-send-messages-to-holocaust-survivors",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T22:47:09+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.477470+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Streisand, Crystal, Merz and more send messages to Holocaust survivors",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2040a45e457056986892c27da7c0babd260462a58aaaaa9d75176f64e9a4a5ee",
+    "title": "Israel’s new government: a coalition of chaos?",
+    "link": "https://www.fdd.org/in_the_news/israels-new-government-a-coalition-of-chaos/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T22:42:20+00:00",
+    "fetched_iso": "2026-12-08T02:40:33.534758+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel’s new government: a coalition of chaos?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "1b3ac6b7a0c690a02025641cb4026682743606e41110e6d3302a711c20c03a2e",
+    "title": "Israeli parties uniting in their desire to get Netanyahu out of power",
+    "link": "https://www.fdd.org/in_the_news/israeli-parties-uniting-in-their-desire-to-get-netanyahu-out-of-power/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T22:40:12+00:00",
+    "fetched_iso": "2026-12-08T02:40:33.682952+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israeli parties uniting in their desire to get Netanyahu out of power",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8a701963aaf771558e6e00fcda4e50dc70e9717534f1a78e7bb926fded84be3a",
+    "title": "Israel’s leadership shift and regional fronts",
+    "link": "https://www.fdd.org/in_the_news/israels-leadership-shift-and-regional-fronts/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T22:35:09+00:00",
+    "fetched_iso": "2026-12-08T02:40:33.790281+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel’s leadership shift and regional fronts",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8a3de1fcfdad9331c19d2d07ca1fae86d5ddd13e19e569ceb1a5ba2857883a97",
+    "title": "Jewish lawmakers refer NBCUniversal to FCC over anti-Israel ‘SNL’ ad",
+    "link": "https://jewishinsider.com/2026/12/jewish-lawmakers-refer-nbcuniversal-to-fcc-over-anti-israel-snl-ad/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-07T22:29:26+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.158534+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Jewish lawmakers refer NBCUniversal to FCC over anti-Israel ‘SNL’ ad",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2abcc3a1095bc1cedb5e6017ecca24c21e2fe7f9fbd610fbe9ca07d98cf040ed",
+    "title": "Canceled Chabad candle lighting in upstate NY bar rescheduled with anti-Zionist group",
+    "link": "https://www.jta.org/2026/12/07/united-states/canceled-chabad-candle-lighting-in-upstate-ny-bar-rescheduled-with-anti-zionist-group",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T22:26:16+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.541435+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Canceled Chabad candle lighting in upstate NY bar rescheduled with anti-Zionist group",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "715e99967eaf08789ef13855325f3a0e1014fe4ce92d1878fab0eb11ffcc1952",
+    "title": "Stevens goes from black sheep to White House",
+    "link": "https://jewishinsider.com/2026/12/stevens-goes-from-black-sheep-to-white-house/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-07T22:09:56+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.286656+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Stevens goes from black sheep to White House",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "7822e87d5b55e832266e51b6e7b85ccb15c33296745a36c2d18c0fc69bef562a",
+    "title": "Rep. Nadler says Israeli conduct in Gaza meets the definition of genocide",
+    "link": "https://www.jta.org/2026/12/07/ny/rep-nadler-says-israeli-conduct-in-gaza-meets-the-definition-of-genocide",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T22:00:00+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.670226+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Rep. Nadler says Israeli conduct in Gaza meets the definition of genocide",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "98eaedef6c9b46c3f3daa7c716bd2e509a51dc7384814f38138805c43af802f7",
+    "title": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
+    "link": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T21:42:47+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.710852+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d65ef89acaf0a94ee9cd201c6cf2052809531320858d9ee34a4519998fe66fbc",
+    "title": "Chuck Schumer, the ‘guardian’ who deployed his Jewishness as a weapon and a shield",
+    "link": "https://www.jta.org/2026/12/07/politics/chuck-schumer-the-guardian-who-deployed-his-jewishness-as-a-weapon-and-a-shield",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T21:40:25+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.728530+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chuck Schumer, the ‘guardian’ who deployed his Jewishness as a weapon and a shield",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "1a790d680a38702967d56101a0c192a40997c89f468c4c50575c7c060576f9a0",
+    "title": "India finds itself on the horns of a trade dilemma with China",
+    "link": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-07T21:24:49+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.393555+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "India finds itself on the horns of a trade dilemma with China",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "41bd2c2cbe7d6516b0c6218fae97c157e12985371da770b167f86a9ad32fd52a",
+    "title": "Watching football or ‘Jeopardy’ in Michigan? You may see an ad from the Israeli government",
+    "link": "https://forward.com/news/867100/israel-michigan-fcc-advertising/",
+    "source": "The Forward",
+    "published_iso": "2026-12-07T21:20:02+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.083701+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Watching football or ‘Jeopardy’ in Michigan? You may see an ad from the Israeli government",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "50ebc0f32c123ec5a9f71bed60f907a7e2922a39e29745d296b4dbe4ae08318c",
+    "title": "Washington Needs Resilient Space Networks To Counter China",
+    "link": "https://www.fdd.org/analysis/washington-needs-resilient-space-networks-to-counter-china/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T20:41:35+00:00",
+    "fetched_iso": "2026-12-08T02:40:33.892077+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Washington Needs Resilient Space Networks To Counter China",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "df5d788096a064a0a277b392a095041d363474854bd07cf6fe2dfc070d4097ea",
+    "title": "Lana Nusseibeh Should Not Lead the U.N.",
+    "link": "https://foreignpolicy.com/2026/12/07/nusseibeh-should-not-lead-un-secretary-general-race-uae-sudan/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T20:24:57+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.771917+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lana Nusseibeh Should Not Lead the U.N.",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "6c2d71d825f57cf5aa4641455bb0f0da0bf4a06c02dec17e020d637b70c7f081",
+    "title": "Jewish groups challenge Massachusetts city’s Israel divestment measure",
+    "link": "https://www.jta.org/2026/12/07/united-states/jewish-groups-challenge-massachusetts-towns-israel-divestment-measure",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T20:18:43+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.787151+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Jewish groups challenge Massachusetts city’s Israel divestment measure",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b396890db82f8b4e742ad59051e3c55d43fc2eb66aa7f3a4235faa5b9fe2b0a4",
+    "title": "Plurality of Israelis favor Gadi Eisenkot government backed by Arab parties, new poll finds",
+    "link": "https://jewishinsider.com/2026/12/gadi-eisenkot-government-arab-parties-israel-democracy-institute-poll/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-07T19:59:53+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.346756+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Plurality of Israelis favor Gadi Eisenkot government backed by Arab parties, new poll finds",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9ffec3c6e7cd524a59834cfe1b2a91c94720e5b15d56d7f3fe5f717a8e2eb03c",
+    "title": "A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/a-blueprint-for-tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-07T19:00:00+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.456952+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "A blueprint for tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4f12933a6724ccb6a2bdc907c69d7a110a671960d771782b50675ea65d2a1ac5",
+    "title": "Eisenkot says he has a government, but is it a done deal? What happens now",
+    "link": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-07T17:40:28+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.902525+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Eisenkot says he has a government, but is it a done deal? What happens now",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5099817c1744cb945589c9a78f576eeb6822e9ab56c8a8a744b498132ed74656",
+    "title": "Consternation in Iran Over Iraqi Border Control Measures",
+    "link": "https://www.fdd.org/analysis/policy-briefs/consternation-in-iran-over-iraqi-border-control-measures/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T16:24:46+00:00",
+    "fetched_iso": "2026-12-08T02:40:33.979921+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Consternation in Iran Over Iraqi Border Control Measures",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "3fd2d17a8e09c4adebff77016f7b1ec8f8279cc6568732f525a4aad7921823e3",
+    "title": "Gadi Eisenkot’s Opportunity to Reset the US-Israel Strategic Partnership - The National Interest",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQamJQQlF0WFBJclVKRl95bVYya0JHMnZpLXdyclZaMW94TERHdWNnVXJtbFJqSTl2cTl3XzZWMU1MY3dHSEJRVlh1Y1ByRWZZNWR0Q3YzYWxqR1p1d3ZpUllfV242WVotMmtGZVpET29ZZHAzcm9IZkVqTV84d25MSk5YRUpDVTlYanR0TlB3a2tsdWtTOHR0aw?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-07T16:20:10+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.617592+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Gadi Eisenkot’s Opportunity to Reset the US-Israel Strategic Partnership - The National Interest",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5cd720a98608ba67aa093a46755cece3453a681044d7be7cf1bfef257c7e3e32",
+    "title": "Taliban emir consolidates power as Afghanistan’s economic challenges mount",
+    "link": "https://www.fdd.org/analysis/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T16:05:54+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.080322+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Taliban emir consolidates power as Afghanistan’s economic challenges mount",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ca6dc12a2c31990a9babb2c58d8f8fed3bbb901f1bef05fc48ee8c6cf1304d39",
+    "title": "Nvidia Scandal Raises Alarms Over Sensitive Nuclear Tech Transfers to Saudi Arabia",
+    "link": "https://www.fdd.org/analysis/nvidia-scandal-raises-alarms-over-sensitive-nuclear-tech-transfers-to-saudi-arabia/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T16:02:59+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.180364+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Nvidia Scandal Raises Alarms Over Sensitive Nuclear Tech Transfers to Saudi Arabia",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "324e37ba8c179c61a41f6835273b55adcc1ffc710381577b1d6658bf1e2a5c32",
+    "title": "The U.S. Is Stuck in the Middle East Indefinitely",
+    "link": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T15:41:02+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.889949+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The U.S. Is Stuck in the Middle East Indefinitely",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c97da7927d38567d8502b74d4ea85052bb9d051886e18201dfb78c62402f8199",
+    "title": "Turkey’s Canadian Drone Venture Could Blunt Western Export Controls",
+    "link": "https://www.fdd.org/analysis/turkeys-canadian-drone-venture-could-blunt-western-export-controls/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-07T15:06:23+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.265393+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Turkey’s Canadian Drone Venture Could Blunt Western Export Controls",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "1454393d8801e41f3f2d8f092c353adf3522f094c48f6ce3fe4e54af560f12a7",
+    "title": "Your Daily Phil: Jewish groups, funders eye Eisenkot coalition with hope",
+    "link": "https://ejewishphilanthropy.com/your-daily-phil-jewish-groups-funders-eye-eisenkot-coalition-with-hope/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-07T15:04:19+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.387990+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Your Daily Phil: Jewish groups, funders eye Eisenkot coalition with hope",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "33eba89fb33072e8cbb336d5f35d31f95d2e1c39e971b6c40fbc8547489828cc",
+    "title": "How Jewish socialists made a home for Yiddish in Los Angeles",
+    "link": "https://forward.com/yiddish/867055/how-jewish-socialists-made-a-home-for-yiddish-in-los-angeles/",
+    "source": "The Forward",
+    "published_iso": "2026-12-07T14:55:18+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.167960+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "How Jewish socialists made a home for Yiddish in Los Angeles",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5f1e7bcce53c56eadd03c2ef875a9d4d80a409f2af6b1009424e1a27cf811660",
+    "title": "Some Shiites in Lebanon Have Had Enough of Hezbollah",
+    "link": "https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T14:16:51+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.962680+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Some Shiites in Lebanon Have Had Enough of Hezbollah",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0182cbd7670cc0cac37e95d4ed713f96eee127e090370e8ed68a4cfa8f959eb3",
+    "title": "Diaspora leaders eye Eisenkot’s coalition with hope",
+    "link": "https://ejewishphilanthropy.com/diaspora-leaders-eye-eisenkots-coalition-with-hope/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-07T14:12:16+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.452785+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Diaspora leaders eye Eisenkot’s coalition with hope",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "914a56d30fc000406126ebae2b29f6df889dfe92a668b56ec21e328281b73d0b",
+    "title": "We must confront why young Jews are building communities elsewhere",
+    "link": "https://forward.com/opinion/866905/jill-jacobs-young-jews-community/",
+    "source": "The Forward",
+    "published_iso": "2026-12-07T14:00:59+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.273140+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "We must confront why young Jews are building communities elsewhere",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c138345ef62f0919cd004c793d415b50c146df4a31102ad7a0ecebc74262e32c",
+    "title": "How Liberal Is the Liberal International Order?",
+    "link": "https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T14:00:31+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.024505+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "How Liberal Is the Liberal International Order?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "570eaf39b88fa6892a5b40fd8aeae0bf227acf27329ff8b61d8d90221acfeb88",
+    "title": "China’s influence stack: Narrative infrastructure and the contest for global information power",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/chinas-influence-stack-narrative-infrastructure-and-the-contest-for-global-information-power/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-07T14:00:00+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.528461+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "China’s influence stack: Narrative infrastructure and the contest for global information power",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9b6b5e2626ccaafa3b5ad81386c10c4b426c6ae64ad112b7f42f6a751f99e5b2",
+    "title": "Turkey, Africa, and the search for mutual benefit",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-07T13:39:02+00:00",
+    "fetched_iso": "2026-12-08T02:40:34.641649+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Turkey, Africa, and the search for mutual benefit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b8d6f179dda8f4209ffce5ebf0b091b39a229e5943d13925ec50b2e4b4dbb8ee",
+    "title": "The Black-Jewish alliance is seeing a resurgence, but it can’t survive on Jewish concerns alone",
+    "link": "https://forward.com/opinion/866992/black-jewish-alliance-racism-antisemitism/",
+    "source": "The Forward",
+    "published_iso": "2026-12-07T13:30:24+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.329414+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Black-Jewish alliance is seeing a resurgence, but it can’t survive on Jewish concerns alone",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "97027fc571d789a6bc48ac5134bcb77cbaeeb2e85b1d02f46b465ce76f61de56",
+    "title": "Hecht family gives $2M for computer science scholarship endowment at Gaza-border Sapir College",
+    "link": "https://ejewishphilanthropy.com/hecht-family-gives-2m-for-computer-science-scholarship-endowment-at-gaza-border-sapir-college/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-07T13:01:51+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.567611+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Hecht family gives $2M for computer science scholarship endowment at Gaza-border Sapir College",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "cedad469df344dea83223f95148bf744a673e11204f90535be9ef9f47a37ba27",
     "title": "Eisenkot’s government, some assembly required",
     "link": "https://jewishinsider.com/2026/12/daily-kickoff-eisenkots-government-some-assembly-required/",
@@ -140,12 +644,40 @@
     ]
   },
   {
+    "url_hash": "5f5ab204be293faf08fbbc8770ec4903c5f093dc4d74ee60b45a304f4563b00d",
+    "title": "Trump: “I’ll Cut Off Aid to Israel” ... $38 Billion Military Aid Pact Under Strain - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtTFVwd1NzaUJFY3c3aEtlWk04TjJsQ1d4RGNWSzhVRWtUQWw2MUIyT3IxcW5lX0dMekJzaWpld2pFYTJZVmVPSzFxcGM1Nkk?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-07T08:29:49+00:00",
+    "fetched_iso": "2026-12-08T02:40:36.676698+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump: “I’ll Cut Off Aid to Israel” ... $38 Billion Military Aid Pact Under Strain - 매일경제",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "2d295f20e293c047331759aff0d3d98c14ae5910f22c2984a84e8d8286a566d4",
     "title": "To Filibuster Reform or Not to Filibuster Reform",
     "link": "https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/",
     "source": "Foreign Policy Magazine",
     "published_iso": "2026-12-07T07:57:17+00:00",
     "fetched_iso": "2026-12-07T12:17:11.313177+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "To Filibuster Reform or Not to Filibuster Reform",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "073035a90fb07abfb28a3907a1207f0b1a7ee9f5368f58b0b1e329641fd47966",
+    "title": "To Filibuster Reform or Not to Filibuster Reform",
+    "link": "https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-07T07:57:17+00:00",
+    "fetched_iso": "2026-12-08T02:40:35.098394+00:00",
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "To Filibuster Reform or Not to Filibuster Reform",
@@ -7709,580 +8241,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Without U.S. aid, Israel’s defense budget doesn’t add up",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "03178cffb42f645dc5f72c4df8eefbbb242e1884461642ac4ec7267d7669bbb9",
-    "title": "Washington Policy Weekly: Incoming House Speaker Jeffries Pledges to Advance Legislation Targeting West Bank Settler Violence - Arab Center Washington DC",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTDdUdTFzYkxRYnBkMEg2YjdyY1hnYnpvMFdPLUttaGEtQVdxRDE4N2UtSzlxNDBlUEVPTkFDNXJkdUotcXRVeFBGX0FXUWFiNTZvTXVNZkFxVkt3eUE4Q0lqNko5XzFaMDVxbWlVZ1JvM1luMHl0LXB3bmJhVE53UzBmWE01X2NPZEhnS1I2bE14QmE3QmViaFF0a0RKNk1FTUF6Y3Q2cjEyX00zY0l2ZUwzOVRtN0tXNEFEMHRqWmprZk1XX3JNdENoME4wOTdwMlRTZnRIZ0xZbFdoenlTdVZSNHVOVDFKUDAzdVhFM18?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-11-24T00:03:25+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.768065+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Washington Policy Weekly: Incoming House Speaker Jeffries Pledges to Advance Legislation Targeting West Bank Settler Violence - Arab Center Washington DC",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "48460be9a9cefd8b8d3ebac575a5f01d70322b418418620a4f66518a35cb7c22",
-    "title": "Jared Kushner sees two paths for Israel: Security or ‘global pariah status’",
-    "link": "https://www.jta.org/2026/11/23/israel/jared-kushner-israel-fork-in-the-road-gaza",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-23T23:55:52+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.908643+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jared Kushner sees two paths for Israel: Security or ‘global pariah status’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "054f4e193b3dde3a7de4ede64a9f76a28caf74f392cee009c304a96fa78ff5d8",
-    "title": "Why COP31 climate talks collapsed and what to expect next",
-    "link": "https://www.atlanticcouncil.org/dispatches/why-cop31-climate-talks-collapsed-and-what-to-expect-next/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-23T23:24:32+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.895372+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why COP31 climate talks collapsed and what to expect next",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "2fb9e04c2ed1522ded353adca9d29451114e09cb827359670617965ea80bf84e",
-    "title": "Abdul El-Sayed insists that Israel should not be a Jewish ‘ethno-state’",
-    "link": "https://forward.com/fast-forward/864529/abdul-el-sayed-insists-that-israel-should-not-be-a-jewish-ethno-state/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T22:40:00+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.219091+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Abdul El-Sayed insists that Israel should not be a Jewish ‘ethno-state’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8314646dbfc4cace1a8209ae9dcd111a3fb3de517176bdaecc5a5231f7781d6f",
-    "title": "Nvidia Is Now Too Big to Hold to Account",
-    "link": "https://foreignpolicy.com/2026/11/23/nvidia-jensen-huang-return-us-china-ai-risk/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-23T22:33:40+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.161410+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Nvidia Is Now Too Big to Hold to Account",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ddd2750180bfe96d4cdfbfce576b790471d04094ae7419d05c353d02bc6a7fbe",
-    "title": "Eisenkot exerts control over the Knesset, seeks to undo Netanyahu’s judicial reform",
-    "link": "https://forward.com/fast-forward/864460/eisenkot-exerts-control-over-the-knesset-seeks-to-undo-netanyahus-judicial-reform/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T22:11:22+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.279822+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Eisenkot exerts control over the Knesset, seeks to undo Netanyahu’s judicial reform",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b873c3f9a44bcbab204f21fa84991741d28aacf1128f89d8b251c093db6b6bbe",
-    "title": "Abdul El-Sayed insists that Israel should not be a Jewish ‘ethno-state’",
-    "link": "https://www.jta.org/2026/11/23/politics/abdul-el-sayed-insists-that-israel-should-not-be-a-jewish-ethno-state",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-23T22:05:40+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.969789+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Abdul El-Sayed insists that Israel should not be a Jewish ‘ethno-state’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f7904ce0146f7efddce549f63603fc8a080333000d74125ffed50d14436f08a6",
-    "title": "No more Huang-over for Israel",
-    "link": "https://jewishinsider.com/2026/11/no-more-huang-over-for-israel/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T22:03:25+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.509807+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "No more Huang-over for Israel",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8bfcf9076989535a79616b8bdad79a49b4d647a861d602db96115135bd0553a0",
-    "title": "In a triumphant, life-affirming documentary, a Jewish virtuoso looks back on his astounding career",
-    "link": "https://forward.com/culture/film-tv/864442/emanuel-ax-joseph-levy-all-the-music-in-the-world-documentary-review/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T21:46:48+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.341217+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "In a triumphant, life-affirming documentary, a Jewish virtuoso looks back on his astounding career",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0cb9156393382f5d663f62d01875ca4893d4e8509392e430ddd4078560d724ef",
-    "title": "After blue wave, Texas Democrats plan to ‘keep the church’ out of the classroom",
-    "link": "https://forward.com/news/864382/texas-church-state-ten-commandments-bluebonnet/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T21:44:04+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.398869+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "After blue wave, Texas Democrats plan to ‘keep the church’ out of the classroom",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bc83cffbfb9b5e0ca708b379c17e833f1b4c27747774f31b28762efc71983059",
-    "title": "Dispatch from 2032: After Chinese salvos fail to defeat Taiwan, Beijing is trapped in a war of attrition",
-    "link": "https://www.atlanticcouncil.org/dispatches/dispatch-from-2032-after-chinese-salvos-fail-to-defeat-taiwan-beijing-is-trapped-in-a-war-of-attrition/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-23T21:35:00+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.965597+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Dispatch from 2032: After Chinese salvos fail to defeat Taiwan, Beijing is trapped in a war of attrition",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "10f7d831fbeef78b7733714b603f82bd53575f38e6e6a8f356ba8e1005cb0ee2",
-    "title": "Eisenkot exerts control over the Knesset, seeks to undo Netanyahu’s judicial reform",
-    "link": "https://www.jta.org/2026/11/23/israel/eisenkot-exerts-control-over-the-knesset-seeks-to-undo-netanyahus-judicial-reform",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-23T21:32:32+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.027697+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Eisenkot exerts control over the Knesset, seeks to undo Netanyahu’s judicial reform",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "670c89c4ae70de8a29cb72f1577ad0e6db6cebef3b7a1d44b60796476edf226c",
-    "title": "Introducing Dispatches from the Next War",
-    "link": "https://www.atlanticcouncil.org/dispatches/introducing-dispatches-from-the-next-war/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-23T21:27:55+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.031770+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Introducing Dispatches from the Next War",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3d3f661512021a31dc6d3f55611c379016d4b235c4e61e2da2b44c8100130649",
-    "title": "Bruce Blakeman, Republicans improved their showing in Long Island elections",
-    "link": "https://www.jta.org/2026/11/23/ny/bruce-blakeman-republicans-improved-their-showing-in-long-island-elections",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-23T21:23:55+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.096661+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Bruce Blakeman, Republicans improved their showing in Long Island elections",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3d22404b6401d342456b544051eb4acc717bb63bbf02169025d556285897c7c6",
-    "title": "Jensen Huang Is Back",
-    "link": "https://foreignpolicy.com/2026/11/23/nvidia-reinstates-jensen-huang-ceo-trump-board/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-23T20:43:20+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.220221+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jensen Huang Is Back",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "064e8ac7009d7ebadb3141a7b7503bff81b14e27291de5d2bc33675e853b244b",
-    "title": "On the Road in the Eastern Negev:  An Election Chronicle",
-    "link": "https://fathomjournal.org/on-the-road-in-the-eastern-negev-an-election-chronicle/",
-    "source": "Fathom Journal",
-    "published_iso": "2026-11-23T20:29:20+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.457722+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "On the Road in the Eastern Negev:  An Election Chronicle",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bee9840f8b566e8f54afce95037e69f4c9567a514dee5c79a53b2ab187ff9298",
-    "title": "Kushner warns Israel risks becoming ‘global pariah’ if it continues on current path",
-    "link": "https://jewishinsider.com/2026/11/jared-kushner-israel-global-pariah-iran-war-congress/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T20:24:25+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.566378+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Kushner warns Israel risks becoming ‘global pariah’ if it continues on current path",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ef3caaf4068930bd486f6f33e3234005d4529c90f6f87b1d9bcf4a5e162dce8f",
-    "title": "Netanyahu, Herzog praise Huang’s return to Nvidia",
-    "link": "https://jewishinsider.com/2026/11/netanyahu-herzog-praise-huang-return-nvidia/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T20:08:45+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.626654+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Netanyahu, Herzog praise Huang’s return to Nvidia",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "05a1560efd0cb4c6fd7ac02cd7ae511068481de1fa0c8d76dab6f405de2c5bf0",
-    "title": "Mamdani calls Jeffries push on settler violence bill ‘a welcome step’",
-    "link": "https://jewishinsider.com/2026/11/mamdani-jeffries-settler-violence-bill-welcome-step/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T19:56:10+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.683988+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Mamdani calls Jeffries push on settler violence bill ‘a welcome step’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b090aca2f38602f4869c9d834345969f21df8249f07af3903b18b8328f416edd",
-    "title": "Democrats Want to Make Life More Affordable. They Could Begin With Permitting Reform.",
-    "link": "https://foreignpolicy.com/2026/11/23/democrats-affordability-permitting-reform-baaja-energy-policy/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-23T19:29:24+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.291930+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Democrats Want to Make Life More Affordable. They Could Begin With Permitting Reform.",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "399e2398811332e82537bb36fcea6b6f58c95336cc65b6900e14e1edc642b4cf",
-    "title": "Huang’s Return Is the Biggest National Security Scandal in U.S. History",
-    "link": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-23T19:06:14+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.351421+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Huang’s Return Is the Biggest National Security Scandal in U.S. History",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c9f7e837a29791383afe5d36f48166ebdcb8ede558a1f49bbf9d423bc869d6a7",
-    "title": "One photo that captures the historic talks between China, US and Russia",
-    "link": "https://www.fdd.org/in_the_news/quotes/one-photo-that-captures-the-historic-talks-between-china-us-and-russia/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:29:21+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.018212+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "One photo that captures the historic talks between China, US and Russia",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cebd90a7f5006e71b0e89353a48d67462e490d23356ef6bb5515b67f88403a70",
-    "title": "ICJ’s Myanmar genocide ruling draws scrutiny for implications for Israel case",
-    "link": "https://www.fdd.org/in_the_news/quotes/icjs-myanmar-genocide-ruling-draws-scrutiny-for-implications-for-israel-case/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:28:50+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.190726+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "ICJ’s Myanmar genocide ruling draws scrutiny for implications for Israel case",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0820225feba2f675e49b8670531256692a6518f6976ef7a90eed1244960f550a",
-    "title": "Xi projects China’s global influence after hosting Trump and Putin at APEC",
-    "link": "https://www.fdd.org/in_the_news/quotes/xi-projects-chinas-global-influence-after-hosting-trump-and-putin-at-apec/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:28:22+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.278237+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Xi projects China’s global influence after hosting Trump and Putin at APEC",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "935379ebd70cbe0ad576d87732a9d3dac344d4e09e79929c1ef3c7f08b9fe819",
-    "title": "ULA’s Vulcan mishap underscores U.S. “launch crisis”",
-    "link": "https://www.fdd.org/in_the_news/quotes/ulas-vulcan-mishap-underscores-u-s-launch-crisis/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:25:33+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.356647+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "ULA’s Vulcan mishap underscores U.S. “launch crisis”",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "95fdb6c5d208a655fa9932891370b70f1fac7232c918de9d5e9c0e2836f80ef7",
-    "title": "World waits as Trump, Xi and Putin prepare for high-stakes meeting",
-    "link": "https://www.fdd.org/in_the_news/world-waits-as-trump-xi-and-putin-prepare-for-high-stakes-meeting/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:22:58+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.423281+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "World waits as Trump, Xi and Putin prepare for high-stakes meeting",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "e1c00a8e26d67b729d756ec6431081288f255e6ba48eb42b372b3898c00e5b26",
-    "title": "German chancellor warns Islamic immigrants, others to honor nation’s Holocaust legacy or leave",
-    "link": "https://www.fdd.org/in_the_news/german-chancellor-warns-islamic-immigrants-others-to-honor-nations-holocaust-legacy-or-leave/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:22:30+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.502291+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "German chancellor warns Islamic immigrants, others to honor nation’s Holocaust legacy or leave",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c581c4804592190e084b952c1efca2be2fc6a996bb10df30201f6b00f0a121f1",
-    "title": "Iran could launch dirty-bomb attack, but risks make it unlikely, experts say",
-    "link": "https://www.fdd.org/in_the_news/iran-could-launch-dirty-bomb-attack-but-risks-make-it-unlikely-experts-say/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T18:21:26+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.567577+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Iran could launch dirty-bomb attack, but risks make it unlikely, experts say",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1dff1ffd704995bc1c6ed21a8234118f465a9ce77267f6b31499c3f8a8808db9",
-    "title": "Mossad helped foil terrorist attack at 2024 Taylor Swift show in Vienna, former chief says",
-    "link": "https://forward.com/fast-forward/864334/mossad-helped-foil-terrorist-attack-at-2024-taylor-swift-show-in-vienna-former-chief-says/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T17:55:50+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.450445+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Mossad helped foil terrorist attack at 2024 Taylor Swift show in Vienna, former chief says",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "caf24a197eae54a888662534ffa14a5dd8df2e528b05bc41aaa2536449b9349b",
-    "title": "Ukraine’s Energy Plan Was Too Little, Too Late",
-    "link": "https://foreignpolicy.com/2026/11/23/ukraine-winter-energy-renewables-russian-strikes-infrastructure/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-23T17:25:53+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.408680+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ukraine’s Energy Plan Was Too Little, Too Late",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d5df8978c1189187490f0047283162ad8d17871ac0c3b6fe20d813142c8747ef",
-    "title": "In a small town in Germany, remnants of the family history my father no longer remembers",
-    "link": "https://forward.com/culture/864013/stolpersteine-germany-holocaust-family-trip-memory-stumbling-stones-jewish-history/",
-    "source": "The Forward",
-    "published_iso": "2026-11-23T17:14:58+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.507230+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "In a small town in Germany, remnants of the family history my father no longer remembers",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b728122f820e792a8c15aa93da494d8100053c3d9d8e42257584d392df70a66e",
-    "title": "What NATO allies can learn from World War II partnerships about defense industrial production",
-    "link": "https://www.atlanticcouncil.org/dispatches/what-nato-allies-can-learn-from-world-war-ii-partnerships-about-defense-industrial-production/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-23T17:11:13+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.103720+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What NATO allies can learn from World War II partnerships about defense industrial production",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "430989f252d707f40ff29c82ba24e25a478665a1a1563f012f71efe836ff8c4b",
-    "title": "Mossad helped foil terrorist attack at 2024 Taylor Swift show in Vienna, former chief says",
-    "link": "https://www.jta.org/2026/11/23/global/mossad-helped-foil-terrorist-attack-at-2024-taylor-swift-show-in-vienna-former-chief-says",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-23T16:50:51+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.157871+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Mossad helped foil terrorist attack at 2024 Taylor Swift show in Vienna, former chief says",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "53def5ee3948ee435b6ae64edc31118760c7448309a38eb2160d45112a441b38",
-    "title": "DNC to require 2028 presidential candidates to disavow super PAC support to qualify for debates",
-    "link": "https://jewishinsider.com/2026/11/democratic-national-committee-2028-primaries-disavow-super-pac-spending/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T16:18:38+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.727637+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "DNC to require 2028 presidential candidates to disavow super PAC support to qualify for debates",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "99f673e8ee72db8dcd9bd926313b98d23684c2ae6e245eba45365b387add686a",
-    "title": "After the midterms, the U.S.-Israel military relationship is changing — but it’s not all good news for the Palestine movement - Mondoweiss",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3N2a3BMcUV2SFU1VndXS2dvREdJOWwwaDUtWDlhV0FIcUZNUHBaR0dwcmNGWm1SNWVsMDV3cUhza29vT0RjcWp6ako0cEd0T1ZybEJGbkNNdEdranY5OVZXc0YyVkpzdjN2cThhTkVsRVMzZU9pLVNlc3lSS0xtVGpYc3VfcHZoS1lkbi01OFdZYTNlWjVCOFpxTkVwLUh3LWhyU2lHVE8tQ1Q3UllESHZoQldrOUVpRkYtNWFpanVtUjhjTlM4NzFvV2NNR1lYcDktejRCVDZNdnRSM1VyWkRpTFdZUkU?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-11-23T16:02:55+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.719412+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "After the midterms, the U.S.-Israel military relationship is changing — but it’s not all good news for the Palestine movement - Mondoweiss",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "199087b141001a2ddf3cb86d9655f3768766bad93a756bafc5caaa3535d97002",
-    "title": "Turkey’s Sudan Port Deal Is a Backdoor to a Red Sea Naval Foothold",
-    "link": "https://www.fdd.org/analysis/policy-briefs/turkeys-sudan-port-deal-is-a-backdoor-to-a-red-sea-naval-foothold/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-23T15:18:33+00:00",
-    "fetched_iso": "2026-11-24T00:26:55.642102+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Turkey’s Sudan Port Deal Is a Backdoor to a Red Sea Naval Foothold",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b3f276a17912c61aa13568a555158a38a2cc08a54020c509ce773e4204dc81c5",
-    "title": "Your Daily Phil: The joy of text: Sefaria gets $1M for AI development",
-    "link": "https://ejewishphilanthropy.com/your-daily-phil-the-joy-of-text-sefaria-gets-1m-for-ai-development/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-11-23T14:45:37+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.555078+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Your Daily Phil: The joy of text: Sefaria gets $1M for AI development",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "236e49a68fbfa94223ae028fda15575060ec7e72a648bbfb325519c59fabd8d0",
-    "title": "Frontline will put boots on the ground but still needs a campaign",
-    "link": "https://ejewishphilanthropy.com/frontline-will-put-boots-on-the-ground-but-still-needs-a-campaign/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-11-23T14:22:07+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.612688+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Frontline will put boots on the ground but still needs a campaign",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "17340ac32b25312f0566935c84ccddc3558735d9f1076f0962423a51c0a5822d",
-    "title": "Ex-Mossad chief: Only regime change will stop Iran from getting nuclear weapons",
-    "link": "https://jewishinsider.com/2026/11/david-barnea-mossad-iran-regime-change-taylor-swift-concert-attack/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T13:56:51+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.785374+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ex-Mossad chief: Only regime change will stop Iran from getting nuclear weapons",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "63e78124479fc6a4c95ec1999f9586dab7dc8a8fab0f519ce657c5512e2af936",
-    "title": "Back in Israel after 7 years, JCC leaders are urged to look past antisemitism",
-    "link": "https://ejewishphilanthropy.com/back-in-israel-after-7-years-jcc-leaders-are-urged-to-look-past-antisemitism/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-11-23T12:28:09+00:00",
-    "fetched_iso": "2026-11-24T00:26:57.671990+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Back in Israel after 7 years, JCC leaders are urged to look past antisemitism",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "925c08b73b4e271f8cbf3d7d9bb101416374eeed4761fd99bffc9cb045dea141",
-    "title": "Justice Dems’ $655K man of mystery",
-    "link": "https://jewishinsider.com/2026/11/daily-kickoff-justice-dems-655k-man-of-mystery/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-23T12:22:19+00:00",
-    "fetched_iso": "2026-11-24T00:26:56.835843+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Justice Dems’ $655K man of mystery",
     "implications": [
       "Analysis temporarily unavailable."
     ]
