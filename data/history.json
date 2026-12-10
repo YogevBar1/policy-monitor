@@ -1,5 +1,859 @@
 [
   {
+    "url_hash": "7c4af51089e9f0cd87ec18645952b4cca1f96bee83ea96e81f00f89f92b0f94b",
+    "title": "Are These Nihilistic Young People ‘Terrorists’?",
+    "link": "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-10T06:00:41+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.486983+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Are These Nihilistic Young People ‘Terrorists’?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2fada25aad8045bcf1f8f66354873d6d7ab67d72996369db2578bcb23b182d47",
+    "title": "A Jewish man’s fight for a minyan in his house reaches the Supreme Court",
+    "link": "https://www.jta.org/2026/12/10/politics/a-jewish-mans-fight-for-a-minyan-in-his-house-reaches-the-supreme-court",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-10T05:19:40+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.501971+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "A Jewish man’s fight for a minyan in his house reaches the Supreme Court",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2602d584076d1c452dd1d6753a320fd6d98adce4729677e8418bf9a6f95a44a7",
+    "title": "VIDEO: Singer Motti Ilowitz recalls his late mother-in-law’s Yiddish sayings",
+    "link": "https://forward.com/yiddish/867688/video-singer-motti-ilowitz-recalls-his-late-mother-in-laws-yiddish-sayings/",
+    "source": "The Forward",
+    "published_iso": "2026-12-10T03:51:06+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.007517+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "VIDEO: Singer Motti Ilowitz recalls his late mother-in-law’s Yiddish sayings",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ca163ca4978141494862fc7324d9bc9a8dbe46c23d0435c3d6b2f0b8d7052f39",
+    "title": "Trump touts his own accomplishments on behalf of Jews at Hanukkah reception",
+    "link": "https://www.jta.org/2026/12/09/politics/trump-touts-his-own-accomplishments-on-behalf-of-jews-at-hanukkah-reception",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-10T03:37:37+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.541397+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump touts his own accomplishments on behalf of Jews at Hanukkah reception",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "da866388a0cb77b584ed2a73ce3879f92728bf2430c200b8f9d83188968d8990",
+    "title": "Supreme Court hears oral arguments in case of man blocked from holding minyan in his home",
+    "link": "https://jewishinsider.com/2026/12/supreme-court-oral-arguments-daniel-grand-home-minyan/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-10T03:06:46+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.242078+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Supreme Court hears oral arguments in case of man blocked from holding minyan in his home",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8d148da0540ac55d970c3b8135ce4b0e93557bcf36ee4c6a9ffec27e52c8d93b",
+    "title": "Israel Election 2026: Who Will Lead Israel and What Does It Mean for the U.S.? - American Jewish Committee",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVhJaUhGRHA3a2hDRmNQYTVnOXZXeXM3aGRQMzF4eG92eWV5aThxZldjQnV4TXpPT1hKUHQtSmhDOGwycjkxaHpUR21sTEprYTA3b2o5S1FwN193UGRsQjdxYTNxZzVwMklodXM4SEZIa2NGQnhoQTdQRnlMVHZHZEs3SjN2Rlo4WDBhOUtSNjVTeFc5UVlOeWNnbHd6Y3FC?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-10T02:38:58+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.639650+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel Election 2026: Who Will Lead Israel and What Does It Mean for the U.S.? - American Jewish Committee",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "aa19f7288c5081b28b3fa8722d0bc2f5f97bceee08e28c57ddb07b095a2fab21",
+    "title": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-10T01:38:49+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.996849+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a70d0169861a9cd235d0e75a395b1e67300ee366ef0c23f995fd9d29e60b078c",
+    "title": "US Congress drops broader plans for closer military ties with Israel in $1.15 trillion defence bill - Middle East Online",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTzFsSTlpa2RWNWdPTXR2VTcwa1VWLWVaLTdmNGhndW1tWWUxRnBodUlUSVNtN2ZIS1k4blN1QXEtLUtfLU8yUzIxQ2FPTnQxeDJWSEN4NGlORzI4M0RMdnFzd3lkS3Z3NktSaE9VS19zVGhwc3phSTQ2b0ljUXpDeWNLS3FaUG9vc1N4TnRNcnFhOTBJNGdDUjFBWl9IanM4NEVtTnRKd0FWdV9oeWpmOXhyRU5hRUNIVWNj?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T23:49:29+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.514360+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress drops broader plans for closer military ties with Israel in $1.15 trillion defence bill - Middle East Online",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f80a3931265fd8eb53a32625a2804fa9145b45f951c6baf6c0ffc254d9be2c00",
+    "title": "Provisions supporting Israel removed from US defense bill drafts — Jerusalem Post - UA.NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaFhCTEp6MGZNSG9lRDlTUDZBLXBxSGR4b05WSlBUZUo0M3BzNUxWb0pqTWN0Rmg1LTNWbWxFOFZvNmRqNDhiRWRqcFpReVZqdTJJdXFPLUo1NlNBbU9kSHhrbVFBR0lnOHpOYXRwa2E0a3dWNW8xeE91OVphTE1fcllQdzBKQ0lPTG01MU9BSFNwcEJka1NLZVdRS3FrOWdQY2dKdlhLWkczaWg5blg4andUemRVY2FVZGtrQkNFTlpuZ2N2dHItajhR?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T23:43:59+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.973896+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Provisions supporting Israel removed from US defense bill drafts — Jerusalem Post - UA.NEWS",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ae0219731e42c49d4d41a21d62e00c8266c040b94ce8a4c02909d08d2f91fe1c",
+    "title": "IAEA chief Grossi says Iranians cut off contact ‘a long time’ ago",
+    "link": "https://jewishinsider.com/2026/12/iaea-chief-grossi-says-iranians-cut-off-contact-a-long-time-ago/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-09T23:38:15+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.281704+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "IAEA chief Grossi says Iranians cut off contact ‘a long time’ ago",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b804d8d3466c0ba4e750a1bd2dc8345335e39a7e8f22840690b06db55cbdc0bf",
+    "title": "Record US military spending bill omits plan for closer Israel ties - The Arab Weekly",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTdtMG9ZWFFrbmFYTnJUd05WenVaaVJ4XzI1TUFaMGZvWkZDTEVya1BJcnpLLTZKX2N1Tmp6RFQ3QXpWdkllSnF3ZGRkakU4dFlhcUdVbTNiOWw2YzZzTE1GcmVWdlJfOFh3SVNMZHlia2czM2dkSTNPZGt3M255MjBKS1JKN2s3QU5pRTB5TlpfQQ?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T23:24:51+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.361236+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Record US military spending bill omits plan for closer Israel ties - The Arab Weekly",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a9f684ce87ac1bc01f05191a94525a15968bff65318f05105b2e6f3120518fbd",
+    "title": "U.N. secretary-general candidate Grynspan says anxiety rising that Security Council won’t settle on leader",
+    "link": "https://jewishinsider.com/2026/12/rebeca-grynspan-un-security-council-elect-secretary-general/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-09T23:06:27+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.326156+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "U.N. secretary-general candidate Grynspan says anxiety rising that Security Council won’t settle on leader",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ca5bffad12284111acf1477339e573d5c8b19cea4ffbb433ebb0aba91deeec9b",
+    "title": "Pro-Israel provisions cut from NDAA as American support for Israel declines - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yN1ZqMnVKaDVDNXJTUFRpUlNRUEFlbjFJdnhBckVJX2ROakptX2ltZGxNd29UR09YSldUZVcxanJ1QlIwdWtjNENGa0dkYTZTX056cWY2dnNMSnlQRHBTNUZ4M2I?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-09T23:05:53+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.094612+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Pro-Israel provisions cut from NDAA as American support for Israel declines - The Jerusalem Post",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "580d4e13ba3d6016777c9219dc72021c0236caedc4ec4ac21a2d3b474b413ba1",
+    "title": "US Congress Drops Expanded Military Ties with ’Israel’ from Defense Bill - اسلام تايمز",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjB3Sno5R3lFeEVyc2xIZVU1cjNpVHJ2Vzl3T1JjWHlibnVJcmZTZExIRDdULTNTOHdpdFdvX0VzTE1XWnUwZk1DeGFzaWRUdjFjWEFXRnZwTzlZZFNFV08xc3k2bG5ScWZYNW9mRFhfaW1vNlNiQ2lSSWxUalcxM0cyaGpMSV9YMXZUZVFWMFNYbUNWdHNZMVBFTkZHbnNwcUgySTYtOUg3cWowclBFOEd5MA?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T22:55:41+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.413127+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress Drops Expanded Military Ties with ’Israel’ from Defense Bill - اسلام تايمز",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "3527a96d5eff4ef203c06a35d7dfe34c25bb325f853c58ddd36ff7633033f1aa",
+    "title": "Modi’s Canada Detour Reflects Diplomatic U-Turn",
+    "link": "https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T22:32:53+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.540275+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Modi’s Canada Detour Reflects Diplomatic U-Turn",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "15a35611af2cbc5511d554086415d9685a3a66f4ab9e2446ba830ba6db117cfe",
+    "title": "Rubio divulges Israel-Syria ties",
+    "link": "https://jewishinsider.com/2026/12/rubio-divulges-israel-syria-ties/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-09T22:24:17+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.369988+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Rubio divulges Israel-Syria ties",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "3b35d096245a9345e1841da945ee6d340a17b6f6dd897ed15965457bfa938037",
+    "title": "Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China",
+    "link": "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/former-australian-pm-kevin-rudd-on-decoding-xi-and-trumps-diplomacy-with-china/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-09T22:07:06+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.428338+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Former Australian PM Kevin Rudd on decoding Xi and Trump’s diplomacy with China",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "265cbdd55ecdff1df0d3fb708d7248de3f53e4dcb70db60f9a691d03d185b1af",
+    "title": "Pro-Israel provisions from major US defense bill dropped ahead of crucial vote",
+    "link": "https://www.jta.org/2026/12/09/politics/pro-israel-provisions-from-major-us-defense-bill-dropped-ahead-of-crucial-vote",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T22:06:31+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.586199+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Pro-Israel provisions from major US defense bill dropped ahead of crucial vote",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2df92301225c911f4bd5b63375c38b592c705888feb96d4b183b6d58ac020a5d",
+    "title": "Pro-Israel provisions from major US defense bill dropped ahead of crucial vote - Jewish Telegraphic Agency",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjhtc21hVUU0bFBScmxKLVphLWE4WUhpRmx2andRdThnZlpoMmlXV0xWMTVRTzFPQVRsMnI0aXBtZ3UySmxtbFVuODJSRmpXRF90dkJ4LWNPZ0tUT3U2bmVnXzRrSG9GLWg1TU9PcUd2M0JvNFdiNUVZN1g0TmVKelVmYkNfc2FEc1FvczhCSW5URzBxNHJIUF9USHJ0UzAwYjkwZnZZUi0wZHpCMVRJeURpZS1OTXhhb2c?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T22:06:31+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.461255+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Pro-Israel provisions from major US defense bill dropped ahead of crucial vote - Jewish Telegraphic Agency",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "640254a74f0a87f567ae5e5fce3c5b8b866162c236a21121e44da5a375108e3a",
+    "title": "The case for a $1.5 trillion U.S. military budget",
+    "link": "https://www.fdd.org/in_the_news/the-case-for-a-1-5-trillion-u-s-military-budget/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T21:48:03+00:00",
+    "fetched_iso": "2026-12-10T06:28:19.830289+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The case for a $1.5 trillion U.S. military budget",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "dfa7d625d1a5b41a0de884c13d9f7a37a3366bb922d823ee2feb0a83bc0a9c13",
+    "title": "The AJC is moving its archives to the YIVO Institute for Jewish Research",
+    "link": "https://www.jta.org/2026/12/09/ny/the-ajc-is-moving-its-archives-to-the-yivo-institute-for-jewish-research",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T21:46:55+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.631075+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The AJC is moving its archives to the YIVO Institute for Jewish Research",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "1da612e62ee5ba4c282830968f7c933654bb09f11af20e7bef10dad684242826",
+    "title": "The Case for Chip Controls",
+    "link": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T21:38:26+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.584753+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Case for Chip Controls",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c4a7aaae070108d1ef85fc5a47ded5ec36815429e68436f212cdb40b75d5768b",
+    "title": "Congress drops plan to merge US and Israeli military elements, with caveats - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2V3ZmdweFFKM3RMSWpubDFvOEZ2ZjBSRTVzSVNOdzJuUVpHZG5yWWVMSDZZazg4aVhQT0dJMHZGZXJwSzBxT0QxTWhIYkliWlZjc3FyWWF6ckVLZVplUnFlMEJtRElRcm1LWUd0V1IzVWdtS3JxTGhzc0ZaYWRCSU15TWhCd1Ewa0Q3N3hsM295dEFyVmJZZ25LYVI3cE9vRjlLRXItOA?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T21:38:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.716292+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Congress drops plan to merge US and Israeli military elements, with caveats - Middle East Eye",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2da6a141cfba01e36386d5a6b8bccd98647c75ec25ed13b0f12d8076cb4838e8",
+    "title": "‘Turning the page’: American Jews react to Eisenkot’s expected replacement of Netanyahu",
+    "link": "https://www.jta.org/2026/12/09/israel/turning-the-page-american-jews-react-to-eisenkot-as-prime-minister",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T21:11:56+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.687671+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "‘Turning the page’: American Jews react to Eisenkot’s expected replacement of Netanyahu",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fb59e0962ae90b15bca2627c029ba6994379b89f43c9496e3d1beb7cbe540634",
+    "title": "VP Vance hosts Hanukkah party at official residence",
+    "link": "https://www.jta.org/2026/12/09/politics/vp-vance-hosts-hanukkah-party-at-official-residence",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T21:00:43+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.730746+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "VP Vance hosts Hanukkah party at official residence",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2ad029836e49b17350c5156458185b5bb1a0a26d0a1f15b7e7d7ba175763f165",
+    "title": "Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak",
+    "link": "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T21:00:13+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.638270+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c99c86f5dc8df5934f4178d17396e17fc3355f3a52f6cd017d0138242edc5a7a",
+    "title": "Rubio says Israel, Syria quietly cooperated on shared threats",
+    "link": "https://jewishinsider.com/2026/12/rubio-says-israel-syria-quietly-cooperated-on-shared-threats/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-09T21:00:05+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.413438+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Rubio says Israel, Syria quietly cooperated on shared threats",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4e0fe0296102d0091f4495bc28cd1d8abdfc5ea88bf4122e80f07411dd173530",
+    "title": "What About Myanmar’s Digital Genocide?",
+    "link": "https://foreignpolicy.com/2026/12/09/myanmar-digital-genocide-facebook-rohingya/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T20:58:07+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.684101+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What About Myanmar’s Digital Genocide?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "bcb727446606174883c5b1f85c5385a0b9996ae8a4829e9cea58fab5e07cd36f",
+    "title": "The Death of German Exceptionalism",
+    "link": "https://foreignpolicy.com/2026/12/09/afd-germany-saxony-anhalt-exceptionalism/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T20:52:50+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.734657+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Death of German Exceptionalism",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d1d88cf657af1e924cd12dd9e58507866de18c784106dcb9ea379022f389ab35",
+    "title": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
+    "link": "https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T20:45:15+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.783713+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "703609e52da98d02a334420b9752ae5a1f3acd6f2d78ae3cf7ca79d8fba33811",
+    "title": "Fed Hikes Rates—and Signals More to Come",
+    "link": "https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T20:38:59+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.845162+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Fed Hikes Rates—and Signals More to Come",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0a2372937393b16848113ba4fc995d5077f062266f186f2a9ec254a114493036",
+    "title": "Former White House advisor says U.S. has sustainable strategy to contain Iran",
+    "link": "https://jewishinsider.com/2026/12/andy-baker-aspen-security-forum-iran-sustainable-strategy/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-09T20:37:44+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.459021+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Former White House advisor says U.S. has sustainable strategy to contain Iran",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "82fd41765bf5c40003f8e80003ad8c727d3201dc1a514fff00fcec6283f021c5",
+    "title": "Expand U.S.-Israel Testing to Field Counter-Drone Defenses Faster - JINSA",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92MUdXT1RtQnBkTmhBVXRpbXpudkxHNzlEZkNjLXRuXzcteGUxQ2I2TGphazg0MXZnU0tuTTlUVzBuTmQwamxMdkdvbE11UjJnVC1nRF9TeEY4MHBxbDhxS2hPWGdBU3BFU1RlMDBmZWx0ck8tVkE0SnNB?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T20:35:08+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.673897+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Expand U.S.-Israel Testing to Field Counter-Drone Defenses Faster - JINSA",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "eb7f44a0d49400dbaf02dfa40672c773f8c38b63b5bc7b33e3545163556f361f",
+    "title": "Section 219 is dead. Now, let's end the special relationship. - Responsible Statecraft",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxMjU1aEt0bE8zQ3o1eW43RVRwcXpDaEN2ZEZYZEZ5Qk9ZdDQtak9fQ1AyYUlUN3J1MU9uVFpfNGh4eWduZmRwQmpSQ0p1eDhseldwX2NENFdScUs5U21MTG15TFJjblVkMF9YMkhmbExuWXZjSjF6aQ?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-09T20:21:17+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.198654+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Section 219 is dead. Now, let's end the special relationship. - Responsible Statecraft",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "32838260412308bdd1701c55a34955870e9da154fa26ef93b5141b7e867be131",
+    "title": "Imagine a world without Israel. Would there be less antisemitism and more security for American Jews?",
+    "link": "https://forward.com/opinion/867613/israel-us-antisemitism-progressives/",
+    "source": "The Forward",
+    "published_iso": "2026-12-09T20:10:21+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.042426+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Imagine a world without Israel. Would there be less antisemitism and more security for American Jews?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a14365b8d7903b5a32bad1aae5a17b9812ba36760e536189e1c9ad5af5c1a447",
+    "title": "Awarding the Nobel Peace Prize to Navi Pillay betrays Elie Wiesel’s legacy",
+    "link": "https://www.jta.org/2026/12/09/ideas/awarding-the-nobel-peace-prize-to-navi-pillay-betrays-elie-wiesels-legacy",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T20:00:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.780301+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Awarding the Nobel Peace Prize to Navi Pillay betrays Elie Wiesel’s legacy",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8ae835f135fbf7080d94d684e211fc93faa7bbc762806591d1bc507d6369d27f",
+    "title": "Congress Should Not Restrict Trump’s Ability To Act Against Iran’s Proliferation Activities",
+    "link": "https://www.fdd.org/analysis/policy-briefs/congress-should-not-restrict-trumps-ability-to-act-against-irans-proliferation-activities/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T19:59:32+00:00",
+    "fetched_iso": "2026-12-10T06:28:19.980185+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Congress Should Not Restrict Trump’s Ability To Act Against Iran’s Proliferation Activities",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d6ebf86c32a29e9c68487130e4146fd9471390f80e0bac9a423545dcc1ae001b",
+    "title": "Lawmakers strip US-Israel integration section from Pentagon funding package - Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMURvUEhSa3Z5d1FaY19rdXlCdDgzbmpQenZJUUUtdjBGdEE1cUlfMmhJUHJCSERHZmkySjQ3RFFjSWlQbUMtZkJUOUt2X0o5aDFTbnpQLXpiV2Q1a3VFazkxeWZZb1JGQlB3X3B1UTk0dUpXcWNPc0lQbmJRZU9NeXJsMkc3eV9VSldydjBuLTU1WEQ0MDVVR0JFX2V0NXlzaTRnRGtMcTlUVXNiRE13OTVfQXRMNEXSAbwBQVVfeXFMT0w2QWhsa3p2SUlKY0hDcUxGTEtMTGJUcHMyMkJDSjRyUWJtT0ZPZkFGa1hrUnNGTFIydDduQW5xWV90am5lWFNzRzFHX1ZVZTlaaVJsVkdaS1pSTndFdC1waDlfTFQ1SnYyalEzRUFPTzg0NW1BYnN5VmJlRV9ITG9rcVpOUW13b1JYeWlHSHU1akdDVjZnSUlWU2twaFA3Vy1XVFB0TXEtZk8yWDBPcGNBd21kN1h6c0I0UzI?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-09T19:50:09+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.944832+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lawmakers strip US-Israel integration section from Pentagon funding package - Al Jazeera",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2a6282a89080a2fc36cea17b4f6420a08189909b410c7e9b6fd6d036c89db606",
+    "title": "Taliban incorporates foreign jihadists into its government and security forces",
+    "link": "https://www.fdd.org/analysis/taliban-incorporates-foreign-jihadists-into-its-government-and-security-forces/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T19:46:16+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.053753+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Taliban incorporates foreign jihadists into its government and security forces",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "cad4fbabf56cb79244ab8302935d794502b5d2615386d0e43f94276d789d2af8",
+    "title": "In Germany, fears that the extreme right’s rise threatens Jewish life in the country",
+    "link": "https://forward.com/opinion/867451/what-victory-of-ulrich-siegmund-extreme-right-afd-saxony-unhalt-means-for-german-jews/",
+    "source": "The Forward",
+    "published_iso": "2026-12-09T19:36:52+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.084589+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "In Germany, fears that the extreme right’s rise threatens Jewish life in the country",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "92587e978157f3f05cc467602709836dca36a422b9fb947db005c8f5aa7358c0",
+    "title": "Michelin-starred menus, Jo Malone kits and high-speed Wi-Fi: Inside EL AL’s ambitious new upgrades",
+    "link": "https://www.jta.org/2026/12/09/global/michelin-starred-menus-jo-malone-kits-and-high-speed-wi-fi-inside-el-als-ambitious-new-upgrades",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T19:15:54+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.821033+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Michelin-starred menus, Jo Malone kits and high-speed Wi-Fi: Inside EL AL’s ambitious new upgrades",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d1a276cae1992e018aea8d22e13cf22938df314ef3bf126c3628d2262faf907f",
+    "title": "The Ayatollahs and the Muslim Brotherhood: When Islamists Make Common Cause",
+    "link": "https://www.fdd.org/podcasts/the-ayatollahs-and-the-muslim-brotherhood-when-islamists-make-common-cause/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T19:12:15+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.117741+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Ayatollahs and the Muslim Brotherhood: When Islamists Make Common Cause",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fa4d7ce3008bbea653dcb8cb3bdb4244c6f208d7f386b9f1f47ed5350463f33c",
+    "title": "Escalation and Looming Threats",
+    "link": "https://www.fdd.org/analysis/escalation-and-looming-threats/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T19:06:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.192569+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Escalation and Looming Threats",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "edc6d896e803662161532c8f789b4945e6862c546b79cf56ca3e2cd2b4ca9d6f",
+    "title": "Trump threatens to pull Europe troops and aid",
+    "link": "https://www.fdd.org/in_the_news/trump-threatens-to-pull-europe-troops-and-aid/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T18:56:23+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.261035+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump threatens to pull Europe troops and aid",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "499656dcfd9c0538e10ff4ddca66806a4f6a40e6a5efddffe2c707914a3fcd70",
+    "title": "Confederate Memorial to be reinstated, renamed for Jewish sculptor who fought for the Confederacy",
+    "link": "https://www.jta.org/2026/12/09/united-states/confederate-memorial-to-be-reinstated-renamed-for-jewish-sculptor-who-fought-for-the-confederacy",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T18:54:54+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.869022+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Confederate Memorial to be reinstated, renamed for Jewish sculptor who fought for the Confederacy",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c8f90470cfbc26df64ae018fbf9b5ff37e689ea2d2106ad7dcd51a28687e9218",
+    "title": "Shalom Hartman Institute to ordain its first class of North American rabbis",
+    "link": "https://forward.com/fast-forward/867565/shalom-hartman-institute-to-ordain-its-first-class-of-north-american-rabbis/",
+    "source": "The Forward",
+    "published_iso": "2026-12-09T18:33:38+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.124746+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Shalom Hartman Institute to ordain its first class of North American rabbis",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0cdb9ab9640aa18d48c88877ee9c0ca748d695e52fc67307135fd46a69c3253b",
+    "title": "North Korea’s Kim Jong Un is stronger than ever",
+    "link": "https://www.fdd.org/analysis/north-koreas-kim-jong-un-is-stronger-than-ever/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T18:31:33+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.323338+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "North Korea’s Kim Jong Un is stronger than ever",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "77757105553d24acae98c2ba52b2dc191d78469d7e3c08ef17b306ebefdae1a3",
+    "title": "US Congress drops plan for closer Israel military ties - The Straits Times",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGIyVVRmMzZSYjZxd3l0S3BvR3dPQ0JlY3hyRmFDME9SNGFxTnlkVjM1eUo1ajFWRjZ2UjZtZTV5SjU3MktIV3ZjdlVjVlY5VElxNXZYUWZVTG5xelgxSGY5bHVWVlhsTk1oYlRjamI0WDhIQXl0WUcwSTY2UEphSUMzd1dhMWRaUk9VY1BsSHQ0ejJzcmQ3RmJDQ0d4SG9Rajk0?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T18:23:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.597606+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress drops plan for closer Israel military ties - The Straits Times",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "cf9938311e0f5998e89164e87ffd2f1cc398d4de5eeecff953b138fef6ffd6f0",
+    "title": "US Congress backs more money for military, drops plan for closer Israel ties - The Straits Times",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkYtNWNVU0pUMFJYUng4cWlXT2o1VDFrUWVsdjluczZaYVprUUVKZUlGQ3FYenFKdkFlUHBESFZUcWZwSkhhYVRQdkhubzRxWVVJYWFBMERUMFh3cEVQZ1dPdkNHN2oyU2VhZHZvOGRIQXltTUpneGd6eGI3ZTNCYmhBM2tudVBSblZsMkVMRWtJRFE5T1UzSEJzU2x5cTZQOUcyM2Rn?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T18:23:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.923990+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress backs more money for military, drops plan for closer Israel ties - The Straits Times",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "032c2967fa1234bb591308ed22f81f1899d1170d1d21ec34223ac71fbfe25e7c",
+    "title": "Georgia’s Pro-Russian Government Is Banning Opposition Parties",
+    "link": "https://foreignpolicy.com/2026/12/09/georgia-opposition-ban-parties-protests/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-09T18:16:26+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.896049+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Georgia’s Pro-Russian Government Is Banning Opposition Parties",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ecb7909084e4edd5828cc00a7854dbfd9fb7172ec1dbbfc47a0d5128d3f667fc",
+    "title": "Shalom Hartman Institute to ordain its first class of North American rabbis",
+    "link": "https://www.jta.org/2026/12/09/religion/shalom-hartman-institute-to-ordain-its-first-class-of-north-american-rabbis",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T18:07:52+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.912258+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Shalom Hartman Institute to ordain its first class of North American rabbis",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "59907c0648da820c9cd1095ba7b73b87a04da8e881d708453ab3038d0b723be4",
+    "title": "Eisenkot, Lieberman plan massive increase in defense spending through 2032 - Haaretz",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOLVBVOG5iSXJONW9RdUYxVEl4Y0tKYWF4NHMwbFBWU3U2ai1nLUNGTW5GcEJPMTdzTXV2TnBCRzd5b2JoME04RVo0bTRRTnR0T3VzNEVPN3hTd25abWFaT0xLUnpaSmpxNDdMalpRZ3YzdVRMT1hETjYyak1yWkY2OUFwc2FtZ3BUcmptNXdCX1JXWDloLXM4ejNhMzBTV1RxeTdwQVdORUN3RlNobEtkZTFoSjhhR1dCNXN5NWVMWERjZlpodUtlZnhTMXpQcDVPbVlUUnZ3M3NNOGFTdzJwdm9iV1duODhKblRSRUs0ZnJOR3hkTHZvVkdMQUxNclpITTdPMnNPaEV6RzVmN3lPRTBaQV9SOElBT1hGTDFR?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T18:04:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.880723+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Eisenkot, Lieberman plan massive increase in defense spending through 2032 - Haaretz",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fff1ebfcaf5d46109290d6b271bfcfe7a470c93e17240a3848275f9999c8656f",
+    "title": "Former Diaspora ministers urge Eisenkot to keep standalone ministry before coalition vote",
+    "link": "https://ejewishphilanthropy.com/former-diaspora-ministers-urge-eisenkot-to-keep-standalone-ministry-before-coalition-vote/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-09T17:56:41+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.252087+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Former Diaspora ministers urge Eisenkot to keep standalone ministry before coalition vote",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d506e8ec778b44e9d39632cb562f1d775e863a787aa0530da7673bb4386b48aa",
+    "title": "Tidbits: Antique dreidel discovered in a Polish field",
+    "link": "https://forward.com/yiddish/867517/tidbits-antique-dreidel-discovered-in-a-polish-field/",
+    "source": "The Forward",
+    "published_iso": "2026-12-09T17:34:59+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.160492+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Tidbits: Antique dreidel discovered in a Polish field",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9eca20dca14700a5fe87a536f6884f92a69a7da5ee1aff60eaa671fbcd3a3eab",
+    "title": "US lawmakers poised to reject effort to expand security ties with Israel - The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYU9MQTlfOWNlYzQzSXI2bF8wdFZHMkktY1hNX0JleFUxVk5lSW9IY0tnUVh4UGlFTXBqY1B6ZWRaOXlyZjVUT2pJNlBZX1ZydGZDMXNMcWdGU1Biby1Cc29fb2Y0YVA1RzJzbm5SVGV3WE1VYmpIdXJQNDQzS2x3ZUJreVRSRnhncUtrQlRUU1YxWU1SWU10RDBIekNhVmtjWEpFdFRn0gGrAUFVX3lxTE9leUVSbnpyckFsLU10dkVDcGFjcEVtbTlyNDJTWXJFRXVXQ3FVN3E0bU5uWWQ0MGtDaEhva3dHZVF6WER2YmhudVB6cVBMLVpRV0tTdjYyNmlGMFJMU3cwY0VtRk9zS1BjZkV0U1p3dl9LRmJqeWtReU9CYkRyU0syNks5aFl2N0t0ckpmLUQyWWhpNjFCa25paDRoUmNEa3dDaTNoanNoWGhYYw?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T17:23:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.841856+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US lawmakers poised to reject effort to expand security ties with Israel - The Times of Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8d990eb94c60d6c587156af1f740f7374993c924eba1d93067e6def0dbd69050",
+    "title": "Senate fails to block Trump’s nuclear deal with Saudi Arabia",
+    "link": "https://forward.com/fast-forward/867508/senate-fails-to-block-trumps-nuclear-deal-with-saudi-arabia/",
+    "source": "The Forward",
+    "published_iso": "2026-12-09T17:20:09+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.214014+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Senate fails to block Trump’s nuclear deal with Saudi Arabia",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b32acbac1a04913f22d21faa4de61d4bf2bd6d710ee57962be88ef2025cc899f",
+    "title": "Senate fails to block Trump’s nuclear deal with Saudi Arabia",
+    "link": "https://www.jta.org/2026/12/09/united-states/senate-fails-to-block-trumps-nuclear-deal-with-saudi-arabia",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-09T16:59:59+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.960946+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Senate fails to block Trump’s nuclear deal with Saudi Arabia",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "161ad4ba97d6d4521b7b2f9655b9be55c38da40ce381a0b92aa515a6a75753db",
+    "title": "Ro Khanna leads bipartisan push to remove controversial US-Israel defense provision from NDAA - The American Bazaar",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWtzb2lBMjMxclBmWVFsckczd3ZFZGhhc1Y5MmEyVGhaQVNZYzFiWHVnTURlYkkybUFtRWgyVWozWDE2djdMeUxZekFIbC1laGg4SEctaXhNbUZSSDhVd21KR19qVW1mMFlSby1CUnZqUE82UU1TVXdzelI3SnRMcnZ6aG1sNnExU1M0TncyZmVWX0U2NWhKTkcxNkRrb2tKamI2M3VlN1F1QmJV?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-09T16:55:51+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.151062+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Ro Khanna leads bipartisan push to remove controversial US-Israel defense provision from NDAA - The American Bazaar",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5f3910cd8ed1580664fd3c3e8fd954382051e0ae868e9bfbfa16d18d5be4304a",
+    "title": "Concerns persist as US lawmakers drop Israel defense-integration clause, expand other military ties - Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQejhqVURWYnV0ZmJoM1Y4TmZPNmFJTDVqYy1vdzNCN3BiNmZpSG5UU2V3YWF0aDZQTHVkb3Jza2J0dXc0clBUY1EzOGJqOW1wcVNMR29jVTBGZWVQNVQ5UVFDaTAxTHp6WnVmbk9yM05aWmExTVNjdjF5Y21mTEVsbm1hbFhQNGJUaHJKTm9DYi1JUnhmTGdQdlg1cnRGRXJPQ3gyaVV6dFo5cHdSRUdwN0dpbkowMXJBaWppRHZJNERvc1RUYlFyeU94SEtNLVRYVjVSck5fdw?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-09T16:38:03+00:00",
+    "fetched_iso": "2026-12-10T06:28:21.051112+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Concerns persist as US lawmakers drop Israel defense-integration clause, expand other military ties - Anadolu Ajansı",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "748afbf46291789cae1706c24e0b618f7c9b0e5448cd713fb864f27402185675",
+    "title": "Belgium’s Ambassador to Lebanon Has a Foreign Policy of His Own",
+    "link": "https://www.fdd.org/analysis/belgiums-ambassador-to-lebanon-has-a-foreign-policy-of-his-own/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-09T16:17:56+00:00",
+    "fetched_iso": "2026-12-10T06:28:20.381280+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Belgium’s Ambassador to Lebanon Has a Foreign Policy of His Own",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "6d13711c5313496c8610259055ca8d7fca42f3ab4ce83fd84f29b72755cca212",
+    "title": "Your Daily Phil: Simple gifts: In search of the small, quirky donations that change lives",
+    "link": "https://ejewishphilanthropy.com/your-daily-phil-simple-gifts-in-search-of-the-small-quirky-donations-that-change-lives/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-09T15:42:11+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.308133+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Your Daily Phil: Simple gifts: In search of the small, quirky donations that change lives",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "f4acbd45b24b4d23c10a5aa35c40b426ca06c369d13c798a9eca3f32969e15c6",
     "title": "Red Sea Traffic is Recovering, But The Houthis Aren’t Committed to Freedom of Navigation",
     "link": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/",
@@ -93,6 +947,34 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Damascus Has Failed To Contain the Threat Posed by Foreign Jihadis",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "69cc563ac9d21ba238103729be5313b22cd51e3c7b5bd7e1fc522ac1a74c6271",
+    "title": "US-Israel military integration provisions dropped from defence bill: Reuters - War on Gaza - War on Gaza - Ahram Online",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1l6MEp4ZEd3N3ZHLWdRcGZJQTg1M0hKSTI4dVdIU0RBMlNWdjlVUFU5NTJXT2FYZkdsNDc4LVRWU1hHa1owRjhjRkx2aUQ3U1dIXzItS0NnUEtQMTNKUUsySjVmQmRYcExQVTRtbUUydDhmOVN4MEIxSEEtMFM0U2YwQkF4anRZbTdtVDNMREdZRFc0UWd5eC1ETHp3MUVSZEcySnVHNDV4R0d4U2lhYXlTZTFSWFNvUHBv?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T13:48:07+00:00",
+    "fetched_iso": "2026-12-10T06:28:23.018686+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US-Israel military integration provisions dropped from defence bill: Reuters - War on Gaza - War on Gaza - Ahram Online",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "702ca65b2325ac71e65cc9b3075a4b2ea6c01ae1d079c7591a2b0b4fcecc530d",
+    "title": "Trump Plan for U.S.-Israeli Military Integration Designed to Evade Public Scrutiny and Campaign Opposing Aid - Between The Lines",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczFkZmpWV0VyVEQyenRRX3Nydy00RUNjblJGR1RrU1ZST2RnV2ZVZ3NBZTZPT1RmcEx6a3ZucFhWbGpoNDVCQUptZ0llUjl1T0JUbUVkbzBjVGo4ZWFBUjBad1JqQlhUZTZ4ZFZsMlpYOXBVLU1jbHAxTnJnU0FYbTNDS1pkOUxOcVZySkVuWHJDRXZCRk9oQnlsbnhCSmNIdk5vOTdZcFpoeG5HNEtOTDk3Q2RzemZONVM1VHVhQkhwQ0VJeWdTYXFB?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T13:45:36+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.798677+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump Plan for U.S.-Israeli Military Integration Designed to Evade Public Scrutiny and Campaign Opposing Aid - Between The Lines",
     "implications": [
       "Analysis temporarily unavailable."
     ]
@@ -196,6 +1078,20 @@
     ]
   },
   {
+    "url_hash": "796e5e7a44980b47f190c10bac9140576ad20ac8a483f73e0b6f34153371c0eb",
+    "title": "Congress strips Pentagon–Israel military 'merger' from $1.15 trillion defense bill - thecradle.co",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHV4Sm44UGVxa2tDRWtMQjh3a1lENnhxLWdaSTZ4RzVkMGNOeXU0el9EelJqd05oenJJMTlaUUsyeDlzaUZWS0RhSElnS1ZLWkR2U1dZa2dZcWpjdkc0SF9RZmxZZnVjOFhYTE1qS0p5cWpiOEVLWXlBR0RseXN4UTNpQXRGYzBBZUFpcnN3cXc2T2JRS2FiSDlKcGhMRFQyY0Q4T0RpR0VqNUJ3?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-09T11:36:07+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.556973+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Congress strips Pentagon–Israel military 'merger' from $1.15 trillion defense bill - thecradle.co",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "009ca011a636f35cecb8aa5e2a4354431399c87ca1f5f731e4bcddffaed9f959",
     "title": "AOC’s Senate decision empowers anti-Israel left in Senate, while depriving left of presidential standard-bearer",
     "link": "https://jewishinsider.com/2026/12/alexandria-ocasio-cortez-senate-democratic-leader-2028-presidential-race/",
@@ -272,6 +1168,20 @@
     "source": "Google News - US-Israel Defense Cooperation",
     "published_iso": "2026-12-09T10:36:00+00:00",
     "fetched_iso": "2026-12-09T15:39:00.325110+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Provisions aimed at deepening US-Israel defense ties dropped from House defense bill - Cleveland Jewish News",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "555af80afcfe1686599fd82fb8e195407f90f49baf34740e10a653e3efa1cfb8",
+    "title": "Provisions aimed at deepening US-Israel defense ties dropped from House defense bill - Cleveland Jewish News",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaGtBOXpLRnZoSEdjdG5vbm10UHdpRWVLek9FQVN6RFBEVjhmbjJteWpqMUlVaXVzMWNIMjNvcXJrNGtuVU5jdkw1UTVTbkduV3lPeXgtYmNKT1JYR25UbTM2X2pick94RjQtclhyc3VjQ3g3OEIxTjZQRHZSUno3VzhLNGJ4aEFwT1lCNS1JZDJINzB3aWE4Z0w1a0ViZW1RZFZpZnYyMTJNb2tZLVVaY1pnM2dXeDdJeExFZTBVNTNzRmZ5eUNnWFdCT2ZrV0R1RlhtWjY0WkRReTE1bkZicFNUbWFHN211UHlJNWZzaEkyV09aT28zWi1HUzhvWjZTVk93ctIBmgJBVV95cUxNelByeGRuODRSYmhsZHVCQjRvVTFTdjc4R1l2ZV8xZmJXbWZDM2hZeGxEenZqczNvRks1czc2R1VJenhFUWlWX29jVXVaRGNoRXVMWUZzSHdJWV9ubWFWc05sc1llTmFIdkxEVkVhUlo0b0dyM2N1WkdNN1RaVmh4SDRFTDlhTl9DcEtzbXVSVE40djdaSWU2N0xpVHBiQjRuNXlpQ1RvMHprRHBBOUptUjA1SzRneEZURkhLa21BMHB3Nzk2S193VUVlczBJekNTN1lVQmtPS3RmTEdMZFVvMnU2Z0xXV29WUWlRLWpGNk9BSkJ0M2gyR0kwTGt3NG12YmNYc3ZXOVVsR2RLeF9ESk5jSHJoVHIxT0E?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-09T10:36:00+00:00",
+    "fetched_iso": "2026-12-10T06:28:22.758943+00:00",
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Provisions aimed at deepening US-Israel defense ties dropped from House defense bill - Cleveland Jewish News",
@@ -7877,496 +8787,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "LIVE BLOG - i24NEWS",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d28e8fe98350cd575777a65962da6b13dc292c5981dde930363b934fe229dab3",
-    "title": "Josh Shapiro slams Biden, Trump for failing to put the brakes on Netanyahu",
-    "link": "https://www.jta.org/2026/11/25/politics/josh-shapiro-slams-biden-trump-for-failing-to-put-the-brakes-on-netanyahu",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-26T03:10:23+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.472795+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Josh Shapiro slams Biden, Trump for failing to put the brakes on Netanyahu",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a0d0506c098467466279e22d2369be3217e2086cb593814667ecc3f163d77f6a",
-    "title": "Letters to the Petaluma Argus-Courier, Nov. 27, 2026 - Petaluma Argus-Courier",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckxubko0YzNhZVJiQVhzbWg4RHlSZzVlaWpNVHdFUUN4WEt0c255UUY1bExLRVZpMjJHd0J2NG1wR2xQbi1rZTMtT29IWno3bW1rZ0dCd2lreklneVQ2cHh5aV9iWHNJQnJXWnF4TG9OQkNwVExER2w5WXJxME96VlFrVllDM0xlbERSR25IeHc3QlFs?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-11-26T00:37:45+00:00",
-    "fetched_iso": "2026-11-26T11:37:16.604133+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Letters to the Petaluma Argus-Courier, Nov. 27, 2026 - Petaluma Argus-Courier",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "62991adc215bcd92409d04065c31f15708f163a0288bd7ee6b495d99a383fbc4",
-    "title": "Against an Axis of Anything",
-    "link": "https://foreignpolicy.com/2026/11/25/against-axis-of-anything/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-26T00:36:17+00:00",
-    "fetched_iso": "2026-11-26T11:37:14.619228+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Against an Axis of Anything",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6905ef6e0901405a701c28653aea7e2dc173db78c3beaf2cd1f472695178762d",
-    "title": "Gottheimer Slams Hunter College for Canceling Campus Event That Included Hillel - Algemeiner.com",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzF4T3FKcUJBa0E4LWFZT3NtM3J2YzVNZUVpb19pVzZOSExfSmtRV3RCZ0cxeFNPZ3hyNFhqbDVuVXRmdTFqZENGZDFNLVVZZlpMaUp3djZIVjZaQ1l0OThuYmpwMDZ4cWdzVC1mUHlJNU1VWXh4enpLX1ZNczd1VTgyZXRtU0h0YmxXUy1ZTHg2SFZEZHlqSjRkTHRZZnduY1JQVnpYcl9sNDRNTEE?oc=5",
-    "source": "Google News - US Antisemitism & Campus Affairs",
-    "published_iso": "2026-11-26T00:21:00+00:00",
-    "fetched_iso": "2026-11-26T11:37:16.282654+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Gottheimer Slams Hunter College for Canceling Campus Event That Included Hillel - Algemeiner.com",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bf9eba33ec3fe92783d1d250d736fceb39f14e1c581fb33161ab2d4653c69b79",
-    "title": "I Thought Being a Jewish Woman Meant Becoming a Mother. I Was Wrong.",
-    "link": "https://www.jta.org/2026/11/25/ideas/i-thought-being-a-jewish-woman-meant-becoming-a-mother-i-was-wrong",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-26T00:17:55+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.575240+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "I Thought Being a Jewish Woman Meant Becoming a Mother. I Was Wrong.",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "01635374f53c052c76b205dd25998e04e38ba72a4de066dc693b93685da2ea9b",
-    "title": "Ukraine’s Shadow War in Africa",
-    "link": "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-26T00:00:59+00:00",
-    "fetched_iso": "2026-11-26T11:37:14.742018+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ukraine’s Shadow War in Africa",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1b9e4eb0ab5e0ef45be41e0ce4a8239a66634c21ec8ac540c892bfbbfa488614",
-    "title": "Knesset advances bill to create Oct. 7 inquiry commission",
-    "link": "https://www.jta.org/2026/11/25/israel/knesset-advances-bill-to-create-oct-7-inquiry-commission",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-25T23:38:10+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.676709+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Knesset advances bill to create Oct. 7 inquiry commission",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "4a5c1da92518366109da6a2a91cd03d99a212f593506032b2409aac97a95a2a3",
-    "title": "Tariff Man Strikes Again",
-    "link": "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T23:07:50+00:00",
-    "fetched_iso": "2026-11-26T11:37:14.865287+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Tariff Man Strikes Again",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0b0f64ba058675b32618e2b9779e657527790fd50444aaf6c4011427a1a03eda",
-    "title": "Rep. Gottheimer piles pressure on Hunter College for Title VI probe - Jewish Telegraphic Agency",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk54bWthLVoxcDFYeXdDSEszMmJOQnhPamZZR0hrTlNTSWdSenpxT05GcjMtM2hIX3JhdFplMzh4TnlSM2J5X3JZcTBTTFhVaWdVTTM5NUZaelFKYkZIRHNTNGpLanpPckc3cWtfSXhLNVBmRlU5aFRMc3UxZWFpQTZWeDJPVmEwZWZMdXl6d2pjUVhrZklDQlJuUXJnX2ROX3c?oc=5",
-    "source": "Google News - NDAA / FMF / Title VI",
-    "published_iso": "2026-11-25T23:05:00+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.248643+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rep. Gottheimer piles pressure on Hunter College for Title VI probe - Jewish Telegraphic Agency",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d036cfa9b9bb491838930721d9d483d0f9efd6b0cc144bde4244c30c4a715b2e",
-    "title": "Rep. Gottheimer piles pressure on Hunter College for Title VI probe",
-    "link": "https://www.jta.org/2026/11/25/ny/rep-gottheimer-piles-pressure-on-hunter-college-for-title-vi-probe",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-25T23:05:00+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.783546+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rep. Gottheimer piles pressure on Hunter College for Title VI probe",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b3d5b48ae537eded6fa9127156e25e9c01872349c9eb71df0f6eae09e23ef184",
-    "title": "Kushner tells Israel to swap war room for boardroom",
-    "link": "https://jewishinsider.com/2026/11/kushner-tells-israel-to-swap-war-room-for-boardroom/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-25T22:27:45+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.367659+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Kushner tells Israel to swap war room for boardroom",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c44c9c69226ad085934d1ee2e0a18e66d20d890c8ab9bcbdf29bbe853d2edb17",
-    "title": "What are the criminal cases against Netanyahu now coming into question?",
-    "link": "https://forward.com/fast-forward/865054/what-are-the-criminal-cases-against-netanyahu-now-coming-into-question/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T22:00:19+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.402581+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What are the criminal cases against Netanyahu now coming into question?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "96756ed23528d98081adb40425c110e93148c8994017da4b328f8cda67bddb7b",
-    "title": "What Trump should do next about Iran",
-    "link": "https://www.atlanticcouncil.org/dispatches/what-trump-should-do-next-about-iran/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-25T21:56:08+00:00",
-    "fetched_iso": "2026-11-25T22:01:41.263824+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What Trump should do next about Iran",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d2756359c4233ba813bf808067b04719b7e42e51e5e0b078d7dfb8d6d5642146",
-    "title": "Hunter College plans to require student ‘dialogue’ training amid allegations of antisemitism",
-    "link": "https://forward.com/news/865033/hunter-college-hillel-sjp-diaogue-training/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T21:43:29+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.498736+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Hunter College plans to require student ‘dialogue’ training amid allegations of antisemitism",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "658ee5ce229805f1bcd55cfc247b1ae04723d84d15b55c5d373632c7bace62b3",
-    "title": "German Culture Could Soon Be Officially Anti-German",
-    "link": "https://foreignpolicy.com/2026/11/25/germany-afd-culture-policy-bauhaus/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T21:27:50+00:00",
-    "fetched_iso": "2026-11-26T11:37:15.016168+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "German Culture Could Soon Be Officially Anti-German",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3e59c4ada9bc2f4cc663392f2896017fed879138c410e403ce1ab7bbd438aae8",
-    "title": "What are the criminal cases against Netanyahu now coming into question?",
-    "link": "https://www.jta.org/2026/11/25/israel/what-are-the-criminal-cases-against-netanyahu-now-coming-into-question",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-25T21:15:40+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.077667+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What are the criminal cases against Netanyahu now coming into question?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "5a5cad381e5f60244f8a70d4613f7395678757ea695da80fbcd2ce23bde605bb",
-    "title": "Israel to honor Steny Hoyer, Haim Saban, Mike Evans and others for standing by the Jewish state",
-    "link": "https://forward.com/fast-forward/865021/israel-to-honor-steny-hoyer-haim-saban-mike-evans-and-others-for-standing-by-the-jewish-state/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T21:12:51+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.611430+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Israel to honor Steny Hoyer, Haim Saban, Mike Evans and others for standing by the Jewish state",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f61bf3acac27fa550b15aee502bb44459af504d28392a0e5804a2f307f455eab",
-    "title": "Writer who blamed Holocaust on ‘zios’ to headline ‘Doctors Against Genocide’ fundraiser",
-    "link": "https://jewishinsider.com/2026/11/susan-abul-hawa-doctors-against-genocide-fundraiser-antisemitism/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-11-25T21:12:12+00:00",
-    "fetched_iso": "2026-11-25T22:01:42.684350+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Writer who blamed Holocaust on ‘zios’ to headline ‘Doctors Against Genocide’ fundraiser",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b755f7accc2500c6f8e763ef25a2ceb6028f3efd8b49f59b59039f16fea5b1b8",
-    "title": "Robbery with ‘potential antisemitic motivation’ near Rutgers campus, university says - JNS",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVR2eEhDZExYUi16emVua1FBWnhzWmwzUzVCMVBnejZrdElha2c2VHBLLTd5LThRTVdCVUdjQjh4dHNvM3V5SGZDenFfUEJZdjk4V1NEX2tWZFE2NVJEYTJMcVIxek9oa2xZNEtNZHUwLW5wQVlfU0RYNzZtS2JWTEFzREhSek83Z0YwcjNBQk5DX1BvTXJXVXFNNDhqdDd3WnJ1VUlnU0FTZjlRVThOZmxHY0NxZw?oc=5",
-    "source": "Google News - US Antisemitism & Campus Affairs",
-    "published_iso": "2026-11-25T20:56:29+00:00",
-    "fetched_iso": "2026-11-26T11:37:16.399681+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Robbery with ‘potential antisemitic motivation’ near Rutgers campus, university says - JNS",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "db3b24715e115ba7e193d115cd7e9f37b9c75f22e4c9d3381208bec0fe749344",
-    "title": "US ambassador to Israel undercuts Trump's announcement that aid to Israel will end this year - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmE1dUNUWmhRQWZUNTNmc0l6bjdJWWNhOFh3RTk1ejF2cGxjckJpTmlDR0x6ak10bmxQRXg3dUdYNW9IMWZMMkhpX2x3NXVJcWJvVFAzVkRFcG53blo5WnpiZkpmXzBRZ1BPQ0hfVDdmaXNrVkloM0VnYVBIT19sRXpiVTlDWHhGblVtM1h4RFlSdUV5Nm13WHIxOW5YYzdRVzhIVHQwSDd1NWllWHhz?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-11-25T20:38:00+00:00",
-    "fetched_iso": "2026-11-26T11:37:16.509685+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "US ambassador to Israel undercuts Trump's announcement that aid to Israel will end this year - Middle East Eye",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "242fa705cab1a0f3ceb76b594a66f815443f6fa8acef7b42b71bbcfb61cf744f",
-    "title": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel",
-    "link": "https://www.jta.org/2026/11/25/israel/steny-hoyer-haim-saban-mike-evans-among-9-figures-to-be-honored-by-israel",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-25T20:20:06+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.187276+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Steny Hoyer, Haim Saban, Mike Evans among 9 figures to be honored by Israel",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6727f39191f908ca534d9df3ad81f44ef312c3541a3ca8a9a20102f23aadf964",
-    "title": "De Gaulle and the Art of European Defiance",
-    "link": "https://foreignpolicy.com/2026/11/25/review-de-gaulle-film-resistance-liberte-world-war-ii/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T20:00:29+00:00",
-    "fetched_iso": "2026-11-25T22:01:41.825365+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "De Gaulle and the Art of European Defiance",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "14b8b09e77986f5dd289ff63fa5f3f77d126af9e8bd519470f26918f70ee12eb",
-    "title": "Trump’s ‘Unprecedented Intervention’ in Nvidia",
-    "link": "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T19:58:04+00:00",
-    "fetched_iso": "2026-11-25T22:01:41.932312+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Trump’s ‘Unprecedented Intervention’ in Nvidia",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f9b3f5834c827316ae2efb7c2744b9b3469c0edad569dc30b6f71f407dd450ee",
-    "title": "Do Democrats Disagree?",
-    "link": "https://foreignpolicy.com/2026/11/25/democratic-congress-foreign-policy-party-divisions-matt-duss/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T19:47:54+00:00",
-    "fetched_iso": "2026-11-25T22:01:42.036332+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Do Democrats Disagree?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "734dcb2a485750a12261c6d3386e0dc371d58ced0b8672b6eda1f6108b397982",
-    "title": "Nepal’s New Leader Reaffirms Ties With India",
-    "link": "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T19:28:39+00:00",
-    "fetched_iso": "2026-11-25T22:01:42.131923+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Nepal’s New Leader Reaffirms Ties With India",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "915f21a44a11759c4a7d13f5121d001eddda12f7352002bb4a8255f526515846",
-    "title": "Why Trump’s newest tariffs could stick",
-    "link": "https://www.atlanticcouncil.org/content-series/fastthinking/why-trumps-newest-tariffs-are-made-to-stick/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-25T18:57:39+00:00",
-    "fetched_iso": "2026-11-25T22:01:41.374967+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why Trump’s newest tariffs could stick",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0bcd73b49531af781d4174f8129a57fc7594f51fb1517b1c852c4caf7d7db28f",
-    "title": "Will Netanyahu lead Israel into another war with Iran before a new leader takes over?",
-    "link": "https://forward.com/opinion/864994/netanyahu-israel-iran-war-eisenkot/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T18:57:33+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.707263+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Will Netanyahu lead Israel into another war with Iran before a new leader takes over?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "7c40e91429de5a08fd2c0c7c2e0ccadffd25bcc60f5216920c329f7fb99b9415",
-    "title": "Arms Control Pledges Are Hard to Keep, But Talking Helps",
-    "link": "https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T18:32:09+00:00",
-    "fetched_iso": "2026-11-25T22:01:42.231738+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Arms Control Pledges Are Hard to Keep, But Talking Helps",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "33154e73e726079b2005266311066d6aa39861616164383b54e4a1727947acb2",
-    "title": "Jewish Paralympian wins ‘Dancing with the Stars’",
-    "link": "https://forward.com/fast-forward/864982/jewish-paralympian-wins-dancing-with-the-stars/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T17:38:12+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.801563+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jewish Paralympian wins ‘Dancing with the Stars’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "2b7c99f78e1f1d17a8060aa6eb825dc8cbe666e919cf68aa7238222373cd5157",
-    "title": "Baghdad bargains, the Houthis advance",
-    "link": "https://www.fdd.org/podcasts/baghdad-bargains-the-houthis-advance/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-25T17:20:39+00:00",
-    "fetched_iso": "2026-11-25T22:01:40.738568+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Baghdad bargains, the Houthis advance",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cbaf19ef754a01b93a0bcbf6fd408cc251fea3417d63da6b2b2b358a820b21fd",
-    "title": "Jewish Paralympian wins ‘Dancing with the Stars’",
-    "link": "https://www.jta.org/2026/11/25/culture/jewish-paralympian-wins-dancing-with-the-stars",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-25T17:02:07+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.295881+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jewish Paralympian wins ‘Dancing with the Stars’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1b98ba19300962a277bc088ea5c826fbb580164e0ef93f8fdbd241cd38f595cb",
-    "title": "Trump Is Desperate For a Ukraine Deal, but the Window Is Closing",
-    "link": "https://foreignpolicy.com/2026/11/25/trump-putin-ukraine-russia-peace-deal-corruption-kushner-witkoff/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-11-25T16:47:32+00:00",
-    "fetched_iso": "2026-11-25T22:01:42.345880+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Trump Is Desperate For a Ukraine Deal, but the Window Is Closing",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "93af78bde2972504e062a98febac5b39753c5324c755122f171229083294df4f",
-    "title": "Immanuel Kant praised ordinary heroes — Jensen Huang and Nvidia’s board are not among them",
-    "link": "https://forward.com/opinion/864895/heroism-jensen-huang-nvidia-susan-neiman-morality/",
-    "source": "The Forward",
-    "published_iso": "2026-11-25T16:38:59+00:00",
-    "fetched_iso": "2026-11-25T22:01:43.905693+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Immanuel Kant praised ordinary heroes — Jensen Huang and Nvidia’s board are not among them",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "baf437e5e39985a0970e86cfa632d73bc441360ba633856a7a1711ef62e8f090",
-    "title": "What it will take for nuclear energy to take off across Europe",
-    "link": "https://www.atlanticcouncil.org/commentary/event-recap/what-it-will-take-for-nuclear-energy-to-take-off-across-europe/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-11-25T16:13:54+00:00",
-    "fetched_iso": "2026-11-25T22:01:41.487298+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What it will take for nuclear energy to take off across Europe",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0ae06f4cfd5ee34b1c12377e6eab15a5c114a2c398541cbb2b5eecf37c2a0b4e",
-    "title": "Out of South Africa",
-    "link": "https://www.fdd.org/podcasts/out-of-south-africa-2/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-11-25T15:57:55+00:00",
-    "fetched_iso": "2026-11-25T22:01:40.911187+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Out of South Africa",
     "implications": [
       "Analysis temporarily unavailable."
     ]
