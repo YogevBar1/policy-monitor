@@ -1,5 +1,495 @@
 [
   {
+    "url_hash": "6acdcf094c32b7f5a27b0211e555dbf9a603c3293f8230f4ec6a71fdc7e17e3e",
+    "title": "Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-12T15:00:33+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.485154+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "aaa2ab7a1644d70cfedef9a6f7b9db635409fafe25d2f39956d59c1b91a2fdf1",
+    "title": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
+    "link": "https://forward.com/fast-forward/868219/some-jewish-anti-zionists-worry-pro-palestinian-activism-could-lose-momentum-with-netanyahu-gone/",
+    "source": "The Forward",
+    "published_iso": "2026-12-12T12:02:11+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.890108+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "89306dce0dc1e01a1e4cc025b94e7e451431d8e6e52e6095222ad3689055910a",
+    "title": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
+    "link": "https://forward.com/fast-forward/868273/trump-says-it-was-time-for-netanyahus-departure-welcomes-eisenkot/",
+    "source": "The Forward",
+    "published_iso": "2026-12-12T12:00:07+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.948659+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c1c96a7a13c48af28f6a8990137581bbe72680c84c3fff9e04b60bb953542299",
+    "title": "What will Eisenkot do? How Israel’s policies are (and aren’t) changing",
+    "link": "https://forward.com/fast-forward/868138/eisenkot-policies-israel-after-netanyahu/",
+    "source": "The Forward",
+    "published_iso": "2026-12-12T11:58:56+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.067012+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What will Eisenkot do? How Israel’s policies are (and aren’t) changing",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4ddeecc0423bc98b1dcf4c63555fce12929c1bbbe14ed030d1c739e0bc76bd9e",
+    "title": "Europe’s leaders cautiously hail ‘new chapter’ of Israel relations under Eisenkot",
+    "link": "https://forward.com/fast-forward/868225/europes-leaders-cautiously-hail-new-chapter-of-israel-relations-under-eisenkot/",
+    "source": "The Forward",
+    "published_iso": "2026-12-12T11:44:18+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.133984+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Europe’s leaders cautiously hail ‘new chapter’ of Israel relations under Eisenkot",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f984e6361c79eef53acd7cd1d1a839989ca73474c65ae3f62321bf3fca654674",
+    "title": "Doomscaping the Future US-Israel Relationship - The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWdQQnptWWRwQ1lwMm9OVDg4ak44Vk9NbV9RVkJJNzZJOVg4eUszbmNuUFNBbDYyb21hRXFfQTlONW1QYXdyOGpyZGpXSXNFYmpOSzlJeW5rZmRxWVotbWc3dkVPcFNRZU1UeHJ4SFVsZ3lXeGUzeW5JLXU4blpTTGZVVEE?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-12T07:59:00+00:00",
+    "fetched_iso": "2026-12-12T17:28:38.021736+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Doomscaping the Future US-Israel Relationship - The Times of Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2b4e7ffbdc5901ac4f5d1b0da4705fe08ceb9a8d75670d82dad922a084f71da2",
+    "title": "Why Dropping Israel Defense Clauses From The 2027 Ndaa Signa - ИФЗ РАН",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR056QXg1LTVMM1FzMlVJZkJqcW9JZEV4TTg2cHJxMnIzNUtCVWRpcDFFWktyRXFKckZGaUg5OXgxM0FWc1l4eHk1QUNwWDMyLVUzNWNBV1lJdDVPQy1WR2NuczN1Zk1yVTl5MDRRM2pxTmw2bmxQRzNGQjRCaml4cFdVbkJONWZnRlBRYXZvUWRJTmpvOTk3WHZsaE4?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-12T05:31:58+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.357146+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Why Dropping Israel Defense Clauses From The 2027 Ndaa Signa - ИФЗ РАН",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "24eabb9e407bafdf5a368db0dc776b8e38cf5735a97b21f288ba5942247f8283",
+    "title": "The New Congress Must Right-Size the U.S.-Israel Relationship - The American Conservative",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDgzVXpkUkdhcUpKdG43b0Z4NHRNbmJDTXNHTFZBMXI2Y1M3WUplUFJOUXhNcHBxVHJfR2pmZ2pka2tjbHN2NmtKQUlRWG1xM3NidXBiRWN5NXkxZllZTHoxVHlDU0hycjZfT0IxNWk2dzNCVXlMa3JIWWdNc3RHRWtfX0FNZ3doQ2lKR0p5MlBnUkdaX0RhRUtSSDNvaG0yT0E?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-12T05:01:00+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.847007+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The New Congress Must Right-Size the U.S.-Israel Relationship - The American Conservative",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5847aee0e6fe24f2bf0cbd51871fb181611039962135fb0e27075c71deeba979",
+    "title": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact - South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXNjVmxKTmx1d0t5NlEyRm9tcjdRakNLOWR5UUJ3UXdqbW1rUEVFaXh5SC1YbmZBOG9iQjUtWElVQktIeGpfc0lEdGFrWWp3VnZxTHp2TDBYNENLamJtMzJJSElaS0FDQ1lzaVZib2JBZEtGVW95VWg4aFZqSDg3ZVN6WWJHSkhIN3ZkTTZoMkVEWnpyQmhud0lYVUdKU2xyY2s1U1F1aEN6bER2YmhsX25oS1lXMjRucXhPLUhIX1VoVzVlX05v0gHHAUFVX3lxTE5LX1o4SWNUQlRJbmRhYk9qVzAzeV9SYzhQOUJKZWlBMWFCXzYydGpfYUR5bG1mTm1fTm1tS19oZ25NeFpwZnN4bTRjQW41TG9WWFdfOWUtR1B1eHlsMnE3bnIzLVA5M05IVE0wWXhsNTJsR2dhOG9uTWNFQXNvM3lvMFg4czVxanE5aE9PVU10UktOUmFHblpubnFBYnowVUJHSUFZOW5yN01vNXpsWDZFVWQwMFVpZXZQRHl4VzNQRndSd3QtUmM?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-12T04:46:53+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.719786+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact - South China Morning Post",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "6669e78feefdcbdc3d2d996ed1139f370d7a2439d466fd46a0be80748ce80130",
+    "title": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact - South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVmtjRDllaVRkUDBWMHAxcjkwUTVwNF9hbEFsbGEtWFBCNHhoeEJFUkJ5REVnei1CdUFHd1pMc1BPRnZUWmtZZ3ZYSDM1ZlhSX2Q5b1dMVVdBa1h0bm9TRUVCN1cydWdPRzdydVhTdDBvU2JuTXVUOFVyTkFiTU9JT2pPTmttenFpbUFkU3RfdWtXZlRjSmg2QlhDQTZCZkFDTFRiSHZYYUVpc1VJeE85ZVZObWstOUFjQUJtV3h5SEY2SGxXd2JkZlo4a2F2T3pXcmZtdmxJLUF0VU5DbGxkS2Q3REdaVVhxdUtEaHJVVQ?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-12T04:46:53+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.779111+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact - South China Morning Post",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f5756db8c4fb146d44085aa88f374601403abbd59714915f75bb295b02993eb3",
+    "title": "After the Park Slope Food Coop’s boycott of Israel, some quit — and the rest stayed to put in the work",
+    "link": "https://forward.com/culture/868249/park-slope-food-coop-israel-boycott-aftermath/",
+    "source": "The Forward",
+    "published_iso": "2026-12-12T03:53:23+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.237911+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "After the Park Slope Food Coop’s boycott of Israel, some quit — and the rest stayed to put in the work",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f61b5c85f1f3b939b55a6a95d3b1ee1c8d477c22b8eb7428775ebbfc17e499ff",
+    "title": "US Congress approves funding bill to avert government shutdown - The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1p4M1VFNl9MdjQ1bndzTUpSU3R6TTVOM2hEUGt0VUpfLThIOVpNZXl4dzctdGNPdm5ZcnQ5RWtDcXBrNzNSS1NzekptYklSX1M2MERrZmdlWEpyYTFaSTJ4bVhjdFpiVjdVOUhxbHY4VGNic0dFYURKU254NkNKd2E3MjAzUnA3Z0MyME9RTGJZd3hvc2ZraWpsVEZjcWhCV3Q2YVlSTmc3X0N2?oc=5",
+    "source": "Google News - Congress & Israel",
+    "published_iso": "2026-12-12T02:12:15+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.666961+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "US Congress approves funding bill to avert government shutdown - The Times of Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0cdcce60e06b9e8ca67ae425f0bcc8684acb0a251d0e9a3d4b97510bcfdb2218",
+    "title": "Mamdani says he’s ‘thankful’ Netanyahu was ousted",
+    "link": "https://www.jta.org/2026/12/11/ny/mamdani-says-hes-thankful-netanyahu-was-ousted",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-12T00:25:28+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.532963+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Mamdani says he’s ‘thankful’ Netanyahu was ousted",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "bcbd9aeb52b985de7039ad8693df160a029d48f73dde771566b9c8b911b2e6d9",
+    "title": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
+    "link": "https://www.jta.org/2026/12/11/israel/trump-says-it-was-time-for-netanyahus-departure-welcomes-eisenkot",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-11T23:45:57+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.595890+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump says ’it was time’ for Netanyahu’s departure, welcomes Eisenkot",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "7bc0ea9e0ea72d9d51dbbce67c0b0afbea61646891170eb350b3a94079b7c56b",
+    "title": "Democrats NDAA is far better for Israel than they would have wanted. Huge fuck you to Democrat base and voters. - Substack",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsaEZhXzNWNHdnZmYtVFpjYUcwLWZjTktrbXZqQV80bGd0T0FEWGhJVXR2Vm0wTUltcTlCOFlleEpKdDJGWjJEaUl6TGh6enJnVFdPYnBkamc3QQ?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-11T23:28:46+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.417891+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Democrats NDAA is far better for Israel than they would have wanted. Huge fuck you to Democrat base and voters. - Substack",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "34b2b44f6d1d6c3bc41c47b294fbfc1f68f16a5125b271821a22cb5c24436ac1",
+    "title": "In this Christmas flick, Jews kill babies — what could possibly go wrong?",
+    "link": "https://forward.com/culture/film-tv/868165/zero-ad-birth-of-christ-film-angel-studios-antisemitism/",
+    "source": "The Forward",
+    "published_iso": "2026-12-11T22:26:03+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.317184+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "In this Christmas flick, Jews kill babies — what could possibly go wrong?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c9d53f72ceedb155a4c0eefdc35ee00c5648166a7310a13a1b496a566b17088d",
+    "title": "Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’",
+    "link": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-11T22:04:42+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.597555+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Nasdaq CEO Adena Friedman: ‘Let’s make IPOs great again’",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ad87c4cecdfc2006a45b95e7cbba1b20c1cb544657b0211c477c0aa0a8836118",
+    "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+    "link": "https://www.fdd.org/analysis/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-11T21:48:21+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.045931+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Adversary drone cooperation expands amid new, higher casualty numbers",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b8866707fcd91296c4e2670529c59c551b2a126cae8633558968906096c3d48a",
+    "title": "Turkey’s Gold Mine in Niger Puts Ankara in the Race for Uranium",
+    "link": "https://www.fdd.org/analysis/turkeys-gold-mine-in-niger-puts-ankara-in-the-race-for-uranium/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-11T21:41:57+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.231640+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Turkey’s Gold Mine in Niger Puts Ankara in the Race for Uranium",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4cd888433e789f8ecf8d81463d96ffe941f6b014c77c90db861eebd70faa8f95",
+    "title": "Insights and outcomes from the first island chain defense and economic security dialogue",
+    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/insights-and-outcomes-from-the-first-island-chain-defense-and-economic-security-dialogue/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-11T21:36:02+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.659990+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Insights and outcomes from the first island chain defense and economic security dialogue",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8d29eba1f2e34f7bafda898f274a254c395c27e79b35833973408467a5083591",
+    "title": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+    "link": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T21:35:18+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.863807+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a84f9a7060e4749fe57d7bd52019b8872a1bc2f260b24d7ae32e1e20e8eef601",
+    "title": "Europe’s leaders cautiously hail ‘new chapter’ of Israel relations under Eisenkot",
+    "link": "https://www.jta.org/2026/12/11/global/europes-leaders-cautiously-hail-new-chapter-of-israel-relations-under-eisenkot",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-11T21:34:09+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.714448+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Europe’s leaders cautiously hail ‘new chapter’ of Israel relations under Eisenkot",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2b0c050b1c2dcd5f613bf000a77b71200703121b0095a56663277c07949b423f",
+    "title": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
+    "link": "https://www.jta.org/2026/12/11/united-states/some-jewish-anti-zionists-worry-pro-palestinian-activism-could-lose-momentum-with-netanyahu-gone",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-11T21:17:34+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.771405+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Some Jewish anti-Zionists worry pro-Palestinian activism could lose momentum with Netanyahu gone",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e379c115c47fcd88af1334188f55fe2406b769ddde80c023b826dac11ad70bbf",
+    "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027",
+    "link": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-11T21:01:53+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.787549+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2a6923b583a0257da3c00716e540a094eead9a1552dc517244e1851f19f89589",
+    "title": "World Court’s genocide ruling puts U.S. and allied forces at risk",
+    "link": "https://www.fdd.org/analysis/world-courts-genocide-ruling-puts-u-s-and-allied-forces-at-risk/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-11T20:42:31+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.313634+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "World Court’s genocide ruling puts U.S. and allied forces at risk",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e74a475b8c5f92ae0bd5f836a8f2521c4f37478b03af92b92d91089ca51cb5b0",
+    "title": "Congress drops ‘Deadly Merger,’ Section 219, from National Defense Authorization Act - Fight Back! News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYi1OQzJTd0YzSG9pQ01wY1VRdmlDVlJhdXhMNnlVYUxuV0t5b3lSMloxNlNYN3NOSWxjX0dOdWRqU093Y3ExTUFPQTVwc285Z3cwSTVOWVBsQjVLMTQzT040aWpFMkxMTUxxSVpOUlFkLTJacFBteTlCRHlWeHl5TnJvc1kyQ1lqX3Nmd19qeG85dWtMV092cHJYRVZVZw?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-11T20:34:30+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.917213+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Congress drops ‘Deadly Merger,’ Section 219, from National Defense Authorization Act - Fight Back! News",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f3d4acfd4b384a11c9d2854e7018ac3a431b7ea0849e5f6716ef60009dc563c8",
+    "title": "The one Hanukkah tradition that forgetting has taught me to remember",
+    "link": "https://forward.com/culture/868186/hanukkah-memory-forgetting-sabbath-candlesticks-menorah/",
+    "source": "The Forward",
+    "published_iso": "2026-12-11T20:33:33+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.416511+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The one Hanukkah tradition that forgetting has taught me to remember",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "73ceea97b6a17dc0332ec5482cb4317688549e7276cc48cbbe68b7dcf5511ef2",
+    "title": "The Authoritarian AI Paradox",
+    "link": "https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T20:00:12+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.929126+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Authoritarian AI Paradox",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "7d67ab9d15dff8687befa84af19b679710779b71c65a0bb3b8096403d4341b8e",
+    "title": "For Black Jews like me, Hanukkah isn’t only the festival of lights; it’s the festival of fighters",
+    "link": "https://forward.com/opinion/868009/hanukkah-for-black-jews-festival-of-fighters-judah-maccabee-capers-funnye/",
+    "source": "The Forward",
+    "published_iso": "2026-12-11T19:37:44+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.470123+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "For Black Jews like me, Hanukkah isn’t only the festival of lights; it’s the festival of fighters",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b4b8065a601b18d25cbc792ea5ba3310bd47ba3e7c71a6c952c1225b9448d80a",
+    "title": "Here Comes a ‘Dr. Strangelove’ for AI",
+    "link": "https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T19:30:46+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.997669+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Here Comes a ‘Dr. Strangelove’ for AI",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e1b9cac50ce065254b303df9d0c257ef7711ccb00f574c1e8f87eb470d301921",
+    "title": "What in the World?",
+    "link": "https://foreignpolicy.com/2026/12/11/news-quiz-trump-demand-afd-germany-iran-shutdown-taliban/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T19:23:04+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.117026+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What in the World?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "daa79e82e715c516bef4b2875a63b07bcad30420098227141f5311c3e9e0e637",
+    "title": "The Maccabees succumbed to infighting — here’s our chance to do better",
+    "link": "https://forward.com/forward-newsletters/looking-forward/868111/hanukkah-zionist-antizionist-debate-meaning-holiday-israel/",
+    "source": "The Forward",
+    "published_iso": "2026-12-11T19:00:59+00:00",
+    "fetched_iso": "2026-12-12T17:28:37.603928+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Maccabees succumbed to infighting — here’s our chance to do better",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d39603e80530346a480270bd826e9f5b9ba32b8cf3fc38454f06fb2a49c8dafd",
+    "title": "The Jews Who Rejected Zionism",
+    "link": "https://foreignpolicy.com/2026/12/11/israel-jews-zionism-bund-orthodox-moser-crabapple/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T19:00:34+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.189088+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Jews Who Rejected Zionism",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "89c4370d4d2acc6c31b2afff7177087244905f13af5a5d50a8c142bb6d0516f1",
+    "title": "House to Examine Russian Threats to Baltic Security Amid Tensions",
+    "link": "https://www.fdd.org/in_the_news/quotes/house-to-examine-russian-threats-to-baltic-security-amid-tensions/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-11T18:56:26+00:00",
+    "fetched_iso": "2026-12-12T17:28:35.404916+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "House to Examine Russian Threats to Baltic Security Amid Tensions",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a5365ac51da3a54460b8a89fc22d4a10e53b4445eca796c49f5025ed659e3b9b",
+    "title": "Why Declining Immigration Is Bad for America",
+    "link": "https://foreignpolicy.com/2026/12/11/us-immigration-policy-population-decline-trump-economy/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-11T18:45:48+00:00",
+    "fetched_iso": "2026-12-12T17:28:36.301167+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Why Declining Immigration Is Bad for America",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "95ab32035f2d04cfda51837f258f0191e43fe24aebdd18474d9d3e0d6a66e152",
     "title": "Trump Is Turning the Screws on Japan (Again)",
     "link": "https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/",
@@ -10061,118 +10551,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Israel’s treatment of Arab citizens could reshape its alliance with the US - opinion - The Jerusalem Post",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3b2d5ff14435560451d34846356e826e4f90d55942b4e9b835aace9c02a2dd1c",
-    "title": "Mamdani and Democratic Socialists triumphed in NYC — will infighting over Israel keep that from happening in Berlin?",
-    "link": "https://forward.com/opinion/865168/die-linke-germany-election-berlin-mayor-elif-eralp-vanessa-emde-mamdani-new-york/",
-    "source": "The Forward",
-    "published_iso": "2026-11-28T15:00:22+00:00",
-    "fetched_iso": "2026-11-28T20:38:45.082890+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Mamdani and Democratic Socialists triumphed in NYC — will infighting over Israel keep that from happening in Berlin?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ff86de9e6c4b65b0abcfd728a644359832cdfa0817f4f431a02fd2e3e78068c0",
-    "title": "Why a Nazi’s granddaughter keeps telling Jewish stories",
-    "link": "https://forward.com/culture/film-tv/864658/kat-rohrer-austrian-film-director-nazi-jewish-holocaust-stories/",
-    "source": "The Forward",
-    "published_iso": "2026-11-28T14:00:43+00:00",
-    "fetched_iso": "2026-11-28T20:38:45.247424+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why a Nazi’s granddaughter keeps telling Jewish stories",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "19a0bf108a480af9266a5d49da7559116da44d1313ecc3a4e362ea9d64ae84b0",
-    "title": "The first bible published in North America had one goal: Converting Native Americans",
-    "link": "https://forward.com/opinion/865171/the-first-bible-colonies-wampanoag-convert-native-americans/",
-    "source": "The Forward",
-    "published_iso": "2026-11-28T12:00:53+00:00",
-    "fetched_iso": "2026-11-28T20:38:45.394513+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The first bible published in North America had one goal: Converting Native Americans",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c957d496a186be106a78d55e0fb2b2fb8e8ab853181c43dcb5686ac2aa75df2c",
-    "title": "Why I go to shul on Shabbat — and church on Sunday",
-    "link": "https://forward.com/opinion/864919/black-christian-temple-church/",
-    "source": "The Forward",
-    "published_iso": "2026-11-28T11:04:22+00:00",
-    "fetched_iso": "2026-11-28T20:38:45.505994+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why I go to shul on Shabbat — and church on Sunday",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "fd1af5ba3e75518521b1f82979f2faf005b8eb20575f7321e045e501097e5eae",
-    "title": "Jewish groups slam NBC for anti-Israel ad aired during ‘SNL’ Thanksgiving special",
-    "link": "https://www.jta.org/2026/11/27/israel/jewish-groups-slam-nbc-for-anti-israel-ad-aired-during-snl-thanksgiving-special",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-28T00:10:13+00:00",
-    "fetched_iso": "2026-11-28T10:59:31.041475+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jewish groups slam NBC for anti-Israel ad aired during ‘SNL’ Thanksgiving special",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6de3f5256556b0e1bc02b3c7e48be8611febd6fb621f1872a89eccf00a804c7e",
-    "title": "Protesters clashed outside a Jewish Brooklyn Deli",
-    "link": "https://www.jta.org/2026/11/27/ny/protesters-clashed-outside-a-jewish-brooklyn-deli",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-11-27T21:30:00+00:00",
-    "fetched_iso": "2026-11-27T21:42:48.268633+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Protesters clashed outside a Jewish Brooklyn Deli",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "7429f77573f745fdcc91f8bb3426c91fe86096dec011e6b7812dc8017ed03bb1",
-    "title": "Over 200 US lawmakers to back sanctions bill over West Bank settler violence, sources say - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtckd2c1p2VTVRTUlYYUgxc2Rvd0V5OE41UnFOcE1HaVk4VEpDa0lBaFV1aURqTHdycmNkX1l4M2dtZzdaZk0tcEduRHUwdVZUU3dnWV9xbXAzNjBzVkp0eDIwcWE?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-11-27T20:08:14+00:00",
-    "fetched_iso": "2026-11-27T21:42:48.908090+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Over 200 US lawmakers to back sanctions bill over West Bank settler violence, sources say - The Jerusalem Post",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "fe7321107063ca49dbe5fc7541dc7ade2a863c065ca0a7e34d49b7ecb2d9bb3f",
-    "title": "NBC pulls ‘indefensible’ anti-Israel ad that aired during ‘SNL’ special: ‘Carefully orchestrated lie’ - New York Post",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0dMOVhsYzQ4c1JxaXRoVzJBYXpOMXFwdVFKSGtNTnhWU25CLUZBSzlrcE5ZN1NQcE1GZWJ4VU1qM1NUZmtrSEt0cHB3RnZmS0J3cW4wa0JGU1lqMG5nX1dQakNTOG1leDNjUEcycGJoSHN4RWVXMzVpd1hfaHlGRXpxRGxYVFVBT2FDdmNFZFViX1lkMVEzanp2THo3LUhtZVBJSHY4NFdJRmF5MTQw?oc=5",
-    "source": "Google News - White House & Israel",
-    "published_iso": "2026-11-27T19:45:00+00:00",
-    "fetched_iso": "2026-11-27T21:42:48.695868+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "NBC pulls ‘indefensible’ anti-Israel ad that aired during ‘SNL’ special: ‘Carefully orchestrated lie’ - New York Post",
     "implications": [
       "Analysis temporarily unavailable."
     ]
