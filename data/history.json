@@ -1,5 +1,509 @@
 [
   {
+    "url_hash": "7f6acde0227e70e45dc1c4738e9ee34d53351eb6079d3cabb12a5d2834a06ed3",
+    "title": "The G20 lives to fight another day",
+    "link": "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-16T19:01:11+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.057656+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The G20 lives to fight another day",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2b8122a526452b9e14d43524ea566786b5ccf4f018b647f5b46b0da999ff5d3f",
+    "title": "Eisenkot appoints Shalom Turgeman as diplomatic advisor",
+    "link": "https://jewishinsider.com/2026/12/eisenkot-appoints-shalom-turgeman-as-diplomatic-advisor/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T18:54:07+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.370551+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Eisenkot appoints Shalom Turgeman as diplomatic advisor",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "cbb6595150240935a256043feb4320f35e7887d826b7393c6828ec46a1a28e33",
+    "title": "Strategic Litigation Quarterly Newsletter: A look back at 2026",
+    "link": "https://www.atlanticcouncil.org/content-series/strategic-litigation/strategic-litigation-quarterly-newsletter-a-look-back-at-2026/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-16T18:30:13+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.143116+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Strategic Litigation Quarterly Newsletter: A look back at 2026",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "7969cf19f66c78b019bf3c2fb66ea03f6ccbcbbea3a4fbbe04dc8daf2edaa5a5",
+    "title": "EU looks to mend relations with Israel",
+    "link": "https://www.fdd.org/in_the_news/eu-looks-to-mend-relations-with-israel/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T18:25:09+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.031898+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "EU looks to mend relations with Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "85be065c10d1e5fc36e7d3511ff914d827729be45bf880b8188f56b2c89acee8",
+    "title": "Overcoming devastating loss and tragedy, a Jewish pianist sounds a note of triumph",
+    "link": "https://forward.com/culture/music/868770/left-alone-rhapsody-stewart-schulman-documentary-pianist-john-bayless/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T18:23:38+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.980672+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Overcoming devastating loss and tragedy, a Jewish pianist sounds a note of triumph",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "6b6d4c6e361eea36a2030d98f8595d38b72b8494d613854ef5dfe0d0b5134499",
+    "title": "Memories of growing up in Brooklyn with hapless immigrants",
+    "link": "https://forward.com/yiddish/868914/memories-of-growing-up-in-brooklyn-with-bungling-immigrants/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T18:05:43+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.064483+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Memories of growing up in Brooklyn with hapless immigrants",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5f32e3539c60c85c0b6c9089a34152695c4c296a11b773a4a3fbc60576aeb5a9",
+    "title": "Jewish groups urge Gov. Spanberger to reverse course and opt into federal education tax credit",
+    "link": "https://jewishinsider.com/2026/12/jewish-groups-urge-virginia-spanberger-reverse-course-education-tax-credit/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T17:52:10+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.435360+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Jewish groups urge Gov. Spanberger to reverse course and opt into federal education tax credit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "01c7c6eb053a416f47ea9a87568d6621e3b05d834f7ec97193e4bd24ebd702f6",
+    "title": "The UN at a crossroads: Terrorism, great power politics, and reform",
+    "link": "https://www.fdd.org/podcasts/the-un-at-a-crossroads-terrorism-great-power-politics-and-reform/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T17:42:57+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.209131+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The UN at a crossroads: Terrorism, great power politics, and reform",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fc735564d70ef13e6a07cc3b7777b0ebc4e10a5b16e9949bf1c2f5f486c41be7",
+    "title": "Reform leaders react to Eisenkot’s new government, deal with ultra-Orthodox party",
+    "link": "https://forward.com/fast-forward/868848/reform-leaders-react-to-eisenkots-new-government-deal-with-ultra-orthodox-party/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T17:38:17+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.134346+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Reform leaders react to Eisenkot’s new government, deal with ultra-Orthodox party",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "78c49713d2485ffdde63319e054331e116bb3d03ec3b8e5be785c0ce6cd5a224",
+    "title": "UN report: Verified anti-Taliban resistance attacks surge sevenfold year over year",
+    "link": "https://www.fdd.org/analysis/un-report-verified-anti-taliban-resistance-attacks-surge-sevenfold-year-over-year/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T17:37:16+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.292173+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "UN report: Verified anti-Taliban resistance attacks surge sevenfold year over year",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "96a2b22b6cc9bdb663add89929f001cc7cdf8c7d6d6af09434cd1b804412eeed",
+    "title": "Lana Nusseibeh is the right person to lead the UN",
+    "link": "https://www.fdd.org/analysis/lana-nusseibeh-is-the-right-person-to-lead-the-un/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T17:17:52+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.422280+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lana Nusseibeh is the right person to lead the UN",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "635271d8e7e2472d352b92de6dbea6bbc7ca14e762a07b384e54ab3ce4466624",
+    "title": "Israeli trade envoy wants to show the EU that Israel is an ‘indisputable asset’",
+    "link": "https://jewishinsider.com/2026/12/yulia-lerner-snir-israel-europe-trade-relations/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T17:17:49+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.508568+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israeli trade envoy wants to show the EU that Israel is an ‘indisputable asset’",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "49e40b1e73884aa6da48e5b8e256dff4347c66deb403539921680e876ed14afc",
+    "title": "Israel’s diplomatic reset",
+    "link": "https://www.fdd.org/in_the_news/israels-diplomatic-reset/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T16:46:57+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.512667+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel’s diplomatic reset",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a270baf6201b969ecb86e9460c706e732cb2f853b308e5f41d7360c9cd48c53e",
+    "title": "Lebanon has called Hezbollah’s bluff. Now it must hold firm.",
+    "link": "https://www.fdd.org/analysis/lebanon-has-called-hezbollahs-bluff-now-it-must-hold-firm/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T16:25:55+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.590337+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lebanon has called Hezbollah’s bluff. Now it must hold firm.",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "19735cd461d4a62a8c79b765bdb1a8902c96e13688ec0c341e14441c3b5bfab4",
+    "title": "Replete with biblical imagery, U2’s latest chisels away at the story of King David to create its own ‘Hallelujah’",
+    "link": "https://forward.com/culture/music/868851/king-david-bono-u2-michelangelo-biblical-imagery-gaza-israel/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T16:18:20+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.215642+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Replete with biblical imagery, U2’s latest chisels away at the story of King David to create its own ‘Hallelujah’",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "94839298f428194cd30c8becac14731b825831f6a63a46c5a457299837f6c3df",
+    "title": "The unravelling consensus",
+    "link": "https://www.fdd.org/analysis/the-unravelling-consensus/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T16:15:37+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.679620+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The unravelling consensus",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8284c15efec1d38989ee4f769f2772b6f479ab42943988e380dc30d4ad890607",
+    "title": "What Went Wrong? Assessing the Iranian Drone Attack Disaster in Kuwait",
+    "link": "https://www.fdd.org/analysis/what-went-wrong-assessing-the-iranian-drone-attack-disaster-in-kuwait/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T16:02:52+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.753102+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What Went Wrong? Assessing the Iranian Drone Attack Disaster in Kuwait",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "35bb0bddef8f211d31b11294f37492361a95b148251fc93602648ac3a3116b0c",
+    "title": "Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia",
+    "link": "https://www.fdd.org/analysis/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T15:08:38+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.831663+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "bfe44050392d545032e7274a1f54bb069d6c1fb544cfc40516f70ef143025796",
+    "title": "What’s an Islamist, Anyway?",
+    "link": "https://www.fdd.org/analysis/whats-an-islamist-anyway/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T15:05:27+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.902511+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What’s an Islamist, Anyway?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ffae3538b3c53264bb550075ec9cf604d530c8befef75f737512d37f1cc8c992",
+    "title": "Your Daily Phil: Billion-dollar bonanza as mega-gifts define year in philanthropy",
+    "link": "https://ejewishphilanthropy.com/your-daily-phil-billion-dollar-bonanza-as-mega-gifts-define-year-in-philanthropy/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-16T14:54:52+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.543689+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Your Daily Phil: Billion-dollar bonanza as mega-gifts define year in philanthropy",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9314eb27f0eb690b89d439199c2d2a4168ef7a4e3a729c342cbd185adb5eae5d",
+    "title": "Let those people go",
+    "link": "https://ejewishphilanthropy.com/let-those-people-go/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-16T14:37:29+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.629489+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Let those people go",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "250a93dd271758faa639b8d6703080d7a16f7a6fc44151128fc12279494bc171",
+    "title": "What a heated board meeting reveals about the chair and the executive",
+    "link": "https://ejewishphilanthropy.com/what-a-heated-board-meeting-reveals-about-the-chair-and-the-executive/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-16T14:06:41+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.708422+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "What a heated board meeting reveals about the chair and the executive",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4fffdb7cc8c4e8028c56779b4ebd4b61ed83447c19e4c120f0da6d9061399cbd",
+    "title": "Ken Griffin tops largest gifts of 2026 with $3B to Carnegie Mellon as 10-figure donations abound",
+    "link": "https://ejewishphilanthropy.com/ken-griffin-tops-largest-gifts-of-2026-with-3b-to-carnegie-mellon-as-10-figure-donations-abound/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-16T13:35:04+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.789481+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Ken Griffin tops largest gifts of 2026 with $3B to Carnegie Mellon as 10-figure donations abound",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c3566caea2e580db7e719886f3905c5027cc969537bd6fd2743a2678245e24e7",
+    "title": "Reform leaders react to Eisenkot’s new government, deal with UTJ",
+    "link": "https://www.jta.org/2026/12/16/united-states/reform-leaders-react-to-eisenkots-new-government-deal-with-utj",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-16T13:30:51+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.826295+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Reform leaders react to Eisenkot’s new government, deal with UTJ",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0c8b2bfe536a6820f80d1035472efce42288dd44359d6dffce506b42378ca970",
+    "title": "The fixed-pie fallacy comes to the Big Apple",
+    "link": "https://www.fdd.org/analysis/the-fixed-pie-fallacy-comes-to-the-big-apple/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-16T13:06:21+00:00",
+    "fetched_iso": "2026-12-16T19:11:52.979731+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The fixed-pie fallacy comes to the Big Apple",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c0c14bec3323f30e38c77639c3c642cb74b32dee79f40b857c508b7adc7dfd1d",
+    "title": "Josh Shapiro makes his school choice",
+    "link": "https://jewishinsider.com/2026/12/daily-kickoff-josh-shapiro-makes-his-school-choice/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T12:01:12+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.588841+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Josh Shapiro makes his school choice",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9c4591eaa1a1a3a9231a38f0a442e15716f6793e47df7666632494815d92bdc8",
+    "title": "Goldman introduces bill to require greater reporting of foreign gifts to universities",
+    "link": "https://jewishinsider.com/2026/12/dan-goldman-bill-foreign-gifts-reporting-universities/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T12:00:00+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.666788+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Goldman introduces bill to require greater reporting of foreign gifts to universities",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d1a0c76e579617e323351da97c35790b04043a6df54a65210b1ded0bbbe1d7cf",
+    "title": "Australia’s antisemitism inquiry is about to report. Will it name what drove Bondi?",
+    "link": "https://www.jta.org/2026/12/16/ideas/australias-antisemitism-inquiry-is-about-to-report-will-it-name-what-drove-bondi",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-16T11:00:00+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.899333+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Australia’s antisemitism inquiry is about to report. Will it name what drove Bondi?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "40a04c2f6bf1868018838b27a1fe81f7f2dbf7dda1b1aab714d2e4aac2d8a670",
+    "title": "Where will tomorrow’s rabbis come from? Competing Reform seminaries look to address the ‘pipeline problem’",
+    "link": "https://forward.com/fast-forward/868641/where-will-tomorrows-rabbis-come-from-competing-reform-seminaries-look-to-address-the-pipeline-problem/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T10:25:25+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.296086+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Where will tomorrow’s rabbis come from? Competing Reform seminaries look to address the ‘pipeline problem’",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0f7ce0c8222fd1cadabec7328edfdf1e4db2be9262dc68c52e361c462737a822",
+    "title": "Marking 30th anniversary, Tepper Foundation issues 30 $1M grants, several for Jewish causes",
+    "link": "https://ejewishphilanthropy.com/marking-30th-anniversary-tepper-foundation-issues-30-1m-grants-several-for-jewish-causes/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-16T10:08:08+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.862188+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Marking 30th anniversary, Tepper Foundation issues 30 $1M grants, several for Jewish causes",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a83dd75072f48c4dff470c31e85c4324b99737c6c3c395a66a3eb6d51b866909",
+    "title": "Gov. Josh Shapiro backs federal school-choice tax credit that could benefit Jewish schools",
+    "link": "https://forward.com/fast-forward/868812/gov-josh-shapiro-backs-federal-school-choice-tax-credit-that-could-benefit-jewish-schools/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T09:42:41+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.395381+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Gov. Josh Shapiro backs federal school-choice tax credit that could benefit Jewish schools",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "4c0d41494cfa18c15cc3b323125082e1ed60591cbfe026034d8a395ca16870ba",
+    "title": "Who are the elderly rabbis who helped make but could also break Eisenkot’s government?",
+    "link": "https://forward.com/fast-forward/868710/who-are-the-elderly-rabbis-who-helped-make-but-could-also-break-eisenkots-government/",
+    "source": "The Forward",
+    "published_iso": "2026-12-16T09:31:22+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.465677+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Who are the elderly rabbis who helped make but could also break Eisenkot’s government?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8df40c4ea7b3f6aa4daa2ee1f3e71e200c086a5492bb5a9e508738d5c15cc91a",
+    "title": "Only AI Can Govern AI",
+    "link": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
+    "source": "Foreign Affairs Magazine",
+    "published_iso": "2026-12-16T09:00:00+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.289700+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Only AI Can Govern AI",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "931a261bfc1c2692e00f6da78d6fa2be98c5357d125c299daea1f631af1436b5",
+    "title": "Rep. Dan Goldman confronts a Democratic Party at a ‘crossroads’ on Israel",
+    "link": "https://jewishinsider.com/2026/12/dan-goldman-democratic-party-israel-jewish-community/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-16T08:52:07+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.745588+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Rep. Dan Goldman confronts a Democratic Party at a ‘crossroads’ on Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ad69e7717242ba62a381e9860de3e333b0759d439f4626557aabf0ae7cac5520",
+    "title": "France’s New Hope Is a Different Extreme Right",
+    "link": "https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-16T07:44:28+00:00",
+    "fetched_iso": "2026-12-16T19:11:53.220731+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "France’s New Hope Is a Different Extreme Right",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d02768dd7275131eac825d9b8500e70b7a78fcc2db426bdb5f38203a8fbd4b1f",
+    "title": "'We can radically improve our ability to help the injured' - Israel Hayom",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2tHUnhKaDhIY1FUY1c3X1lVSk1zbWN5YVR4OGF5M2lyQVIxcFhhNnZrTnF5clctdHR3UWJOZ082S3FFYjYzZVllUVZiUGhpckZ4QnhPXzZLal9lVDNuRS1IZkEzZ0VXVG93VllENW55UkNSemJ1OU5WWHpIN1pfQnVwNGlxcDZC?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-16T07:00:30+00:00",
+    "fetched_iso": "2026-12-16T19:11:54.930385+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "'We can radically improve our ability to help the injured' - Israel Hayom",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "1c2c4e8acb0955c48fc4aeaab5e49d82e1bfac8ac9f8878d7defca3900cdcf39",
     "title": "Why Eisenkot should end US military aid to Israel - The Forward",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SeC1UU1NFeHR0dlp0WUs4SjVUcDRzZF9qcmxhT1FpV01XWWVjVWRBNF82cldVWjF2VWp0bUJDUXpjUm9jbGRTM0dBMGlkanJPUGM1cVNiMGRObDh1bllFc2RMTlF0bGNnckFfcUtacGJOSXA4a3M0?oc=5",
@@ -9879,580 +10383,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Jewish Rutgers student beaten and robbed in suspected antisemitic attack - Haaretz",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "e5c2b15483ecb30a6064f5ee54ceb466428c32febd52c6120e6472ad8578add3",
-    "title": "Pentagon Delays Europe Force Posture Review After Year of Unpredictable Cuts",
-    "link": "https://www.fdd.org/analysis/pentagon-delays-europe-force-posture-review-after-year-of-unpredictable-cuts/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T19:04:58+00:00",
-    "fetched_iso": "2026-12-03T10:46:37.711302+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Pentagon Delays Europe Force Posture Review After Year of Unpredictable Cuts",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a6739c8739af183200b219b0263bb15e65a4795931b749216cd251dd2ed5bc25",
-    "title": "Can anti-Zionists celebrate Hanukkah?",
-    "link": "https://forward.com/opinion/866041/antizionist-hanukkah-gil-troy/",
-    "source": "The Forward",
-    "published_iso": "2026-12-02T19:00:09+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.163525+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Can anti-Zionists celebrate Hanukkah?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "494ea0fbd67c3f741a476749a5f6240f31c20995e08a8717dfca81cd0766fb01",
-    "title": "Antisemitism on Campus: What Parents Need to Know - The Times of Israel",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2djbURXaHVJNWpXQk43ek5qTU81VUxoWHR6djl0QV9HUnVpRGpNMnI3SXJLOEE4UV9TN1U5Njg5U2ZfUFpuYklqbllqajNaaXNIU3BienE0QjRpcFphWTFEb0JlcWFKNWpuaGxkOHFXd1pmZlhjZVlNWkVnWjN0c2h0ZTdBakNt?oc=5",
-    "source": "Google News - US Antisemitism & Campus Affairs",
-    "published_iso": "2026-12-02T18:50:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.779797+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Antisemitism on Campus: What Parents Need to Know - The Times of Israel",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "405c4c07cf9db3fb4a869be66620ece542f5c8631f8c0852f3da68a46a2faf81",
-    "title": "House Progressives Renew Push to Strip US-Israeli Military Integration From NDAA - Common Dreams",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GWFVzdEJSWWwxZTMtSjJHZkV0a3BqMHI5aVNSVHFlSGlaN29IVjdEX3llMWRvRzhIY0VJTU4tRHVaSFVZZnpzZmNIclMyZllqeFZMdWhLMXZLYkk5blJlYU1KdDZaNUoxVGJRbjJYLS12ZFU?oc=5",
-    "source": "Google News - NDAA / FMF / Title VI",
-    "published_iso": "2026-12-02T18:43:04+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.816813+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "House Progressives Renew Push to Strip US-Israeli Military Integration From NDAA - Common Dreams",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c82ff77d7236ce1fc475be2f9658062483214cbae458e9288b1a1ca408cd43c3",
-    "title": "The Rest of the World Is Reclaiming International Law",
-    "link": "https://foreignpolicy.com/2026/12/02/international-law-icj-myanmar-icc-philippines-genocide-human-rights/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-02T18:18:47+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.556673+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The Rest of the World Is Reclaiming International Law",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cd8540d738976039cb1960cc4548938f23d7a0aebb49f9fcf8d22bbf99f4a695",
-    "title": "Israeli government urges ‘heightened vigilance’ for Jews amid Hanukkah terrorism fears",
-    "link": "https://forward.com/fast-forward/866056/israeli-government-urges-heightened-vigilance-for-jews-amid-hanukkah-terrorism-fears/",
-    "source": "The Forward",
-    "published_iso": "2026-12-02T18:18:45+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.213610+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Israeli government urges ‘heightened vigilance’ for Jews amid Hanukkah terrorism fears",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ca91f19f0698e19929499c412fb4ba7ac16baaa72879385cb1faf564677c2edb",
-    "title": "The Iran War Is Weakening Trump’s Top Allies",
-    "link": "https://foreignpolicy.com/2026/12/02/latin-america-right-wing-iran-war-economics-diesel-trump/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-02T18:18:16+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.603925+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The Iran War Is Weakening Trump’s Top Allies",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b9e2921773446147cd24484bd8f462e139c6525274606628406819660838930b",
-    "title": "The risks of US dependence on Nvidia—and how to manage them",
-    "link": "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-02T18:17:47+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.174729+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The risks of US dependence on Nvidia—and how to manage them",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "47f10c200751c3b6e7a979383ad4f4c9ca85c4301ec8b33a153c44d439c3855c",
-    "title": "Israeli government urges ‘heightened vigilance’ for Jews amid Hanukkah terrorism fears",
-    "link": "https://www.jta.org/2026/12/02/israel/israeli-government-urges-heightened-vigilance-for-jews-amid-hanukkah-terrorism-fears",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-02T18:11:24+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.631954+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Israeli government urges ‘heightened vigilance’ for Jews amid Hanukkah terrorism fears",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cdc4eaa70782f331a0173610ae743f8f747145d3ddd5bcc438999525a9464aee",
-    "title": "Warren Buffett’s Jewish causes ranged from Israel Bonds to buying chametz",
-    "link": "https://forward.com/fast-forward/866020/warren-buffetts-jewish-causes-ranged-from-israel-bonds-to-buying-chametz/",
-    "source": "The Forward",
-    "published_iso": "2026-12-02T17:42:13+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.272941+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Warren Buffett’s Jewish causes ranged from Israel Bonds to buying chametz",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "094dec7f801311766748a197fb59b608049b7eff9e9e2617050955fd2cb23f2d",
-    "title": "Arrests and Threats Open Way for Erdogan to Reclaim Control of Istanbul",
-    "link": "https://www.fdd.org/in_the_news/quotes/arrests-and-threats-open-way-for-erdogan-to-reclaim-control-of-istanbul/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T17:34:23+00:00",
-    "fetched_iso": "2026-12-03T10:46:37.774360+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Arrests and Threats Open Way for Erdogan to Reclaim Control of Istanbul",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "91cc66ba782620addb9f6d77051a42e8a571d457c927aa55c5b3fde558a1bd87",
-    "title": "Brussels Shouldn’t Lecture Beirut and Jerusalem",
-    "link": "https://www.fdd.org/analysis/brussels-shouldnt-lecture-beirut-and-jerusalem/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T17:28:10+00:00",
-    "fetched_iso": "2026-12-03T10:46:37.825524+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Brussels Shouldn’t Lecture Beirut and Jerusalem",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8547f36cf958e56c7e8e2dac33fb4f07ee003899a4c821a29f3d76bc0344038f",
-    "title": "US-Israel Relations Face Uncharted Complications With a Democratic-Led House - Algemeiner.com",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX21HRElkMzFUdWRkNmgza3VJRTFBTWlmUVAxLVhJN2YwUDdrNWdwamxOUlhod094czFPQkllMzZ4bmY2OHZHMVBTcUw2ZW90VFFoSmd4V2FDVG9XdFNFaFk4OFNmelQyUTBLS2tGNGFqOG5NNUJ3eFVfUDE0V2FWcEUtM0tRYWdDLW9HYTBLRUc5cEZIM3hpMXM2djNPMnVKaVFJUmxmU25nZGZ4?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-02T17:25:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:41.042411+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "US-Israel Relations Face Uncharted Complications With a Democratic-Led House - Algemeiner.com",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "006cad2f7239a83a01cbfe7ffc3308e9a3e152aa2ea2f00d57a5cf04deb9b042",
-    "title": "Iran’s war within: Regime survival and the Iranian resistance",
-    "link": "https://www.fdd.org/podcasts/irans-war-within-regime-survival-and-the-iranian-resistance/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T17:08:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:37.884936+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Iran’s war within: Regime survival and the Iranian resistance",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3c8074f3c84a3065ce42c3692612093f9b3636ea84d77eb360f10d28bf9c6ee9",
-    "title": "Trump clears Syria to receive U.S. military assistance",
-    "link": "https://jewishinsider.com/2026/12/trump-clears-syria-to-receive-u-s-military-assistance/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T17:00:32+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.085798+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Trump clears Syria to receive U.S. military assistance",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f4f6836add31320ad1d8ab2bf4275718fe84fdc6ced27d6622b820bf14491a53",
-    "title": "Warren Buffett’s Jewish causes ranged from Israel Bonds to buying chametz",
-    "link": "https://www.jta.org/2026/12/02/united-states/warren-buffetts-jewish-causes-ranged-from-israel-bonds-to-buy-chametz",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-02T16:58:12+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.678054+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Warren Buffett’s Jewish causes ranged from Israel Bonds to buying chametz",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8065e943dacdc12a1ca0a411c33a222621fbe82502acfc9a414423e6d8ecbe5c",
-    "title": "Incoming Senate Dems dine at anti-Israel D.C. restaurant Busboys and Poets",
-    "link": "https://jewishinsider.com/2026/12/incoming-senate-dems-dine-at-anti-israel-dc-restaurant-busboys-and-poets/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T16:34:23+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.144962+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Incoming Senate Dems dine at anti-Israel D.C. restaurant Busboys and Poets",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1a3814097f1cedbaa3f89e48a00ee793568fa2d151a7292062f4e61af8b16802",
-    "title": "Inside Canada’s ‘Doughnut’ Strategy",
-    "link": "https://foreignpolicy.com/2026/12/02/chrystia-freeland-canada-trump-tariffs-united-states-allies-strategy/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-02T16:29:44+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.661807+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Inside Canada’s ‘Doughnut’ Strategy",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1c920005614d3a02815328e768f677d7a6c1be715e55e31f51131058b5a2e5ea",
-    "title": "Why does the US give aid to Israel? How it started and how it works - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5dVh0V2hmZDRIWUxlT2NxWHVGR1hJZWpMc1RMRXd0Rnc4WHpyeVlnTWZPQVBySERqN0JnNXhvS0llSnZwSFhPZHVTSkY4WDBOekRxZl9CSC1YRE1jVjBPNjZxSmx1ZmhuaGs4eEVJZEdsT0J1S0E?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-02T16:15:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.992755+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why does the US give aid to Israel? How it started and how it works - Middle East Eye",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "26dc9d0192dcc2fdc8f50fa7479cefcfa99a77f382a74e37b2efaa64eb5114bf",
-    "title": "Democrats open to resetting relations with an Eisenkot-led Israeli government",
-    "link": "https://jewishinsider.com/2026/12/democrats-resetting-relations-eisenkot-israeli-government/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T16:11:59+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.200947+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Democrats open to resetting relations with an Eisenkot-led Israeli government",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bf9e29586c818868f29471ed03e5f28e6e2e74d13fc760de4c6cbb463606b006",
-    "title": "Advancing electricity abundance for US AI leadership",
-    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-02T16:00:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.222915+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Advancing electricity abundance for US AI leadership",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3cb8c77353eede6b9ea937c243421cbf1e707a92e8627122322269a285c754cc",
-    "title": "Rubio warns Democrats’ Iran war funding conditions could embolden Tehran",
-    "link": "https://jewishinsider.com/2026/12/rubio-democrats-iran-war-funding-economic-campaign/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T15:49:59+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.256713+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rubio warns Democrats’ Iran war funding conditions could embolden Tehran",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d029e3beb8f2077fe974324def1aa4b6f6cc4c1a5cc2073de63eb7ffad7aa78d",
-    "title": "How Russia Has Elevated Its Propaganda Tactics",
-    "link": "https://www.fdd.org/analysis/how-russia-has-elevated-its-propaganda-tactics/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T15:23:10+00:00",
-    "fetched_iso": "2026-12-03T10:46:37.947993+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "How Russia Has Elevated Its Propaganda Tactics",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "9a53393038b9d2185410ccb731ad02e162d41f3a0f1511b02e2d39f9d3db2f54",
-    "title": "Canadian Police Raid Terrorist Conference in Toronto",
-    "link": "https://www.fdd.org/analysis/policy-briefs/canadian-police-raid-terrorist-conference-in-toronto/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T15:15:36+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.010262+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Canadian Police Raid Terrorist Conference in Toronto",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "53731e015ba7dd5d811902dc6283a793dcc67ebc16cc774874ee5a0dd78bd8af",
-    "title": "Unlocking the economic benefits of health investment in Latin America and the Caribbean",
-    "link": "https://www.atlanticcouncil.org/in-depth-research-reports/report/unlocking-the-economic-benefits-of-health-investment-in-latin-america-and-the-caribbean/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-02T15:00:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.272108+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Unlocking the economic benefits of health investment in Latin America and the Caribbean",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a72b12289fd6ccc5012dbb570863087ee9f8fa7315cbed87e9bb3eb1ceafe008",
-    "title": "Arab Shiites Aren’t Iran’s to Control",
-    "link": "https://foreignpolicy.com/2026/12/02/arab-shiites-crackdowns-iran-war-iraq/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-02T14:58:32+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.715036+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Arab Shiites Aren’t Iran’s to Control",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8085269cd70227bd7ced76c5dad05bf9a18b1ef524f88ee51d04ff8377c38fb9",
-    "title": "Your Daily Phil: Remembering Warren Buffett’s Jewish ties, inspiring philanthropy",
-    "link": "https://ejewishphilanthropy.com/your-daily-phil-remembering-warren-buffetts-jewish-ties-inspiring-philanthropy/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T14:37:04+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.540495+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Your Daily Phil: Remembering Warren Buffett’s Jewish ties, inspiring philanthropy",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bbc349a71629e2f7b5fd9f7bb6c7bbbe2bb1ff35ca04910e7c19e5b07fcadfb2",
-    "title": "Jewish publishing is the new front line against antisemitism",
-    "link": "https://ejewishphilanthropy.com/jewish-publishing-is-the-new-front-line-against-antisemitism/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T14:11:39+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.584090+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Jewish publishing is the new front line against antisemitism",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cf8aa2be061e2c3daa03ba9d19f8b52dcecca860076ffcaaa45dbea5434ff97b",
-    "title": "Wall Street Journal Framing of U.S. Military Aid to Israel Contradicts Past Reporting - Committee for Accuracy in Middle East Reporting in America",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjd3NHpZN29Mcm1QeXM3QU1VcEU4M1k1eWQwMkxyTHNUWTVESE9HdlFKczZaY21hWXRHOExZWmU3aTAwYzNtbVphN0RIMElfSFhHMUdlZFRPS3NEbV9QcnpNc09YdlhQT0NGYkFwZjRXMWdLcDJURGduOU4ybXJKc2lrVjh2QXVjRWRvUnFEWUNtSTE1elFsUlhkb3U4aEdNYWkwR0hxTTFNRkdJa0J5MmoxMW5FSGM?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-02T14:02:31+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.939214+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Wall Street Journal Framing of U.S. Military Aid to Israel Contradicts Past Reporting - Committee for Accuracy in Middle East Reporting in America",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1c429328afe56f573590a25d8c6c2006b2cffcbba0ae3e118ab887f7c574e328",
-    "title": "At NY gala, Nishmat honors Glaubach family, which gives fresh $1M gift for female religious leaders",
-    "link": "https://ejewishphilanthropy.com/at-ny-gala-nishmat-honors-glaubach-family-which-gives-fresh-1m-gift-for-female-religious-leaders/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T13:39:17+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.627906+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "At NY gala, Nishmat honors Glaubach family, which gives fresh $1M gift for female religious leaders",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "58d2cc7260ea47d8781ba1b03975d57f2e99d9b1fb4649f98c19f57a339c36c4",
-    "title": "It’s time to flip the engagement pyramid",
-    "link": "https://ejewishphilanthropy.com/its-time-to-flip-the-engagement-pyramid/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T13:30:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.680006+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "It’s time to flip the engagement pyramid",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "16fbb00412d8cbd45d315283b9d158cacc68005a3ff1a0f8e674cbbcdb14a997",
-    "title": "Senate panel advances Sarah Rogers to lead U.S. Agency for Global Media on party lines",
-    "link": "https://jewishinsider.com/2026/12/senate-panel-advances-sarah-rogers-to-lead-u-s-agency-for-global-media-on-party-lines/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T13:25:32+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.298738+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Senate panel advances Sarah Rogers to lead U.S. Agency for Global Media on party lines",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "2b1cb77cb60933f4f64be3c62081e23c05f2862dfd9f99d3656d83a18615c85c",
-    "title": "At Jerusalem confab, JGive aims to ready Israeli nonprofits for the next generation of philanthropy",
-    "link": "https://ejewishphilanthropy.com/at-jerusalem-confab-jgive-aims-to-ready-israeli-nonprofits-for-the-next-generation-of-philanthropy/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T12:42:04+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.738925+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "At Jerusalem confab, JGive aims to ready Israeli nonprofits for the next generation of philanthropy",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "7e4fae05f9a31d7386a6583872a8521f6513ce4d78671b2cda9fe82e56922107",
-    "title": "World’s most famous chametz buyer dies at 96",
-    "link": "https://jewishinsider.com/2026/12/daily-kickoff-worlds-most-famous-chametz-buyer-dies-at-96/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T12:22:37+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.340387+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "World’s most famous chametz buyer dies at 96",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "90fac712f508a072ea1f5bb5b246ec1dfdfabf2e39746949a004003fc92bfdcb",
-    "title": "Days from deadline, Eisenkot’s toughest coalition hurdle may be Bennett",
-    "link": "https://jewishinsider.com/2026/12/israel-gadi-einsenkot-coalition-talks-minority-government/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T11:42:22+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.390847+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Days from deadline, Eisenkot’s toughest coalition hurdle may be Bennett",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1d946c86feb01977fa386b3bdbec5851f063a5e1beea4565c7b36f4405113e85",
-    "title": "IDF chief warns AI allowing Israel’s enemies to narrow the tech gap",
-    "link": "https://jewishinsider.com/2026/12/defense-tech-eyal-zamir-ai-israel-terrorism-war-arrow-4/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-02T11:24:37+00:00",
-    "fetched_iso": "2026-12-03T10:46:39.440030+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "IDF chief warns AI allowing Israel’s enemies to narrow the tech gap",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "65f8169d0de029c9efb4b8a49088fd2f670bd0ca3376c61adc4b55cc0e62f343",
-    "title": "AIPAC, Orthodox Union issue rare condemnations of settler violence following West Bank church attacks",
-    "link": "https://forward.com/fast-forward/865975/aipac-orthodox-union-issue-rare-condemnations-of-settler-violence-following-west-bank-church-attacks/",
-    "source": "The Forward",
-    "published_iso": "2026-12-02T11:00:10+00:00",
-    "fetched_iso": "2026-12-03T10:46:40.321015+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "AIPAC, Orthodox Union issue rare condemnations of settler violence following West Bank church attacks",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "5c74b22ce5c75445e2d125b5ea23beddf4c481cd3b67551c72b411d28113b798",
-    "title": "Talking peace, torching Europe",
-    "link": "https://www.fdd.org/analysis/talking-peace-torching-europe/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-02T11:00:00+00:00",
-    "fetched_iso": "2026-12-03T10:46:38.059615+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Talking peace, torching Europe",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "af09ae6c1c497a12d2e1efd4f5145b97be596e7b40ffce47589bfcc936e759a3",
-    "title": "Duterte in the Dock",
-    "link": "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-02T06:00:16+00:00",
-    "fetched_iso": "2026-12-02T06:14:00.111473+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Duterte in the Dock",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "5853970ccff482be8747912e4db47cc3fc2de80bf4c4708752441f970b9af93a",
-    "title": "Rashida Tlaib and AOC demand Congress scrap plan to expand US-Israel military partnership - World Israel News",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFZRHR5Wk54bEVTT2tYZkpEYTVmQ0h1bGNpYnVsakdOby12ZXpMdnFJTUJCSVNQa1NoNHVwNGh0cjlDRGlYUEs1WnhJeDFGb1NMTmxHX3ItaG85RXR1MnVoVkk0OC1EYUhfWDJGTndySHd4bUtiZTAxVnNPdkxZTXJsejZhd3ZTWGl4RTVEWV9aRWlScEpBU2JMZDh2bFNJWlpOUXVxQXVnMjJ6eE5rajJxY09FWHdQWmfSAb8BQVVfeXFMUF9peFB1SHZDaGY5NVlwWWhsOWZaSERrajNBOGUyRmVmaWZMLWVKc0JPTFAzUENyWl9lRUFienpIS2J0d0QxODYwcW9GdG8xcE1DZ0xOZDc1dEZ2UXlOdUpxNDBMNDBLeS1rLXZZMDdMQ2tibTh5R1FrVVJ0Sk82NE1PSjZFa3pBc0hDakdkeGdTWXBKUU9jbUtZaHZqb1FlZXFKM25vTFRSRDVSMnVFT2V3amx4akUtYTAwN2g5aFU?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-02T05:49:11+00:00",
-    "fetched_iso": "2026-12-02T06:14:04.581876+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rashida Tlaib and AOC demand Congress scrap plan to expand US-Israel military partnership - World Israel News",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ee8abaaa6704193cbec64ca50494f8f44d8106e6028dfe9accdc141074853331",
-    "title": "Warren Buffett, co-founder of Giving Pledge, who inspired and enabled Jewish charity, dies at 96",
-    "link": "https://ejewishphilanthropy.com/warren-buffett-co-founder-of-giving-pledge-who-inspired-and-enabled-jewish-charity-dies-at-96/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-02T05:26:43+00:00",
-    "fetched_iso": "2026-12-02T06:14:02.986062+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Warren Buffett, co-founder of Giving Pledge, who inspired and enabled Jewish charity, dies at 96",
     "implications": [
       "Analysis temporarily unavailable."
     ]
