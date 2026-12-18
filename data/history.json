@@ -1,5 +1,873 @@
 [
   {
+    "url_hash": "d95d0dc6cd55adef6192fb1d013e96d1255a516fa3e1a2c46cf2c5e7a635556b",
+    "title": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:29:43+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.005954+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "37aadb35915dcd9c08a60216320f0d7e42bae600c0e9afdec3d2b5dfc13a0db5",
+    "title": "Chhangani quoted in Valor International on the G20 surviving despite considerable tensions",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-international-on-the-g20-surviving-despite-considerable-tensions/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:28:40+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.060537+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani quoted in Valor International on the G20 surviving despite considerable tensions",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b99dd630a0f0d469354c8e87317126a3bff3437956d347bb90a3d6d517818d2e",
+    "title": "The success of ‘NAZA’ reveals Israel’s failure in courting the American public",
+    "link": "https://forward.com/culture/869355/naza-abraham-szor-success-no-other-land-distributor-israel-america/",
+    "source": "The Forward",
+    "published_iso": "2026-12-18T15:28:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.068699+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The success of ‘NAZA’ reveals Israel’s failure in courting the American public",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f0e099dce62e563f4abcff8d01f803eda4768ded29b1a96651e74e1e6669d6db",
+    "title": "Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-by-bill-oreilly-on-trumps-strategy-and-the-aftermath-of-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:27:32+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.143144+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky interviewed by Bill O’Reilly on Trump’s Strategy and the aftermath of the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ec2771bf63805d59a992ca0366e4ae9ae551ae46fabdbbb98bdef49f329dd567",
+    "title": "Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/senator-coons-at-the-transatlantic-forum-cited-in-wall-street-journal-on-the-bipartisan-consensus-needed-to-rein-in-tariffs/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:26:27+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.205137+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Senator Coons at the Transatlantic Forum cited in Wall Street Journal on the bipartisan consensus needed to rein in tariffs",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "110339d3cef612d3241d780373d3554ed794f3596fca4cf376efa25c7d92930f",
+    "title": "Tovah Feldshuh, hero Israeli plumber headline Magen David Adom’s Miami gala",
+    "link": "https://jewishinsider.com/2026/12/tovah-feldshuh-hero-israeli-plumber-headline-magen-david-adoms-miami-gala/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T15:26:01+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.705572+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Tovah Feldshuh, hero Israeli plumber headline Magen David Adom’s Miami gala",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ea190d7d1d7b5bb8c86082ed68855ff65444cfc62eb30b9df0f8967faf993e1c",
+    "title": "Lipsky quoted in New York Times on the source of China’s global trade imbalance",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-new-york-times-on-the-source-of-chinas-global-trade-imbalance/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:24:58+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.257892+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in New York Times on the source of China’s global trade imbalance",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e7b11fa376e5b340a57d70d11d27527e1a054e02b36413f85a6ea9ec0eeeda0d",
+    "title": "Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-cited-by-acams-on-hezbollahs-financial-footprint-in-venezuela/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:23:02+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.315872+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Nikoladze cited by ACAMS on Hezbollah’s financial footprint in Venezuela",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "3a6c8ca66137db15da639408d2c91fffc63be20a2a124a3d98e57e52d086a009",
+    "title": "Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-bruegel-on-the-digital-renminbi-and-the-understanding-that-other-countries-will-use-it-in-their-markets/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:22:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.366494+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani cited in Bruegel on the digital renminbi and the understanding that other countries will use it in their markets",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f9334887d580def99fa9c52a497112562a6e4bb5ab7a70f043694a3c4dbbab7a",
+    "title": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:21:03+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.427562+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "300ca98c47d6c415f586f6950ea19da66c3ba41e88006834f03faee76282b543",
+    "title": "Netanyahu-appointed Amb. Yossi Shelley absent from Lapid UAE visit",
+    "link": "https://jewishinsider.com/2026/12/yossi-shelley-uae-ambassador-absent-lapid-visit/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T15:20:12+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.760774+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Netanyahu-appointed Amb. Yossi Shelley absent from Lapid UAE visit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "30ca47c379abe2bf460c8778516437a94d8b62964cea0e999a9e7de976594944",
+    "title": "Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-washington-sun-on-the-shift-from-the-precautionary-models-at-previous-summits-on-ai-to-security-and-oversight/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:20:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.493703+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani quoted in Washington Sun on the shift from the precautionary models at previous summits on AI to security and oversight",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "bad7e50905cddb454544132ef3f809bf311fd143bf118745a87411987d11a426",
+    "title": "Lipsky and House quoted in Washington Post on potential AI outcomes from the G20",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-house-quoted-in-washington-post-on-potential-ai-outcomes-from-the-g20/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:18:12+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.549889+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky and House quoted in Washington Post on potential AI outcomes from the G20",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8762cbf44ea59777d7a72ce521b2ee351de8b1def3fb16d8e75f3b4d854454bf",
+    "title": "Lichfield quoted on Bloomberg about leaders working around Trump at the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-on-bloomberg-about-leaders-working-around-trump-at-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:16:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.609151+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lichfield quoted on Bloomberg about leaders working around Trump at the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "29f77ba5e08214ca143af5efa5d400b48e3a60f43fe46a613d4ca564fb5617fc",
+    "title": "Lipsky interviewed on Bloomberg on G20 expectations and the outlook for the US-China trade truce",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-bloomberg-on-g20-expectations-and-the-outlook-for-the-us-china-trade-truce/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:12:42+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.669883+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky interviewed on Bloomberg on G20 expectations and the outlook for the US-China trade truce",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "7a8b55b75d364e2fde4a1125094e4695667d33d87647d79e972efbd9ad631da2",
+    "title": "Chhangani interviewed on The Hill on the G20 summit in Miami",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-the-hill-on-the-g20-summit-in-miami/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:12:04+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.741560+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani interviewed on The Hill on the G20 summit in Miami",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2b48b5cfabc5d4fc2b7a67a6c8013ec42ec470d83d9774833743797a37887824",
+    "title": "Lipsky quoted in Reuters on the US-China trade truce and if they can push it past early winter",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-on-the-us-china-trade-truce-and-if-they-can-push-it-past-early-winter/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:11:20+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.792959+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in Reuters on the US-China trade truce and if they can push it past early winter",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2b02dcab44f3b11bb17ffdb7338de58e7d157107da604da8773b70da576277bc",
+    "title": "Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tuteja-interviewed-on-bloomberg-podcasts-on-ai-dominating-conversations-at-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:09:42+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.853315+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Tuteja interviewed on Bloomberg Podcasts on AI dominating conversations at the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f3c0bd2b987ccb42e86fbba6af769fba135fe80afdd7c361accabdfc5f170b45",
+    "title": "Chhangani interviewed on the Schwab Network on the why the G20 is a wake-up call",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-the-schwab-network-on-the-why-the-g20-is-a-wake-up-call/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:09:11+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.921021+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani interviewed on the Schwab Network on the why the G20 is a wake-up call",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "71cb24b34fd4d195e6cc0ba59851e28e4e6077248466b647399246d4b659df72",
+    "title": "Lichfield quoted in Al Jazeera on China’s economic leverage over the US through export controls",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-quoted-in-al-jazeera-on-chinas-economic-leverage-over-the-us-through-export-controls/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:06:50+00:00",
+    "fetched_iso": "2026-12-18T15:30:43.972657+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lichfield quoted in Al Jazeera on China’s economic leverage over the US through export controls",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e3692b89204f06208538e55fb1c540b94a998ab60a9dc1f3af4136ab82471593",
+    "title": "Lipsky quoted in Wall Street Journal on the waning power left in Trump’s presidency",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-wall-street-journal-on-the-waning-power-left-in-trumps-presidency/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:06:20+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.031747+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in Wall Street Journal on the waning power left in Trump’s presidency",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fc560d119e3314df8afaedaeed5ae47197cf144533b988f0a17b749d4d772b99",
+    "title": "Lipsky quoted in Wall Street Journal on world leaders pushing back against Trump tariffs",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-wall-street-journal-on-world-leaders-pushing-back-against-trump-tariffs/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:04:25+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.092574+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in Wall Street Journal on world leaders pushing back against Trump tariffs",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c07b330dbd93c3f56a82e3b56d4acd03b8cc5b3c41bc0bbe42a4c5eb6234140a",
+    "title": "Lipsky interviewed on CNN on Russia at the G20 summit and the coordinated response from European leaders",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-cnn-on-russia-at-the-g20-summit-and-the-coordinated-response-from-european-leaders/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T15:03:20+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.157531+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky interviewed on CNN on Russia at the G20 summit and the coordinated response from European leaders",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "34557b408f70cb051407b84cff33cfe4ec234cd079638e4a544800cae8ad7090",
+    "title": "Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-al-jazeera-on-the-g20-summit-and-the-future-of-us-china-relations/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:59:50+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.217713+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lichfield interviewed on Al Jazeera on the G20 summit and the future of US-China relations",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "12daff8201d109232a02a800d75dd75499c7921af3ecdd8db69b40bebfa5cdd6",
+    "title": "Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-the-washington-sun-on-the-g20-summit-revolving-around-trump/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:59:20+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.267693+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani quoted in The Washington Sun on the G20 summit revolving around Trump",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ca3d377ac0419c688854104f710d087315393055396643d4549c9ba89b5e8956",
+    "title": "De Kruijf cited in The Diplomat on the new congress continuing the Washington Consensus on China",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-the-diplomat-on-the-new-congress-continuing-the-washington-consensus-on-china/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:58:50+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.323407+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "De Kruijf cited in The Diplomat on the new congress continuing the Washington Consensus on China",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c9974d18a27c354fefd6b177e4d61cfd31c4b202ae8d2d8f6cfc30931635e49b",
+    "title": "Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-block-quoting-governor-christopher-waller-on-future-of-ai/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:58:24+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.377082+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in The Block quoting Governor Christopher Waller on future of AI",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "85fcab1147d82f8a95eb706882a734796457cfa17e945dc03c47fb4753975b94",
+    "title": "Lipsky interviewed on Scripps News on expectations ahead of the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-interviewed-on-scripps-news-on-expectations-ahead-of-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:57:45+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.420860+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky interviewed on Scripps News on expectations ahead of the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "962acd51053d22cdd3d4687c980208b623dfd2fb8101e4fee3f1cd88ac9483b4",
+    "title": "Who will care for us?",
+    "link": "https://ejewishphilanthropy.com/who-will-care-for-us/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-18T14:57:07+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.303228+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Who will care for us?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "93080dab51a271246697d846679561fbeca3c8e1738e6dd4dae5a4bd64574598",
+    "title": "House interviewed on CNN on how G20 risks are sidelining some of the most pressing challenges facing the global economy",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/house-interviewed-on-cnn-on-how-g20-risks-are-sidelining-some-of-the-most-pressing-challenges-facing-the-global-economy/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:56:04+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.474168+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "House interviewed on CNN on how G20 risks are sidelining some of the most pressing challenges facing the global economy",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a12371839b68722eda492b290bd0ba8218fcbe0b24a946dfea12af77b4d924dd",
+    "title": "Chhangani quoted in Aljazeera article on how a full G20 consensus is unlikely",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-aljazeera-article-on-how-a-full-g20-consensus-is-unlikely/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:51:32+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.519027+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani quoted in Aljazeera article on how a full G20 consensus is unlikely",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b961dfae2f426ed2105f551d983a5cafdfd38ca354476bfde341e246660cf49b",
+    "title": "Chhangani interviewed on CNBC on maintaining economic pressures on China beyond the G20",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-cnbc-on-maintaining-economic-pressures-on-china-beyond-the-g20/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:49:18+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.568839+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani interviewed on CNBC on maintaining economic pressures on China beyond the G20",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e0b89d74b0b32dc70ca390ac87e5100c268dc9c7e6afae4317ef1640e3854af9",
+    "title": "Lipsky quoted in Reuters article on including Russia and excluding Ukraine at the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-reuters-article-on-including-russia-and-excluding-ukraine-at-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:48:21+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.623992+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in Reuters article on including Russia and excluding Ukraine at the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "46b03e859b656093efdde01937b61e6b5917c3533b0612b4e5011094aaa843fa",
+    "title": "Lipsky quoted in Bloomberg article on key countries missing from the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-quoted-in-bloomberg-article-on-key-countries-missing-from-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:47:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.674456+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lipsky quoted in Bloomberg article on key countries missing from the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fdbcb46acb84bbeda0e5f170a0df19f2116195b90b0ac5aeb6b7f89420d9de1c",
+    "title": "Chhangani quoted in Valor Econômico on Trump’s tone ahead of the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-quoted-in-valor-economico-on-trumps-tone-ahead-of-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:44:56+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.734013+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chhangani quoted in Valor Econômico on Trump’s tone ahead of the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5e24f2b4a448d271dabe876f2ecbbe2b1a8df8575236147f71e46fe8a1e70ad0",
+    "title": "Tannebaum interviewed by Bloomberg at the Transatlantic Forum on the G20 summit",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tannebaum-interviewed-by-bloomberg-at-the-transatlantic-forum-on-the-g20-summit/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:44:13+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.790286+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Tannebaum interviewed by Bloomberg at the Transatlantic Forum on the G20 summit",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "72490225b4bedc7bee112e1551acf369fada79200dbdd2cf1ec468091b0cdd2f",
+    "title": "Governor Christopher Waller quoted in Bloomberg Podcasts at the Transatlantic Forum",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/governor-christopher-waller-quoted-in-bloomberg-podcasts-at-the-transatlantic-forum/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:42:08+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.844166+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Governor Christopher Waller quoted in Bloomberg Podcasts at the Transatlantic Forum",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "eada0ac674aaa0562c48dbe4cfd88914abb41d0f69f9177c522f1fbc492dd8a5",
+    "title": "Transatlantic Forum mentioned in The Hill quoting Governor Christopher Waller",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-the-hill-quoting-governor-christopher-waller/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:41:17+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.937977+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in The Hill quoting Governor Christopher Waller",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e0fa25229da13f8e9f35b2b4cc3ae9d66b64cbb528654f33d27577da1066310c",
+    "title": "Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-article-quoting-christopher-waller/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:40:36+00:00",
+    "fetched_iso": "2026-12-18T15:30:44.987632+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in Bloomberg article quoting Christopher Waller",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "364520cd1c530724c74d525506ed8b064847631d7dd50b95ab005d5cc1ee18b8",
+    "title": "Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-nbc-news-article-quoting-governor-christopher-waller/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:39:31+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.061587+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in NBC News article quoting Governor Christopher Waller",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "e1f1d267079ba33b68e7b402525070650ecb331ac9b57d610bdbd366110f7377",
+    "title": "Trick’s fellowship announcement highlighted in Politico’s Jobs Report",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/tricks-fellowship-announcement-highlighted-in-politicos-jobs-report/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:38:53+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.108360+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trick’s fellowship announcement highlighted in Politico’s Jobs Report",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b17ecbcb0408cc720b848bc8a016d89a680b12d7b6fc54654cfa9a6bc2a13d08",
+    "title": "Transatlantic Forum mentioned in Bloomberg Linea’s weekly agenda",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-bloomberg-lineas-weekly-agenda/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:36:43+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.160463+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in Bloomberg Linea’s weekly agenda",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "d6e0febd37993dfb16d44357266dbc471544271f93628577d8e9ac8edb6ee6f2",
+    "title": "De Kruijf cited in Asia Times on how Nvidia controversy may result in stronger NDAA provisions",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-asia-times-on-how-nvidia-controversy-may-result-in-stronger-ndaa-provisions/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:34:37+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.204851+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "De Kruijf cited in Asia Times on how Nvidia controversy may result in stronger NDAA provisions",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "c06bc0e5b0bb510680795b30a1b3051854bd229ef010025b1273cb58dd28ba5c",
+    "title": "Transatlantic Forum mentioned in Politico’s Driving the Week section",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/transatlantic-forum-mentioned-in-politicos-driving-the-week-section/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:33:55+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.250580+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Transatlantic Forum mentioned in Politico’s Driving the Week section",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "752cdec0eabc0db6114e19cce554d57169efde702d30cb53187f2ec3ac93793f",
+    "title": "Chalecki quoted in Vietnam.vn on how the US uses tariff threats to advance trade negotiations",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-vietnam-vn-on-how-the-us-uses-tariff-threats-to-advance-trade-negotiations/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:32:59+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.316965+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Chalecki quoted in Vietnam.vn on how the US uses tariff threats to advance trade negotiations",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "69142035c2fd086fe94b389b11df281b30bb4c309d970590992920aca4e577c0",
+    "title": "Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance",
+    "link": "https://www.atlanticcouncil.org/uncategorized/hoversen-quoted-in-wall-street-journal-on-the-impacts-of-the-oil-market-and-semiconductor-industry-on-dollar-dominance/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:32:27+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.357241+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Hoversen quoted in Wall Street Journal on the impacts of the oil market and semiconductor industry on dollar dominance",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "42b7afa5008b400361bdeb88d018dc4dbd4e2d551fb681f87509bf2f027faf77",
+    "title": "Lichfield interviewed on Voice of America about Russia’s military economy and budget",
+    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-interviewed-on-voice-of-america-about-russias-military-economy-and-budget/",
+    "source": "Atlantic Council",
+    "published_iso": "2026-12-18T14:28:24+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.406629+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lichfield interviewed on Voice of America about Russia’s military economy and budget",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "9b9822a21ea0e23cb91cbae387482dbf2cbea904d2517853d8574f162507c2d7",
+    "title": "The preschool test",
+    "link": "https://ejewishphilanthropy.com/the-preschool-test/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-18T14:08:38+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.353289+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The preschool test",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2685a6c4f9a55326809cba95c83136686ce781e5ced455cffa5b24a7aa56cc6a",
+    "title": "A minority of U.S. Jews identify as Zionists; more just don’t know",
+    "link": "https://ejewishphilanthropy.com/a-minority-of-u-s-jews-identify-as-zionists-more-just-dont-know/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-18T13:39:36+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.408268+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "A minority of U.S. Jews identify as Zionists; more just don’t know",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "2cc828441234df16cde7d28a8107c11f30be3e2d0f660519d4bc0ff28f3f58fb",
+    "title": "Brazil Resists Trump at the G-20",
+    "link": "https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-18T13:00:42+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.443045+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Brazil Resists Trump at the G-20",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "17730a402e048c461445819ccf70aad270c5b4a10ecc0073c37e49446513aed0",
+    "title": "Will allowing the Ten Commandments in classrooms coerce Jewish students to pray?",
+    "link": "https://forward.com/opinion/869340/ten-commandments-supreme-court-texas-louisiana/",
+    "source": "The Forward",
+    "published_iso": "2026-12-18T12:30:06+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.110772+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Will allowing the Ten Commandments in classrooms coerce Jewish students to pray?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f19118104e236bc4884965ff1e2eee0ced660ad237d8f92ecd6db846f55d1be6",
+    "title": "Stevens unleashes storm on Dems",
+    "link": "https://jewishinsider.com/2026/12/daily-kickoff-stevens-unleashes-storm-on-dems/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T12:28:00+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.796679+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Stevens unleashes storm on Dems",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ef24f4b61b5cf844ee077ef8988b23d69b0f447f9c6835941cb1a51b3894d2db",
+    "title": "How one daughter honored her ‘master teacher’ father, who even tried to educate the man who shot him",
+    "link": "https://ejewishphilanthropy.com/how-one-daughter-honored-her-master-teacher-father-who-even-tried-to-educate-the-man-who-shot-him/",
+    "source": "eJewishPhilanthropy",
+    "published_iso": "2026-12-18T12:05:40+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.479559+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "How one daughter honored her ‘master teacher’ father, who even tried to educate the man who shot him",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f030140043d095ee72950b06f8eabb5afb6092d37fea2483743d52bc6631d44f",
+    "title": "Israel to evacuate illegal settler outposts while expanding legal settler homes in West Bank",
+    "link": "https://forward.com/fast-forward/869280/israel-to-evacuate-illegal-settler-outposts-while-expanding-legal-settler-homes-in-west-bank/",
+    "source": "The Forward",
+    "published_iso": "2026-12-18T11:35:10+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.159277+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Israel to evacuate illegal settler outposts while expanding legal settler homes in West Bank",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "40729dc255c45b47997f18ccd7b95a1622b8fc34eb4db1fbf2d133b6ca2d2836",
+    "title": "Debate over Israel takes center stage at AmericaFest as JD Vance prepares to address conservatives",
+    "link": "https://jewishinsider.com/2026/12/vance-turning-point-americafest-republicans-israel-anitsemitism/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T11:25:32+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.857313+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Debate over Israel takes center stage at AmericaFest as JD Vance prepares to address conservatives",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "1c19c588df61015f0d147e3e494e65b9539076f8a038cfc7a8d9c75b1a3b15ea",
+    "title": "Anti-government demonstrators block roads, clash with police across Israel",
+    "link": "https://forward.com/fast-forward/869292/anti-government-demonstrators-block-roads-clash-with-police-across-israel/",
+    "source": "The Forward",
+    "published_iso": "2026-12-18T11:23:14+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.217488+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Anti-government demonstrators block roads, clash with police across Israel",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "babb90b9f48f9ee7c16ad72d5c06c2921f4221c0f836f6d7344d0366a69e326f",
+    "title": "Lawmakers roll back Netanyahu-era judiciary, media overhauls",
+    "link": "https://forward.com/fast-forward/869268/lawmakers-roll-back-netanyahu-era-judiciary-media-overhauls/",
+    "source": "The Forward",
+    "published_iso": "2026-12-18T11:19:20+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.262528+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lawmakers roll back Netanyahu-era judiciary, media overhauls",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "a7b7a81a5226828ba249e2f446cce162cee89a1e8b67a618ae7b2fadcd40c3fa",
+    "title": "All Ukraine Wants for Christmas Is Weapons",
+    "link": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
+    "source": "Foreign Policy Magazine",
+    "published_iso": "2026-12-18T11:00:42+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.499156+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "All Ukraine Wants for Christmas Is Weapons",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "40522fcdcb527226d45e408635b210e273967b1d7b4bd39b5830e2e16dd80be9",
+    "title": "Losing Georgia?",
+    "link": "https://www.fdd.org/analysis/losing-georgia-democratic-erosion/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-18T11:00:00+00:00",
+    "fetched_iso": "2026-12-18T15:30:42.717124+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Losing Georgia?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "f34551ae94522883c7a717c859b076838aa9533f1f4fb43bcc274a87e3c67b3a",
+    "title": "NBA to play annual preseason game in Doha under new deal with Qatar",
+    "link": "https://jewishinsider.com/2026/12/nba-qatar-sports-investments-basketball-washington-wizards/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T09:22:24+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.923962+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "NBA to play annual preseason game in Doha under new deal with Qatar",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "b41bc4973e22b9932a65fbc2f5827bcce226540022f906c7efd4c845f9e473ac",
+    "title": "First volume of Lubavitcher rebbe’s English-language correspondence recently released",
+    "link": "https://jewishinsider.com/2026/12/rabbi-menachem-mendel-schneerson-letters-publishing-project/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-18T09:10:23+00:00",
+    "fetched_iso": "2026-12-18T15:30:46.007035+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "First volume of Lubavitcher rebbe’s English-language correspondence recently released",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "fb620358332c8247631d97168e0d43be704f5c7cff32cd75319ac38bd421094e",
+    "title": "The Case for Technocommunitarianism",
+    "link": "https://www.foreignaffairs.com/case-technocommunitarianism",
+    "source": "Foreign Affairs Magazine",
+    "published_iso": "2026-12-18T09:00:00+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.548098+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "The Case for Technocommunitarianism",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "6419ce881b63cba017c2b50a5f45760c56fb567c9c34ee346f87e2131e6fdb42",
     "title": "Rep. Haley Stevens says she won’t ‘acquiesce’ to an anti-Israel ‘hate movement’ taking over the Democratic Party",
     "link": "https://jewishinsider.com/2026/12/haley-stevens-exit-interview-democratic-party-abdul-el-sayed/",
@@ -79,6 +947,62 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Courses in Yiddish include ‘Yiddish Hamlet’ and European winter foods",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ee2bac03dceb597ddbaeffc4a79349af22a258c6acce004f24274556f896110f",
+    "title": "Germany Confronts China’s ‘Existential’ Economic Threat",
+    "link": "https://www.fdd.org/analysis/germany-confronts-chinas-existential-economic-threat/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-18T02:30:00+00:00",
+    "fetched_iso": "2026-12-18T15:30:42.839522+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Germany Confronts China’s ‘Existential’ Economic Threat",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "6e09ff321f4c5f4ef12574c5dfc78999a18ecda7ba3ea7e907efdbadf8c433b9",
+    "title": "Trump’s ‘peace road’ aims to box out China in Xi’s own backyard",
+    "link": "https://www.fdd.org/analysis/trumps-peace-road-aims-to-box-out-china-in-xis-own-backyard/",
+    "source": "Foundation for Defense of Democracies (FDD)",
+    "published_iso": "2026-12-18T02:13:00+00:00",
+    "fetched_iso": "2026-12-18T15:30:42.918223+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Trump’s ‘peace road’ aims to box out China in Xi’s own backyard",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "749723af5b90c807501057d27b8aea503209fbc058bad81bcdcf7683b283166d",
+    "title": "NDAA fails for third time, which could delay Iron Dome cooperation with Israel - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pREh0V3A0Q2EzMFRoLTZDdTlRcE1TWlFIdTNXbHV2N3FWSm9ZVDRSU2JfQWliMzV6MHM2R28tQ29HXzVRdHJYa0xmSlBjdUJtUlJaSlk0emgybVpvQjdiZHY1NE8?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-18T00:50:12+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.647517+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "NDAA fails for third time, which could delay Iron Dome cooperation with Israel - The Jerusalem Post",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "71aa5f8c7794eea310cd724f50de1fd63187c91c9b7e35421490594a3071da58",
+    "title": "Tell Congress: Block the U.S.-Israel military merger & fund care, not killing - actionnetwork.org",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSHRqVEJTV3FnYlBiWVRoS2lnWHpRQmhJaTFSeENxNkM3Njl4RHc0MVFONmItS2RWa2U1aHo5UkdHVEFkZTdVVmI1QW5Ybmpkd0NoaDFraEw1WGFadzV1VDFwaFl6QkNLS3MyR1o4RUwzWDg2QjhiZ2xra2dXOVhQbjNMSU11S2Q3Mm01XzdBVVFVYjNkSTlqbEJiRDJ6c3ZmcmZ2REt0YUFRODJvelpJOFVoWGNXSmdxNDdqU0ZfcE5HSzNKVVE3Z2k2bUE3T2I0WTFKTW1WNTkxWXN1OXRac2dmZTYtNXUtcGtRaWdncDJiR0FHS1RxT0RmcUxjRHQz?oc=5",
+    "source": "Google News - NDAA / FMF / Title VI",
+    "published_iso": "2026-12-18T00:38:48+00:00",
+    "fetched_iso": "2026-12-18T15:30:45.600684+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Tell Congress: Block the U.S.-Israel military merger & fund care, not killing - actionnetwork.org",
     "implications": [
       "Analysis temporarily unavailable."
     ]
@@ -10257,398 +11181,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Bowen Yang learned ‘Zio,’ can we learn how to talk about Zionism?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "bf0382381517cfc74f0cdf1389ff8c221f9bfe7a140d8724f0cc3f8d440d0e6c",
-    "title": "De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:58:52+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.664888+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "De Kruijf interviewed on Politico’s Brussels Playbook Podcast on US sanctions against International Criminal Court",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "2052e6c9d401cf22fb3dfca725fd8e3e3768b123f292f157e8efa3ff29a6448f",
-    "title": "Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:58:25+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.764678+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Chhangani cited in Centre for International Governance Innovation report on China’s digital renminbi development and the potential for a digital Euro",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "824753446c4da61b8d637ff6e031d0b495bd14de91ca70b73df96c4dcbff8229",
-    "title": "Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/lichfield-and-de-kruijf-quoted-in-el-economista-on-legal-loopholes-in-the-us-russia-diesel-deal/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:57:53+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.924976+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Lichfield and De Kruijf quoted in El Economista on legal loopholes in the US-Russia diesel deal",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d1ff366eccffa1931a0e2b4b0fc5e1e17e4325b2a8305bd4a0db115a1f59a858",
-    "title": "Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/nikoladze-quoted-in-the-dispatch-on-the-challenges-of-enforcing-export-controls-on-ai-chips/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:57:24+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.029411+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Nikoladze quoted in The Dispatch on the challenges of enforcing export controls on AI chips",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "0ceb13e611fb958a856df0d7726e97d2ba80baf62ff6bfce7d3ed7c8ab7622db",
-    "title": "De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-hegemony-on-how-china-is-bolstering-its-economic-presence-in-africa/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:56:52+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.135001+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "De Kruijf cited in Hegemony on how China is bolstering its economic presence in Africa",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "42533c3d30890ad7f343eefc7ab700fda3d5eb10c2092444c4acbc0cee40eca1",
-    "title": "De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:56:19+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.242399+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "De Kruijf cited in National Security Journal on bipartisan calls for stricter export controls following Huang’s reinstatement",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "01007d3f9eca2bd7c869402d663b0338fdb9e30e897b0e38787d54d13b2e04c4",
-    "title": "Chalecki quoted in Al Jazeera on potential US tariffs on Mexico",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chalecki-quoted-in-al-jazeera-on-potential-us-tariffs-on-mexico/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:55:37+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.339385+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Chalecki quoted in Al Jazeera on potential US tariffs on Mexico",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f9687b94838f7c6efe26898c0172fc98d0670e2876cca02423d4ae024bec03ba",
-    "title": "Is the anti-Israel tide among world governments finally turning?",
-    "link": "https://www.fdd.org/analysis/is-the-anti-israel-tide-among-world-governments-finally-turning/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-04T14:26:46+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.217142+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Is the anti-Israel tide among world governments finally turning?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "9c3fd44e3c36a87aa523e19fccf39a99857fff1d738cd9d6642eeeb166371541",
-    "title": "Your Daily Phil: What of the Diaspora as the Diaspora Ministry plans to fold?",
-    "link": "https://ejewishphilanthropy.com/your-daily-phil-what-of-the-diaspora-as-the-diaspora-ministry-plans-to-fold/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T14:18:05+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.290190+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Your Daily Phil: What of the Diaspora as the Diaspora Ministry plans to fold?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6088ce34e8332fd65cc761f9ecd3516fc222fc66a99d053af8afe6d7635f7963",
-    "title": "Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative",
-    "link": "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-jerusalem-strategic-tribune-israel-the-opportunity-to-regain-the-political-initiative/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-04T14:12:59+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.446353+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Charai for The Jerusalem Strategic Tribune: Israel: The Opportunity to Regain the Political Initiative",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "e35e12e24728bd9d46af91000876ae87dd3de5b50cf1279739a1dff185f5b6a4",
-    "title": "Is silence always complicity?",
-    "link": "https://ejewishphilanthropy.com/is-silence-always-complicity/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T13:51:46+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.409509+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Is silence always complicity?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ce316881fff4bc48ff1ce815a06c5ccf466b028e1d81e0d5055d1e0919b82638",
-    "title": "Washington Needs a Plan To Isolate the Houthis",
-    "link": "https://www.fdd.org/analysis/washington-needs-a-plan-to-isolate-the-houthis/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-04T13:48:44+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.336408+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Washington Needs a Plan To Isolate the Houthis",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "5fc88d9f76a7016b7bddb1c345ddfd5f1ad3c7745efeeea1382e71c5d326284b",
-    "title": "Ecuadorian Voters Rebuke Noboa in Local Elections",
-    "link": "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-04T13:00:58+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.644450+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ecuadorian Voters Rebuke Noboa in Local Elections",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "61333421f3092e3d071386090afa2b65b5cb1398d1d93468e4fbfe992aec1729",
-    "title": "Give each night of Hanukkah a dimension of Jewish joy",
-    "link": "https://ejewishphilanthropy.com/give-each-night-of-hanukkah-a-dimension-of-jewish-joy/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T12:58:50+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.498856+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Give each night of Hanukkah a dimension of Jewish joy",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "099aa6b9beee0e718ee32009a8579c83ea2c27898c03255503aa742872dbad84",
-    "title": "Expat teens partner with Israeli Spirit, Israel Scouts for U.S. gap year advocating for Israel",
-    "link": "https://ejewishphilanthropy.com/expat-teens-partner-with-israeli-spirit-israel-scouts-for-u-s-gap-year-advocating-for-israel/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T12:43:27+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.592947+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Expat teens partner with Israeli Spirit, Israel Scouts for U.S. gap year advocating for Israel",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b5e79f2d7a96ffda67c9c34cfddcd22924fa974372635f192da2f99e1248835b",
-    "title": "A Hanukkah coalition cliffhanger",
-    "link": "https://jewishinsider.com/2026/12/daily-kickoff-a-hanukkah-coalition-cliffhanger/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-04T12:31:27+00:00",
-    "fetched_iso": "2026-12-04T17:29:47.053446+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "A Hanukkah coalition cliffhanger",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ce3f78dfbd779361f9bece1b478cf77b71d074eec0cad0717f7684a5f84ea48f",
-    "title": "What of the Diaspora as the Diaspora Affairs Ministry appears heading to closure?",
-    "link": "https://ejewishphilanthropy.com/what-of-the-diaspora-as-the-diaspora-affairs-ministry-appears-heading-to-closure/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T12:31:07+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.687492+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "What of the Diaspora as the Diaspora Affairs Ministry appears heading to closure?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "74408fc0d30251e54b4da8861632c56f19c2e1d9a6de3c971608fb97dd52ce4d",
-    "title": "Orbital AI Could Accelerate U.S. Intelligence Analysis",
-    "link": "https://www.fdd.org/analysis/orbital-ai-could-accelerate-u-s-intelligence-analysis/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-04T12:00:00+00:00",
-    "fetched_iso": "2026-12-04T17:29:45.447710+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Orbital AI Could Accelerate U.S. Intelligence Analysis",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d738f6e8995c067620e4ac24104f69705d64e19f267b55f55c19e316267c70c1",
-    "title": "After joint bids in Israel, Polar Power and T3 Defense are evaluating a shared U.S. production site. - Stock Titan",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1h2Q3dIQjBuMXp1Vnc5TG9hV3JpSUY5TUlNZ3pwdGxYdllNQmhYb0JDYnZVUzIzcEhOTmh5Z1pEeElBNmNULVFsWlRaaHJMX1ExMllhNkVyUkd2LWVPWTNVdUxMZXBKNUhXZW1pUUlFRXJmWW5SYzVtTFB6dW5sVlZDWlJoUE1HVVJZWVdQQ3BHRDl1aF9LY2YxX3JTR2RIbUxRWHpocWhqVVVJUnFR?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-04T12:00:00+00:00",
-    "fetched_iso": "2026-12-04T17:29:49.210699+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "After joint bids in Israel, Polar Power and T3 Defense are evaluating a shared U.S. production site. - Stock Titan",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c09b08e385e0cb202dac09800b584c2e8af26ea4aa4db8bcd10cd116bcea8b52",
-    "title": "How B’Yachad MKs bucked Bennett and revived Eisenkot’s coalition bid",
-    "link": "https://jewishinsider.com/2026/12/israel-bennett-eisenkot-coalition-bid-byachad-mks/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-04T11:32:02+00:00",
-    "fetched_iso": "2026-12-04T17:29:47.150034+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "How B’Yachad MKs bucked Bennett and revived Eisenkot’s coalition bid",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "4681a09e1c742a4a2e378278638d668ff0d330ae3c66a46283104c2cc96aa6d5",
-    "title": "Rutgers students turn out by the hundreds to condemn assault of Jewish student",
-    "link": "https://forward.com/fast-forward/866476/rutgers-students-turn-out-by-the-hundreds-to-condemn-assault-of-jewish-student/",
-    "source": "The Forward",
-    "published_iso": "2026-12-04T11:26:12+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.100752+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rutgers students turn out by the hundreds to condemn assault of Jewish student",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "dc210593973fed042f7105a962778bdcc2f7e2a222808512a53c80ce7528dea4",
-    "title": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds",
-    "link": "https://forward.com/fast-forward/866401/jews-hanukkah-christmas-chinese-food/",
-    "source": "The Forward",
-    "published_iso": "2026-12-04T11:23:53+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.187715+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "94% of U.S. Jews celebrate Hanukkah, a third mark Christmas and lots eat Chinese food, Pew finds",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1ec1c2f4e8e0410951417c46b31274905bfcfa005358a9ecd5f9f0b76f73ecf4",
-    "title": "Sen. Thom Tillis blocks advancement of Sarah Rogers to lead USAGM",
-    "link": "https://jewishinsider.com/2026/12/sarah-rogers-thom-tillis-u-s-agency-for-global-media/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-04T10:52:59+00:00",
-    "fetched_iso": "2026-12-04T17:29:47.252063+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Sen. Thom Tillis blocks advancement of Sarah Rogers to lead USAGM",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ca00abe1557b3d8edaae7dd198ee090e0c73d8537a5d2ba0a53b0e3c9a3a2930",
-    "title": "Tel Aviv courts Reform and Conservative rabbis — and pitches its story as ‘the engine of Israeli society’",
-    "link": "https://ejewishphilanthropy.com/tel-aviv-courts-reform-and-conservative-rabbis-and-pitches-its-story-as-the-engine-of-israeli-society/",
-    "source": "eJewishPhilanthropy",
-    "published_iso": "2026-12-04T10:47:46+00:00",
-    "fetched_iso": "2026-12-04T17:29:48.789956+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Tel Aviv courts Reform and Conservative rabbis — and pitches its story as ‘the engine of Israeli society’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a6f95dd3840132b8ec39b9cc6439c70e57a529b76a5f4bd6d2cf6b873dd69117",
-    "title": "NGO Monitor’s Gerald Steinberg is retiring after 25 years of warning about non-profits’ terror ties",
-    "link": "https://jewishinsider.com/2026/12/gerald-steinberg-retirement-ngo-monitor-exit-interview/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-04T10:35:14+00:00",
-    "fetched_iso": "2026-12-04T17:29:47.355635+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "NGO Monitor’s Gerald Steinberg is retiring after 25 years of warning about non-profits’ terror ties",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "78634e50f780b6e0ad9a9bf848ed78143aefd284ca930d67b829e609dcc792c9",
-    "title": "Former administration officials, think tank experts warn Capitol Hill of Qatar’s growing influence in educational institutions",
-    "link": "https://jewishinsider.com/2026/12/qatar-spending-influence-american-higher-education-anti-israel/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-04T09:15:45+00:00",
-    "fetched_iso": "2026-12-04T17:29:47.451027+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Former administration officials, think tank experts warn Capitol Hill of Qatar’s growing influence in educational institutions",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "add98e4eb88aefc5d1a1a4b2cf9ccc7e3a5f1b8cb5b6bfebc3072cb8051ff18e",
-    "title": "It’s Time to Recognize Palestine",
-    "link": "https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine",
-    "source": "Foreign Affairs Magazine",
-    "published_iso": "2026-12-04T09:00:00+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.748336+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "It’s Time to Recognize Palestine",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "49cca032755d524a2f2dc487b2a3f9f10d6b27cbf66c549f0b0463581c3dfacd",
-    "title": "Southeast Asia Is Stuck in the G-2",
-    "link": "https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2",
-    "source": "Foreign Affairs Magazine",
-    "published_iso": "2026-12-04T09:00:00+00:00",
-    "fetched_iso": "2026-12-04T17:29:46.850753+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Southeast Asia Is Stuck in the G-2",
     "implications": [
       "Analysis temporarily unavailable."
     ]
