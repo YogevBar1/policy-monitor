@@ -1,5 +1,131 @@
 [
   {
+    "url_hash": "7c841ad517428a1f4c521cefac56b79f81513960d65d284abaa80bf77a554b70",
+    "title": "A New Lula?",
+    "link": "https://www.foreignaffairs.com/brazil/new-lula",
+    "source": "Foreign Affairs Magazine",
+    "published_iso": "2027-01-01T08:00:00+00:00",
+    "fetched_iso": "2027-01-01T10:24:20.657737+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "A New Lula?",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "8e7e0525ff42716521b1229f5f6081ed55528bb90efd45e5449b70c27910c589",
+    "title": "Gov. Newsom opts California into federal education tax credit hours before deadline",
+    "link": "https://jewishinsider.com/2026/12/gavin-newsom-opts-in-california-federal-education-tax-credit/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-31T23:53:43+00:00",
+    "fetched_iso": "2027-01-01T10:24:20.786971+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Gov. Newsom opts California into federal education tax credit hours before deadline",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "5189f97ffd428b60bf7f65fedb4b10f29a7883c5b0fc4ad513839bd1412b9b31",
+    "title": "Lee Zeldin named acting U.N. ambassador, will remain EPA administrator",
+    "link": "https://jewishinsider.com/2026/12/lee-zeldin-named-acting-u-n-ambassador-will-remain-epa-administrator/",
+    "source": "Jewish Insider",
+    "published_iso": "2026-12-31T23:21:05+00:00",
+    "fetched_iso": "2027-01-01T10:24:20.850099+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Lee Zeldin named acting U.N. ambassador, will remain EPA administrator",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "dda24da0048b26f869aa353518e2883ef8e0e743293fd291415d6bc4553820ec",
+    "title": "Michael Borodkin: US-Israel partnership will remain unchanged even without military aid – INTERVIEW - Latest news from Azerbaijan",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTlYdXgxMFR1eEdRdWNfRFdEeWRLLXh1U3h4eXdvN2NmMW5tdFVJRzc3eUx2d2FmRkhvSkxyMG1qbUE3NmQ0S3ZQOFktLW9QZDhOdUl1WFpkeVQ2b04xRjRmT3pUaWRxQlBNU0tjQ2R3N0JaRVFDdkJrUk5mSzZNbXVOZ2RuRWdEcVpQQ0kwdnMyTm9zd2djYW81MjVPdVB5NThnRW15QU1vT2d1NG1hLUxJTU82VVNY?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-31T22:33:42+00:00",
+    "fetched_iso": "2027-01-01T10:24:21.196064+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Michael Borodkin: US-Israel partnership will remain unchanged even without military aid – INTERVIEW - Latest news from Azerbaijan",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "bd5cde20077af2f1f1594b0c7358cd57bf7a945f63947a0d6252e23c4db5141c",
+    "title": "‘Agalot’ beauty shops come under further investigation",
+    "link": "https://www.jta.org/2026/12/31/ny/agalot-beauty-shops-come-under-further-investigation",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-31T22:20:00+00:00",
+    "fetched_iso": "2027-01-01T10:24:20.919205+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "‘Agalot’ beauty shops come under further investigation",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "ac73e60b96db17b748bd4465f3b5f718ea79c51932fd6749bd7fa163a0e44dca",
+    "title": "An Orthodox rabbi wants New Yorkers to consider the lobster. (No, not to eat.)",
+    "link": "https://www.jta.org/2026/12/31/ideas/an-orthodox-rabbi-wants-new-yorkers-to-consider-the-lobster-no-not-to-eat",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-31T22:00:42+00:00",
+    "fetched_iso": "2027-01-01T10:24:20.975388+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "An Orthodox rabbi wants New Yorkers to consider the lobster. (No, not to eat.)",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "128ce68ff62a7f3a14fab66d351f66400db58430b01cd1f590bb6846e16e4d3c",
+    "title": "NYC judge gives mayor 30 days to submit documents behind antisemitism executive orders",
+    "link": "https://www.jta.org/2026/12/31/ny/nyc-judge-gives-mayor-30-days-to-submit-documents-behind-antisemitism-executive-orders",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-31T21:59:44+00:00",
+    "fetched_iso": "2027-01-01T10:24:21.033280+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "NYC judge gives mayor 30 days to submit documents behind antisemitism executive orders",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "74ca10204b0022c599bfb939d30a10cb520b24edbac1dea548d2c7fedaa23f9e",
+    "title": "‘Antisemitic drek’: Chicago mayor slammed over alleged anti-Jewish dog-whistle during budget fight",
+    "link": "https://www.jta.org/2026/12/31/politics/antisemitic-drek-chicago-mayor-slammed-over-alleged-anti-jewish-dog-whistle-during-budget-fight",
+    "source": "JTA - Jewish Telegraphic Agency",
+    "published_iso": "2026-12-31T21:47:03+00:00",
+    "fetched_iso": "2027-01-01T10:24:21.088031+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "‘Antisemitic drek’: Chicago mayor slammed over alleged anti-Jewish dog-whistle during budget fight",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
+    "url_hash": "0ac8da96da6b97ebc933c49b234856911be0253e444195f7a2a6e7c663a859a1",
+    "title": "Smotrich Says Israel Should Give Up US Military Aid: ‘It Doesn’t Need Charity’ - The Media Line",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmd6Z1VYb2R4TDBldHBueE9Lc1dyVWhJelZJak9kbmFaX0tFcWNxYm5sWU10TUZzQzVGcW85cEhIekc2WlJUVW1QLWNzcDBfN0xLbzV1LUk2SE9XMG5lcXI4X0hKX2VFYnVrN1NnRXJMUnI4VXJmdVhEX0pyTi16ei1VWmhIa3VnbjFlamRyLTFSc1hCTkJwNldyRnhNQ1BFTFFGUG9NeFF4WUU?oc=5",
+    "source": "Google News - US-Israel Defense Cooperation",
+    "published_iso": "2026-12-31T21:16:14+00:00",
+    "fetched_iso": "2027-01-01T10:24:21.145768+00:00",
+    "category": "Diplomacy & Regional Affairs",
+    "importance_score": 2,
+    "bluf": "Smotrich Says Israel Should Give Up US Military Aid: ‘It Doesn’t Need Charity’ - The Media Line",
+    "implications": [
+      "Analysis temporarily unavailable."
+    ]
+  },
+  {
     "url_hash": "8eef0828beaacb5335a9c0ce52c5baa58882b3efd68c9ac7475b7a1ddd8abf2d",
     "title": "Seven things to know about Israel’s new Knesset",
     "link": "https://www.jta.org/2026/12/31/israel/seven-things-to-know-about-israels-new-knesset",
@@ -6687,482 +6813,6 @@
     "category": "Diplomacy & Regional Affairs",
     "importance_score": 2,
     "bluf": "Losing Georgia?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "f34551ae94522883c7a717c859b076838aa9533f1f4fb43bcc274a87e3c67b3a",
-    "title": "NBA to play annual preseason game in Doha under new deal with Qatar",
-    "link": "https://jewishinsider.com/2026/12/nba-qatar-sports-investments-basketball-washington-wizards/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T09:22:24+00:00",
-    "fetched_iso": "2026-12-18T15:30:45.923962+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "NBA to play annual preseason game in Doha under new deal with Qatar",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "b41bc4973e22b9932a65fbc2f5827bcce226540022f906c7efd4c845f9e473ac",
-    "title": "First volume of Lubavitcher rebbe’s English-language correspondence recently released",
-    "link": "https://jewishinsider.com/2026/12/rabbi-menachem-mendel-schneerson-letters-publishing-project/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T09:10:23+00:00",
-    "fetched_iso": "2026-12-18T15:30:46.007035+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "First volume of Lubavitcher rebbe’s English-language correspondence recently released",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "fb620358332c8247631d97168e0d43be704f5c7cff32cd75319ac38bd421094e",
-    "title": "The Case for Technocommunitarianism",
-    "link": "https://www.foreignaffairs.com/case-technocommunitarianism",
-    "source": "Foreign Affairs Magazine",
-    "published_iso": "2026-12-18T09:00:00+00:00",
-    "fetched_iso": "2026-12-18T15:30:45.548098+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The Case for Technocommunitarianism",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "531f074e882a44cd3ebdedfd3c34fb4dbebee29c2d7f2434c10e43aac0c987a1",
-    "title": "為科技社群主義一辯",
-    "link": "https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian",
-    "source": "Foreign Affairs Magazine",
-    "published_iso": "2026-12-18T09:00:00+00:00",
-    "fetched_iso": "2026-12-18T20:52:08.786335+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "為科技社群主義一辯",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6419ce881b63cba017c2b50a5f45760c56fb567c9c34ee346f87e2131e6fdb42",
-    "title": "Rep. Haley Stevens says she won’t ‘acquiesce’ to an anti-Israel ‘hate movement’ taking over the Democratic Party",
-    "link": "https://jewishinsider.com/2026/12/haley-stevens-exit-interview-democratic-party-abdul-el-sayed/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T08:37:12+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.263485+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Rep. Haley Stevens says she won’t ‘acquiesce’ to an anti-Israel ‘hate movement’ taking over the Democratic Party",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3d18f4b9b6af7e948b21180604f1a45b6cf30a79cfdd5a9d85ce1aa97f5e2211",
-    "title": "Texas Republican Jake Ellzey calls for firing of Pentagon policy chief Elbridge Colby",
-    "link": "https://jewishinsider.com/2026/12/jake-ellzey-elbridge-colby-trump-administration-russia-ukraine/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T08:18:35+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.330587+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Texas Republican Jake Ellzey calls for firing of Pentagon policy chief Elbridge Colby",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a79ce941c33a79d38fc31e7623058fa0795312f42c4a5b60a9a996b87a7b9a8e",
-    "title": "Pro-Israel students turn out for Turning Point’s annual conference amid concerns about rising antisemitism on the right",
-    "link": "https://jewishinsider.com/2026/12/pro-israel-students-turning-point-americafest-antisemitism/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T07:01:49+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.393086+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Pro-Israel students turn out for Turning Point’s annual conference amid concerns about rising antisemitism on the right",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "256b6a947d8f98267733b7fc673e873b030564240cd017b425870e5454b13e39",
-    "title": "China Is Writing the AI Rulebook",
-    "link": "https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-18T05:01:02+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.054405+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "China Is Writing the AI Rulebook",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "3742442cc157206a764ee522b533e3b63a90b258d81acc7a55e41d1d1e044bcf",
-    "title": "China Is Writing the AI Rulebook",
-    "link": "https://foreignpolicy.com/2026/12/18/china-us-ai-race-competition-models-chips/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-18T05:01:02+00:00",
-    "fetched_iso": "2026-12-18T20:52:08.724645+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "China Is Writing the AI Rulebook",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "eba99b938e20c3e0ec577dc556e80e6a53ee59d857c4ffd576049277a682d567",
-    "title": "Antisemitic streamer Myron Gaines returns to AmericaFest, drawing pushback from attendees",
-    "link": "https://jewishinsider.com/2026/12/antisemitic-streamer-myron-gaines-returns-to-americafest-drawing-pushback-from-attendees/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-18T04:13:15+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.468218+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Antisemitic streamer Myron Gaines returns to AmericaFest, drawing pushback from attendees",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "1891b15ac0c3ebd9900fc8828dc562bacc18d0a22c60efab0155f3760787c5b4",
-    "title": "Courses in Yiddish include ‘Yiddish Hamlet’ and European winter foods",
-    "link": "https://forward.com/yiddish/869298/courses-in-yiddish-include-yiddish-hamlet-and-european-winter-foods/",
-    "source": "The Forward",
-    "published_iso": "2026-12-18T02:40:26+00:00",
-    "fetched_iso": "2026-12-18T08:57:14.024676+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Courses in Yiddish include ‘Yiddish Hamlet’ and European winter foods",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ee2bac03dceb597ddbaeffc4a79349af22a258c6acce004f24274556f896110f",
-    "title": "Germany Confronts China’s ‘Existential’ Economic Threat",
-    "link": "https://www.fdd.org/analysis/germany-confronts-chinas-existential-economic-threat/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-18T02:30:00+00:00",
-    "fetched_iso": "2026-12-18T15:30:42.839522+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Germany Confronts China’s ‘Existential’ Economic Threat",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "6e09ff321f4c5f4ef12574c5dfc78999a18ecda7ba3ea7e907efdbadf8c433b9",
-    "title": "Trump’s ‘peace road’ aims to box out China in Xi’s own backyard",
-    "link": "https://www.fdd.org/analysis/trumps-peace-road-aims-to-box-out-china-in-xis-own-backyard/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-18T02:13:00+00:00",
-    "fetched_iso": "2026-12-18T15:30:42.918223+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Trump’s ‘peace road’ aims to box out China in Xi’s own backyard",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "749723af5b90c807501057d27b8aea503209fbc058bad81bcdcf7683b283166d",
-    "title": "NDAA fails for third time, which could delay Iron Dome cooperation with Israel - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pREh0V3A0Q2EzMFRoLTZDdTlRcE1TWlFIdTNXbHV2N3FWSm9ZVDRSU2JfQWliMzV6MHM2R28tQ29HXzVRdHJYa0xmSlBjdUJtUlJaSlk0emgybVpvQjdiZHY1NE8?oc=5",
-    "source": "Google News - NDAA / FMF / Title VI",
-    "published_iso": "2026-12-18T00:50:12+00:00",
-    "fetched_iso": "2026-12-18T15:30:45.647517+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "NDAA fails for third time, which could delay Iron Dome cooperation with Israel - The Jerusalem Post",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "71aa5f8c7794eea310cd724f50de1fd63187c91c9b7e35421490594a3071da58",
-    "title": "Tell Congress: Block the U.S.-Israel military merger & fund care, not killing - actionnetwork.org",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSHRqVEJTV3FnYlBiWVRoS2lnWHpRQmhJaTFSeENxNkM3Njl4RHc0MVFONmItS2RWa2U1aHo5UkdHVEFkZTdVVmI1QW5Ybmpkd0NoaDFraEw1WGFadzV1VDFwaFl6QkNLS3MyR1o4RUwzWDg2QjhiZ2xra2dXOVhQbjNMSU11S2Q3Mm01XzdBVVFVYjNkSTlqbEJiRDJ6c3ZmcmZ2REt0YUFRODJvelpJOFVoWGNXSmdxNDdqU0ZfcE5HSzNKVVE3Z2k2bUE3T2I0WTFKTW1WNTkxWXN1OXRac2dmZTYtNXUtcGtRaWdncDJiR0FHS1RxT0RmcUxjRHQz?oc=5",
-    "source": "Google News - NDAA / FMF / Title VI",
-    "published_iso": "2026-12-18T00:38:48+00:00",
-    "fetched_iso": "2026-12-18T15:30:45.600684+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Tell Congress: Block the U.S.-Israel military merger & fund care, not killing - actionnetwork.org",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c9097437e5bf8c4b63c4da037166b952b928b6a4685a032d4202e4b2be057fcf",
-    "title": "Anti-government demonstrators block roads, clash with police across Israel",
-    "link": "https://www.jta.org/2026/12/17/israel/anti-government-demonstrators-block-roads-clash-with-police-across-israel",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-18T00:07:43+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.681829+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Anti-government demonstrators block roads, clash with police across Israel",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cb6401ab1ecc22a2fe25f23570a62197f45c6132aacbc16cfcfbe01b242f402f",
-    "title": "Israel to evacuate illegal settler outposts in Palestinian-administered West Bank areas",
-    "link": "https://www.jta.org/2026/12/17/israel/israel-to-evacuate-illegal-settler-outposts-in-palestinian-administered-west-bank-areas",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-17T23:53:48+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.752795+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Israel to evacuate illegal settler outposts in Palestinian-administered West Bank areas",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "a5d2a579bbbaabcbf998c10c10f90c7056fa24e702ef2a5276870713e9b2a6ba",
-    "title": "Ahead of Eisenkot Trump meeting, Israel advances plans for more than 3,000 settler homes",
-    "link": "https://www.jta.org/2026/12/17/israel/ahead-of-eisenkot-trump-meeting-israel-advances-plans-for-more-than-3000-settler-homes",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-17T23:49:47+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.827398+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ahead of Eisenkot Trump meeting, Israel advances plans for more than 3,000 settler homes",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "51c4bcc65f84e45b9577061806a87ce93cf802ad9210e090898853e9d252ab57",
-    "title": "Will Trump Take Military Action in Cuba?",
-    "link": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-17T23:11:06+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.125546+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Will Trump Take Military Action in Cuba?",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "8723efca219c40b097005e537f8234376c3ca92c0afa5ba7e58b3fe5060f7669",
-    "title": "More than 400 incidents this year alone confirm: Russia is at war with Europe",
-    "link": "https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T22:50:37+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.638020+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "More than 400 incidents this year alone confirm: Russia is at war with Europe",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "535a3d0829df95b80a3bbb27bb7213e04c69139183c6b78619e106e9ab9aed9d",
-    "title": "Connecticut Gov. Ned Lamont opts into educational tax credit program",
-    "link": "https://jewishinsider.com/2026/12/connecticut-gov-ned-lamont-opts-into-educational-tax-credit-program/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-17T22:44:33+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.541167+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Connecticut Gov. Ned Lamont opts into educational tax credit program",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "cfd561d63f4b248be508c0053707ee22398c95c456876832384b7c36a3e8dbd6",
-    "title": "Wartime Ukraine takes another big step toward future EU membership",
-    "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/wartime-ukraine-takes-another-big-step-toward-future-eu-membership/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T22:43:04+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.706842+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Wartime Ukraine takes another big step toward future EU membership",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "86747888931a305e87f585600654d1af512aa63b716bf5f7e21e1c099cfd3565",
-    "title": "Lutnick’s Blame Game",
-    "link": "https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/",
-    "source": "Foreign Policy Magazine",
-    "published_iso": "2026-12-17T22:37:57+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.193143+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Lutnick’s Blame Game",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "70f2e64a2bfa54e172e461d9a3db74e9a80d4704bbb07a0f56f6791641271fe9",
-    "title": "Military cooperation between the US-Israel-backed Saudis and the Jolan… · Near East News - Yakın Doğu Haber",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXVoSTNpa3BUWmxZdUpubG55ZE1WcVg3djI2VWZYU2wxd1hxTERINDlEWlhwZWhFaFBTRi1OcC02Vzh3T1Jja1lZcllLUUY2Z0tkejlsRi11V3BuN29YeHozVS1sbmpGS3c4OGNWendENC1tUThaTjZQUmhMOXlMLU53cFgzdmQ2TGZVWlUzdGxiV2R4WW1kWWp5R08zX2xHZHc?oc=5",
-    "source": "Google News - US-Israel Defense Cooperation",
-    "published_iso": "2026-12-17T22:30:00+00:00",
-    "fetched_iso": "2026-12-18T08:57:14.241325+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Military cooperation between the US-Israel-backed Saudis and the Jolan… · Near East News - Yakın Doğu Haber",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "2363defb435af778b53e1f895f421d3eca159a9080fd3171554974998befe432",
-    "title": "Dan Goldman bills AIPAC his ‘No. 1 negative’",
-    "link": "https://www.jta.org/2026/12/17/ny/dan-goldman-bills-aipac-his-no-1-negative",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-17T22:18:20+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.896659+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Dan Goldman bills AIPAC his ‘No. 1 negative’",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "28794267af06a9ed32fd9eec2de3ca60a5b669c4f0bf6fa1f72f94afa0765abd",
-    "title": "Lapid flies to friendly skies",
-    "link": "https://jewishinsider.com/2026/12/lapid-flies-to-friendly-skies/",
-    "source": "Jewish Insider",
-    "published_iso": "2026-12-17T21:56:56+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.615060+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Lapid flies to friendly skies",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "e79525bb7a0f9f1d84269b8317edf27f02a373a2148971966f5eef8af33e8070",
-    "title": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.",
-    "link": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T21:54:06+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.776087+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest.",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "376f9db0421f02a5deaa13bf51197c5126b0a13d1b21eabef25f482694ed1939",
-    "title": "Senator Chris Coons on how the new Congress could reshape US foreign policy",
-    "link": "https://www.atlanticcouncil.org/inflection-points-with-frederick-kempe/senator-chris-coons-on-how-the-new-congress-could-reshape-us-foreign-policy/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T21:49:02+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.838708+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Senator Chris Coons on how the new Congress could reshape US foreign policy",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "ed92fca86c777692f05d2ae639c92e82a79ad8a21c1caf4a81c15cba86d2b8ce",
-    "title": "Israeli lawmakers roll back Netanyahu-era judiciary, media overhauls",
-    "link": "https://www.jta.org/2026/12/17/israel/lawmakers-roll-back-netanyahu-era-judiciary-media-overhauls",
-    "source": "JTA - Jewish Telegraphic Agency",
-    "published_iso": "2026-12-17T21:44:09+00:00",
-    "fetched_iso": "2026-12-18T08:57:13.960972+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Israeli lawmakers roll back Netanyahu-era judiciary, media overhauls",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "c68a2698ab403b2ab30df9d04827d5f741e21ac1180accf359e5d4a1a1f6a4e0",
-    "title": "6 Ways the U.S. Is Improving Health Care Cybersecurity",
-    "link": "https://www.fdd.org/analysis/6-ways-the-u-s-is-improving-health-care-cybersecurity/",
-    "source": "Foundation for Defense of Democracies (FDD)",
-    "published_iso": "2026-12-17T21:36:32+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.451778+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "6 Ways the U.S. Is Improving Health Care Cybersecurity",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "7446c1b787af1dc8f9c8d256be7f6ded60d75f4eb2a6c82389a45cc63e2be8a6",
-    "title": "Ukraine’s innovative defense of critical infrastructure offers important lessons",
-    "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-innovative-defense-of-critical-infrastructure-offers-important-lessons/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T21:24:02+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.904888+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Ukraine’s innovative defense of critical infrastructure offers important lessons",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "30ff46c66a45e7be53f75835fd4db3c61f3ddb6f134d21525cb340c9c418e641",
-    "title": "The West must (again) reject Putin’s demands for a new European security order",
-    "link": "https://www.atlanticcouncil.org/dispatches/the-west-must-again-reject-putins-demands-for-a-new-european-security-order/",
-    "source": "Atlantic Council",
-    "published_iso": "2026-12-17T21:16:52+00:00",
-    "fetched_iso": "2026-12-18T08:57:12.980965+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "The West must (again) reject Putin’s demands for a new European security order",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "d9db9a3035d15e5f0a2520e0bc843123d613cddb2f993ee9bc219e3779cfce88",
-    "title": "House fails to pass annual defense bill, which had removed key Israel provisions",
-    "link": "https://forward.com/fast-forward/869253/house-fails-to-pass-annual-defense-bill-which-had-removed-key-israel-provisions/",
-    "source": "The Forward",
-    "published_iso": "2026-12-17T20:38:56+00:00",
-    "fetched_iso": "2026-12-17T20:51:31.947026+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "House fails to pass annual defense bill, which had removed key Israel provisions",
-    "implications": [
-      "Analysis temporarily unavailable."
-    ]
-  },
-  {
-    "url_hash": "866c316fe7b1de19dfaab65e6df3202b331a3cede7f9807dc978c9198e6cc2dd",
-    "title": "Why can’t Congress manage to pass its annual military spending bill – and what happens next? - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFBIVk45UTdSYXFDT3I4eW5VYks0a3k1VFRDdks4dlJQZGVnUXlDRy00aGxkcC1HZVhqX2ZmbGtaM1FNZ3VWS0pGSzdwaG4tVEY5TDlyNGNuY2ZROUc1bHFZd1NIbUZpM3BhM1Y1QkRvMlVhbjFkbkNORmxZR21ZeEdXNkF6c0JlT3V2M3NmbTRsZw?oc=5",
-    "source": "Google News - Congress & Israel",
-    "published_iso": "2026-12-17T20:23:00+00:00",
-    "fetched_iso": "2026-12-18T08:57:14.106243+00:00",
-    "category": "Diplomacy & Regional Affairs",
-    "importance_score": 2,
-    "bluf": "Why can’t Congress manage to pass its annual military spending bill – and what happens next? - The Guardian",
     "implications": [
       "Analysis temporarily unavailable."
     ]
